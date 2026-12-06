@@ -1,0 +1,1040 @@
+end)
+task.wait(0.3)
+local response = game:HttpGet("https://sirius.menu/rayfield")
+local result = loadstring(response)()
+local Window = result:CreateWindow({
+	Name = "Void Hub",
+	ConfigurationSaving = { Enabled = false },
+	KeySystem = false,
+	LoadingSubtitle = "Loading...",
+	LoadingTitle = "Void Hub"
+})
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local Debris = game:GetService("Debris")
+local RunService = game:GetService("RunService")
+local GrabEvents = ReplicatedStorage:FindFirstChild("GrabEvents")
+local MenuToys = ReplicatedStorage:FindFirstChild("MenuToys")
+local CharacterEvents = ReplicatedStorage:FindFirstChild("CharacterEvents")
+ReplicatedStorage:FindFirstChild("PlayerEvents")
+local Tab = Window:CreateTab("アンチ", 4483345998)
+Tab:CreateToggle({
+	Name = "アンチキック",
+	CurrentValue = false,
+	Callback = function(state, arg2)
+	end
+})
+CharacterEvents:FindFirstChild("Struggle")
+CharacterEvents:FindFirstChild("RagdollRemote")
+Tab:CreateToggle({
+	Name = "アンチグラブ",
+	CurrentValue = false,
+	Callback = function(state, arg4)
+		if state then
+			Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart", 5)
+			Players.LocalPlayer.Character:WaitForChild("Humanoid", 5)
+			local Head = Players.LocalPlayer.Character:WaitForChild("Head", 5)
+			Head.ChildAdded:Connect(function(child)
+			end)
+		end
+	end
+})
+Players.LocalPlayer.CharacterAdded:Connect(function(character)
+end)
+Tab:CreateToggle({
+	Name = "アンチボイド",
+	CurrentValue = false,
+	Callback = function(state, arg6)
+		if state then
+			task.spawn(function(...)
+				Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+			end)
+		end
+	end
+})
+Tab:CreateToggle({
+	Name = "アンチラグドール",
+	CurrentValue = false,
+	Callback = function(state, arg8)
+		if state then
+			task.spawn(function(...)
+				local Humanoid = Players.LocalPlayer.Character:FindFirstChildOfClass("Humanoid")
+				Humanoid:SetStateEnabled(Enum.HumanoidStateType.Ragdoll, false)
+				Humanoid:SetStateEnabled(Enum.HumanoidStateType.FallingDown, false)
+				task.wait(0.1)
+			end)
+		end
+	end
+})
+Tab:CreateToggle({
+	Name = "アンチ爆発",
+	CurrentValue = false,
+	Callback = function(state, arg10)
+	end
+})
+Tab:CreateToggle({
+	Name = "アンチラグ",
+	CurrentValue = false,
+	Callback = function(state, arg12)
+		Players.LocalPlayer:FindFirstChild("PlayerScripts")
+		if state then
+			local CharacterAndBeamMove = Players.LocalPlayer.PlayerScripts:FindFirstChild("CharacterAndBeamMove")
+			CharacterAndBeamMove.Disabled = state
+		else
+			local CharacterAndBeamMove2 = Players.LocalPlayer.PlayerScripts:FindFirstChild("CharacterAndBeamMove")
+			CharacterAndBeamMove2.Disabled = false
+		end
+	end
+})
+Tab:CreateToggle({
+	Name = "Struggleスパム",
+	CurrentValue = false,
+	Callback = function(state, arg14)
+		if state then
+			task.spawn(function(...)
+				CharacterEvents:FindFirstChild("Struggle")
+				CharacterEvents.Struggle:FireServer(Players.LocalPlayer)
+				task.wait(0.12)
+			end)
+		end
+	end
+})
+Tab:CreateToggle({
+	Name = "手裏剣（体に刺す）",
+	CurrentValue = false,
+	Callback = function(state, arg16)
+		if state then
+			task.spawn(function(...)
+				Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+				local child = workspace:FindFirstChild(Players.LocalPlayer.Name .. "SpawnedInToys")
+				local children = child:GetChildren()
+				for k, v in pairs(children) do
+				end
+				child.ChildAdded:Connect(function(child2)
+				end)
+				MenuToys:FindFirstChild("SpawnToyRemoteFunction")
+				task.wait(0.05)
+				local child27 = workspace:FindFirstChild(Players.LocalPlayer.Name .. "SpawnedInToys")
+				local NinjaShuriken = child27:FindFirstChild("NinjaShuriken")
+				NinjaShuriken:FindFirstChild("StickyPart")
+				NinjaShuriken:FindFirstChild("SoundPart")
+				task.wait(0.03)
+				task.wait(0.03)
+			end)
+		else
+			local child2 = workspace:FindFirstChild(Players.LocalPlayer.Name .. "SpawnedInToys")
+			local children2 = child2:GetChildren()
+			for k2, v2 in pairs(children2) do
+			end
+		end
+	end
+})
+ReplicatedStorage:WaitForChild("HoldEvents")
+ReplicatedStorage:WaitForChild("GamepassEvents")
+ReplicatedStorage:WaitForChild("CharacterEvents")
+local GrabEvents2 = ReplicatedStorage:WaitForChild("GrabEvents")
+ReplicatedStorage:WaitForChild("PlayerEvents")
+ReplicatedStorage:FindFirstChild("DataEvents")
+GrabEvents2:WaitForChild("DestroyGrabLine")
+GrabEvents2:WaitForChild("SetNetworkOwner")
+workspace:WaitForChild(Players.LocalPlayer.Name .. "SpawnedInToys")
+local MenuToys2 = ReplicatedStorage:WaitForChild("MenuToys")
+MenuToys2:WaitForChild("SpawnToyRemoteFunction")
+workspace.ChildAdded:Connect(function(child3)
+end)
+local Tab2 = Window:CreateTab("グラブ", 130703864968637)
+Tab2:CreateSection("Super Strength")
+Tab2:CreateToggle({
+	Name = "スーパーパワー",
+	CurrentValue = false,
+	Flag = "SuperStrengthToggle",
+	Callback = function(state, arg18)
+	end
+})
+Tab2:CreateSlider({
+	Name = "パワー",
+	CurrentValue = 300,
+	Flag = "PowerSlider",
+	Increment = 100,
+	Range = { 100, 10000 },
+	Suffix = "Power",
+	Callback = function(state, arg20)
+	end
+})
+Tab2:CreateSection("Grab")
+Tab2:CreateToggle({
+	Name = "デスグラブ",
+	CurrentValue = false,
+	Flag = "DeathGrabToggle",
+	Callback = function(state, arg22)
+	end
+})
+Tab2:CreateToggle({
+	Name = "スカイグラブ",
+	CurrentValue = false,
+	Flag = "SkyGrabToggle",
+	Callback = function(state, arg24)
+	end
+})
+Tab2:CreateToggle({
+	Name = "フリンググラブ",
+	CurrentValue = false,
+	Flag = "FlingGrabToggle",
+	Callback = function(state, arg26)
+	end
+})
+Tab2:CreateToggle({
+	Name = "スピングラブ",
+	CurrentValue = false,
+	Flag = "SpinGrabToggle",
+	Callback = function(state, arg28)
+	end
+})
+Tab2:CreateToggle({
+	Name = "ラグドールグラブ",
+	CurrentValue = false,
+	Flag = "RagdollGrabToggle",
+	Callback = function(state, arg30)
+		if state then
+			local connection = workspace.ChildAdded:Connect(function(child4)
+			end)
+		else
+			connection:Disconnect()
+		end
+	end
+})
+Tab2:CreateToggle({
+	Name = "クレイジーグラブ",
+	CurrentValue = false,
+	Flag = "CrazyGrabToggle",
+	Callback = function(state, arg32)
+	end
+})
+Tab2:CreateToggle({
+	Name = "カオスグラブ",
+	CurrentValue = false,
+	Flag = "ChaosGrabToggle",
+	Callback = function(state, arg34)
+	end
+})
+Tab2:CreateToggle({
+	Name = "ノークリップグラブ",
+	CurrentValue = false,
+	Flag = "NoclipGrabToggle",
+	Callback = function(state, arg36)
+	end
+})
+Tab2:CreateToggle({
+	Name = "スーパーソニックグラブ",
+	CurrentValue = false,
+	Flag = "SupersonicGrabToggle",
+	Callback = function(state, arg38)
+	end
+})
+Tab2:CreateToggle({
+	Name = "フリーズグラブ",
+	CurrentValue = false,
+	Flag = "FreezeGrabToggle",
+	Callback = function(state, arg40)
+	end
+})
+Tab2:CreateToggle({
+	Name = "直線グラブ",
+	CurrentValue = false,
+	Flag = "MasslessGrabToggle",
+	Callback = function(state, arg42)
+	end
+})
+local Tab3 = Window:CreateTab("プレイヤー", 4483345998)
+Tab3:CreateToggle({
+	Name = "足速さ 有効",
+	CurrentValue = false,
+	Callback = function(state, arg44)
+		if state then
+			local connection2 = RunService.RenderStepped:Connect(function(deltaTime)
+			end)
+		else
+			connection2:Disconnect()
+		end
+	end
+})
+Tab3:CreateSlider({
+	Name = "足速さ",
+	CurrentValue = 16,
+	Increment = 1,
+	Range = { 1, 200 },
+	Callback = function(state, arg46)
+	end
+})
+Tab3:CreateToggle({
+	Name = "ジャンプ力 有効",
+	CurrentValue = false,
+	Callback = function(state, arg48)
+		if state then
+			local connection3 = RunService.Heartbeat:Connect(function(deltaTime2)
+			end)
+		else
+			connection3:Disconnect()
+			local Humanoid2 = Players.LocalPlayer.Character:FindFirstChildOfClass("Humanoid")
+			Humanoid2.JumpPower = 50
+		end
+	end
+})
+Tab3:CreateSlider({
+	Name = "ジャンプ力",
+	CurrentValue = 50,
+	Increment = 1,
+	Range = { 50, 500 },
+	Callback = function(state, arg50)
+	end
+})
+Tab3:CreateSlider({
+	Name = "投げる力",
+	CurrentValue = 400,
+	Increment = 50,
+	Range = { 100, 1500 },
+	Callback = function(state, arg52)
+	end
+})
+Tab3:CreateToggle({
+	Name = "投げる力 有効",
+	CurrentValue = true,
+	Callback = function(state, arg54)
+	end
+})
+Tab3:CreateSlider({
+	Name = "FOV",
+	CurrentValue = 70,
+	Increment = 1,
+	Range = { 70, 120 },
+	Callback = function(state, arg56)
+		if state then
+			workspace.CurrentCamera.FieldOfView = state
+		else
+			workspace.CurrentCamera.FieldOfView = false
+		end
+	end
+})
+Tab3:CreateToggle({
+	Name = "三人称",
+	CurrentValue = false,
+	Callback = function(state, arg58)
+		if state then
+			local Humanoid3 = Players.LocalPlayer.Character:FindFirstChildOfClass("Humanoid")
+			Players.LocalPlayer.CameraMode = Enum.CameraMode.Classic
+			workspace.CurrentCamera.CameraType = Enum.CameraType.Custom
+			workspace.CurrentCamera.CameraSubject = Humanoid3
+			Players.LocalPlayer.CameraMaxZoomDistance = 16456456546
+			Players.LocalPlayer.CameraMinZoomDistance = 0.5
+		else
+			local Humanoid4 = Players.LocalPlayer.Character:FindFirstChildOfClass("Humanoid")
+			Players.LocalPlayer.CameraMode = Enum.CameraMode.LockFirstPerson
+			workspace.CurrentCamera.CameraType = Enum.CameraType.Custom
+			workspace.CurrentCamera.CameraSubject = Humanoid4
+			Players.LocalPlayer.CameraMaxZoomDistance = 0
+			Players.LocalPlayer.CameraMinZoomDistance = 0
+		end
+	end
+})
+Tab3:CreateToggle({
+	Name = "すり抜け",
+	CurrentValue = false,
+	Callback = function(state, arg60)
+		if state then
+			task.spawn(function(...)
+				local descendants = Players.LocalPlayer.Character:GetDescendants()
+				for k3, v3 in pairs(descendants) do
+					v3.CanCollide = false
+				end
+				task.wait()
+			end)
+		end
+	end
+})
+workspace.ChildAdded:Connect(function(child5)
+end)
+local Tab4 = Window:CreateTab("家テレポート", 4483345998)
+Tab4:CreateButton({
+	Name = "ピンクの家",
+	Callback = function(state, arg62)
+		if state then
+			local HumanoidRootPart = Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+			HumanoidRootPart.CFrame = CFrame.new(Vector3.new(-481.23001098632812, -7.3499999046325684, -149.66999816894531))
+		else
+			local HumanoidRootPart2 = Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+			HumanoidRootPart2.CFrame = CFrame.new(Vector3.new(-481.23001098632812, -7.3499999046325684, -149.66999816894531))
+		end
+	end
+})
+Tab4:CreateButton({
+	Name = "緑の家",
+	Callback = function(state, arg64)
+		if state then
+			local HumanoidRootPart3 = Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+			HumanoidRootPart3.CFrame = CFrame.new(Vector3.new(-546.02001953125, -7.3499999046325684, 78.069999694824219))
+		else
+			local HumanoidRootPart4 = Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+			HumanoidRootPart4.CFrame = CFrame.new(Vector3.new(-546.02001953125, -7.3499999046325684, 78.069999694824219))
+		end
+	end
+})
+Tab4:CreateButton({
+	Name = "赤い家",
+	Callback = function(state, arg66)
+		if state then
+			local HumanoidRootPart5 = Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+			HumanoidRootPart5.CFrame = CFrame.new(Vector3.new(542.1099853515625, 123.33999633789062, -91.779998779296875))
+		else
+			local HumanoidRootPart6 = Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+			HumanoidRootPart6.CFrame = CFrame.new(Vector3.new(542.1099853515625, 123.33999633789062, -91.779998779296875))
+		end
+	end
+})
+Tab4:CreateButton({
+	Name = "水色の家",
+	Callback = function(state, arg68)
+		if state then
+			local HumanoidRootPart7 = Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+			HumanoidRootPart7.CFrame = CFrame.new(Vector3.new(496.989990234375, 83.339996337890625, -350.95999145507812))
+		else
+			local HumanoidRootPart8 = Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+			HumanoidRootPart8.CFrame = CFrame.new(Vector3.new(496.989990234375, 83.339996337890625, -350.95999145507812))
+		end
+	end
+})
+local Tab5 = Window:CreateTab("トイモッド", 4483345998)
+Tab5:CreateToggle({
+	Name = "ハンバーガー羽",
+	CurrentValue = false,
+	Callback = function(state, arg70)
+		if state then
+			task.spawn(function(...)
+				Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+				MenuToys:FindFirstChild("SpawnToyRemoteFunction")
+				task.wait(0.12)
+				MenuToys:FindFirstChild("SpawnToyRemoteFunction")
+				task.wait(0.12)
+			end)
+		end
+	end
+})
+Tab5:CreateSlider({
+	Name = "広さ",
+	CurrentValue = 1.6,
+	Increment = 0.1,
+	Range = { 0.5, 5 },
+	Callback = function(state, arg72)
+	end
+})
+Tab5:CreateSlider({
+	Name = "高さ",
+	CurrentValue = 2,
+	Increment = 0.5,
+	Range = { -3, 10 },
+	Callback = function(state, arg74)
+	end
+})
+Tab5:CreateSlider({
+	Name = "波の大きさ",
+	CurrentValue = 1.2,
+	Increment = 0.1,
+	Range = { 0, 5 },
+	Callback = function(state, arg76)
+	end
+})
+Tab5:CreateSlider({
+	Name = "波の速さ",
+	CurrentValue = 2.5,
+	Increment = 0.5,
+	Range = { 0.5, 8 },
+	Callback = function(state, arg78)
+	end
+})
+Tab5:CreateSlider({
+	Name = "傾き",
+	CurrentValue = 35,
+	Increment = 5,
+	Range = { 0, 60 },
+	Callback = function(state, arg80)
+	end
+})
+local Tab6 = Window:CreateTab("キック", 4483345998)
+local players = Players:GetPlayers()
+for k4, v4 in pairs(players) do
+end
+local Dropdown = Tab6:CreateDropdown({
+	Name = "キック対象",
+	CurrentOption = { "" },
+	MultipleOptions = false,
+	Options = { v4.DisplayName .. " (@" .. v4.Name .. ")" },
+	Callback = function(state, arg82)
+		if state then
+			local result2 = state:match("@(.+)%)")
+		end
+	end
+})
+Tab6:CreateButton({
+	Name = "リスト更新",
+	Callback = function(state, arg84)
+		if state then
+			local players2 = Players:GetPlayers()
+			for k5, v5 in pairs(players2) do
+			end
+			Dropdown:Refresh({ v5.DisplayName .. " (@" .. v5.Name .. ")" })
+		else
+			local players3 = Players:GetPlayers()
+			for k6, v6 in pairs(players3) do
+			end
+			Dropdown:Refresh({ v6.DisplayName .. " (@" .. v6.Name .. ")" })
+		end
+	end
+})
+Tab6:CreateButton({
+	Name = "物理キック",
+	Callback = function(state, arg86)
+		if state then
+			local child3 = Players:FindFirstChild(result2)
+			local HumanoidRootPart9 = child3.Character:FindFirstChild("HumanoidRootPart")
+			local BodyVelocity = Instance.new("BodyVelocity")
+			BodyVelocity.MaxForce = Vector3.new(100000000, 100000000, 100000000)
+			BodyVelocity.Velocity = (Vector3.new(0, 130, 0) + (HumanoidRootPart9.CFrame.LookVector * -90))
+			BodyVelocity.Parent = HumanoidRootPart9
+			Debris:AddItem(BodyVelocity, 0.4)
+		else
+			local child4 = Players:FindFirstChild(result2)
+			local HumanoidRootPart10 = child4.Character:FindFirstChild("HumanoidRootPart")
+			local BodyVelocity2 = Instance.new("BodyVelocity")
+			BodyVelocity2.MaxForce = Vector3.new(100000000, 100000000, 100000000)
+			BodyVelocity2.Velocity = (Vector3.new(0, 130, 0) + (HumanoidRootPart10.CFrame.LookVector * -90))
+			BodyVelocity2.Parent = HumanoidRootPart10
+			Debris:AddItem(BodyVelocity2, 0.4)
+		end
+	end
+})
+Tab6:CreateButton({
+	Name = "Blobmanキック",
+	Callback = function(state, arg88)
+		if state then
+			local child5 = Players:FindFirstChild(result2)
+			local HumanoidRootPart11 = child5.Character:FindFirstChild("HumanoidRootPart")
+			local child6 = workspace:FindFirstChild(Players.LocalPlayer.Name .. "SpawnedInToys")
+			local CreatureBlobman = child6:FindFirstChild("CreatureBlobman")
+			CreatureBlobman:FindFirstChild("VehicleSeat")
+			local child7 = workspace:FindFirstChild(Players.LocalPlayer.Name .. "SpawnedInToys")
+			local CreatureBlobman2 = child7:FindFirstChild("CreatureBlobman")
+			CreatureBlobman2:FindFirstChild("VehicleSeat")
+			Players.LocalPlayer.Character:FindFirstChildOfClass("Humanoid")
+			local HumanoidRootPart12 = Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+			HumanoidRootPart12.CFrame = HumanoidRootPart11.CFrame
+			task.wait(0.07)
+			local HumanoidRootPart23 = Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+			local LeftDetector7 = CreatureBlobman:FindFirstChild("LeftDetector")
+			local LeftWeld5 = LeftDetector7:FindFirstChild("LeftWeld")
+			local BlobmanSeatAndOwnerScript7 = CreatureBlobman:FindFirstChild("BlobmanSeatAndOwnerScript", true)
+			local CreatureGrab5 = BlobmanSeatAndOwnerScript7:FindFirstChild("CreatureGrab")
+			CreatureGrab5:FireServer(LeftDetector7, HumanoidRootPart23, LeftWeld5)
+			task.wait(0.08)
+			task.wait(0.08)
+			HumanoidRootPart11.CFrame = (HumanoidRootPart11.CFrame + Vector3.new(0, 14, 0))
+			task.wait(0.08)
+			task.wait(0.08)
+			local LeftDetector8 = CreatureBlobman:FindFirstChild("LeftDetector")
+			local LeftWeld6 = LeftDetector8:FindFirstChild("LeftWeld")
+			local BlobmanSeatAndOwnerScript8 = CreatureBlobman:FindFirstChild("BlobmanSeatAndOwnerScript", true)
+			local CreatureGrab6 = BlobmanSeatAndOwnerScript8:FindFirstChild("CreatureGrab")
+			CreatureGrab6:FireServer(LeftDetector8, HumanoidRootPart11, LeftWeld6)
+			task.wait(0.08)
+			local LeftDetector9 = CreatureBlobman:FindFirstChild("LeftDetector")
+			local BlobmanSeatAndOwnerScript9 = CreatureBlobman:FindFirstChild("BlobmanSeatAndOwnerScript", true)
+			local CreatureDrop3 = BlobmanSeatAndOwnerScript9:FindFirstChild("CreatureDrop")
+			CreatureDrop3:FireServer(LeftDetector9, HumanoidRootPart11)
+			task.wait(0.08)
+			task.wait(0.25)
+			HumanoidRootPart12.CFrame = HumanoidRootPart12.CFrame
+			local child28 = workspace:FindFirstChild(Players.LocalPlayer.Name .. "SpawnedInToys")
+			local CreatureBlobman10 = child28:FindFirstChild("CreatureBlobman")
+			CreatureBlobman10:FindFirstChild("VehicleSeat")
+		else
+			local child8 = Players:FindFirstChild(result2)
+			local HumanoidRootPart13 = child8.Character:FindFirstChild("HumanoidRootPart")
+			local child9 = workspace:FindFirstChild(Players.LocalPlayer.Name .. "SpawnedInToys")
+			local CreatureBlobman3 = child9:FindFirstChild("CreatureBlobman")
+			CreatureBlobman3:FindFirstChild("VehicleSeat")
+			local child10 = workspace:FindFirstChild(Players.LocalPlayer.Name .. "SpawnedInToys")
+			local CreatureBlobman4 = child10:FindFirstChild("CreatureBlobman")
+			CreatureBlobman4:FindFirstChild("VehicleSeat")
+			Players.LocalPlayer.Character:FindFirstChildOfClass("Humanoid")
+			local HumanoidRootPart14 = Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+			HumanoidRootPart14.CFrame = HumanoidRootPart13.CFrame
+			task.wait(0.07)
+			local HumanoidRootPart21 = Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+			local LeftDetector4 = CreatureBlobman3:FindFirstChild("LeftDetector")
+			local LeftWeld3 = LeftDetector4:FindFirstChild("LeftWeld")
+			local BlobmanSeatAndOwnerScript4 = CreatureBlobman3:FindFirstChild("BlobmanSeatAndOwnerScript", true)
+			local CreatureGrab3 = BlobmanSeatAndOwnerScript4:FindFirstChild("CreatureGrab")
+			CreatureGrab3:FireServer(LeftDetector4, HumanoidRootPart21, LeftWeld3)
+			task.wait(0.08)
+			task.wait(0.08)
+			HumanoidRootPart13.CFrame = (HumanoidRootPart13.CFrame + Vector3.new(0, 14, 0))
+			task.wait(0.08)
+			task.wait(0.08)
+			local LeftDetector5 = CreatureBlobman3:FindFirstChild("LeftDetector")
+			local LeftWeld4 = LeftDetector5:FindFirstChild("LeftWeld")
+			local BlobmanSeatAndOwnerScript5 = CreatureBlobman3:FindFirstChild("BlobmanSeatAndOwnerScript", true)
+			local CreatureGrab4 = BlobmanSeatAndOwnerScript5:FindFirstChild("CreatureGrab")
+			CreatureGrab4:FireServer(LeftDetector5, HumanoidRootPart13, LeftWeld4)
+			task.wait(0.08)
+			local LeftDetector6 = CreatureBlobman3:FindFirstChild("LeftDetector")
+			local BlobmanSeatAndOwnerScript6 = CreatureBlobman3:FindFirstChild("BlobmanSeatAndOwnerScript", true)
+			local CreatureDrop2 = BlobmanSeatAndOwnerScript6:FindFirstChild("CreatureDrop")
+			CreatureDrop2:FireServer(LeftDetector6, HumanoidRootPart13)
+			task.wait(0.08)
+			task.wait(0.25)
+			HumanoidRootPart14.CFrame = HumanoidRootPart14.CFrame
+			local child26 = workspace:FindFirstChild(Players.LocalPlayer.Name .. "SpawnedInToys")
+			local CreatureBlobman9 = child26:FindFirstChild("CreatureBlobman")
+			CreatureBlobman9:FindFirstChild("VehicleSeat")
+		end
+		MenuToys:FindFirstChild("DestroyToy")
+	end
+})
+Tab6:CreateToggle({
+	Name = "スパムキック（Blobman）",
+	CurrentValue = false,
+	Callback = function(state, arg90)
+		if state then
+			task.spawn(function(...)
+				local child11 = Players:FindFirstChild(result2)
+				local HumanoidRootPart15 = child11.Character:FindFirstChild("HumanoidRootPart")
+				local child12 = workspace:FindFirstChild(Players.LocalPlayer.Name .. "SpawnedInToys")
+				local CreatureBlobman5 = child12:FindFirstChild("CreatureBlobman")
+				CreatureBlobman5:FindFirstChild("VehicleSeat")
+				local child13 = workspace:FindFirstChild(Players.LocalPlayer.Name .. "SpawnedInToys")
+				local CreatureBlobman6 = child13:FindFirstChild("CreatureBlobman")
+				CreatureBlobman6:FindFirstChild("VehicleSeat")
+				Players.LocalPlayer.Character:FindFirstChildOfClass("Humanoid")
+				local HumanoidRootPart16 = Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+				HumanoidRootPart16.CFrame = HumanoidRootPart15.CFrame
+				task.wait(0.06)
+				local HumanoidRootPart19 = Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+				local LeftDetector = CreatureBlobman5:FindFirstChild("LeftDetector")
+				local LeftWeld = LeftDetector:FindFirstChild("LeftWeld")
+				local BlobmanSeatAndOwnerScript = CreatureBlobman5:FindFirstChild("BlobmanSeatAndOwnerScript", true)
+				local CreatureGrab = BlobmanSeatAndOwnerScript:FindFirstChild("CreatureGrab")
+				CreatureGrab:FireServer(LeftDetector, HumanoidRootPart19, LeftWeld)
+				task.wait(0.08)
+				task.wait(0.08)
+				HumanoidRootPart15.CFrame = (HumanoidRootPart15.CFrame + Vector3.new(0, 14, 0))
+				task.wait(0.08)
+				task.wait(0.08)
+				local LeftDetector2 = CreatureBlobman5:FindFirstChild("LeftDetector")
+				local LeftWeld2 = LeftDetector2:FindFirstChild("LeftWeld")
+				local BlobmanSeatAndOwnerScript2 = CreatureBlobman5:FindFirstChild("BlobmanSeatAndOwnerScript", true)
+				local CreatureGrab2 = BlobmanSeatAndOwnerScript2:FindFirstChild("CreatureGrab")
+				CreatureGrab2:FireServer(LeftDetector2, HumanoidRootPart15, LeftWeld2)
+				task.wait(0.08)
+				local LeftDetector3 = CreatureBlobman5:FindFirstChild("LeftDetector")
+				local BlobmanSeatAndOwnerScript3 = CreatureBlobman5:FindFirstChild("BlobmanSeatAndOwnerScript", true)
+				local CreatureDrop = BlobmanSeatAndOwnerScript3:FindFirstChild("CreatureDrop")
+				CreatureDrop:FireServer(LeftDetector3, HumanoidRootPart15)
+				task.wait(0.08)
+				task.wait(0.2)
+				HumanoidRootPart16.CFrame = HumanoidRootPart16.CFrame
+				task.wait(1.8)
+				local child25 = workspace:FindFirstChild(Players.LocalPlayer.Name .. "SpawnedInToys")
+				local CreatureBlobman8 = child25:FindFirstChild("CreatureBlobman")
+				CreatureBlobman8:FindFirstChild("VehicleSeat")
+				MenuToys:FindFirstChild("DestroyToy")
+			end)
+		else
+			local child14 = workspace:FindFirstChild(Players.LocalPlayer.Name .. "SpawnedInToys")
+			local CreatureBlobman7 = child14:FindFirstChild("CreatureBlobman")
+			CreatureBlobman7:FindFirstChild("VehicleSeat")
+			MenuToys:FindFirstChild("DestroyToy")
+		end
+	end
+})
+Tab6:CreateButton({
+	Name = "ラグを止める",
+	Callback = function(state, arg92)
+	end
+})
+Tab6:CreateButton({
+	Name = "キックオール（ラグキック）",
+	Callback = function(state, arg94)
+		if state then
+			task.spawn(function(...)
+				task.spawn(function(...)
+					local CreateGrabLine = GrabEvents:FindFirstChild("CreateGrabLine")
+					local SpawnLocation = workspace:FindFirstChild("SpawnLocation")
+					CreateGrabLine:FireServer(SpawnLocation, CFrame.new(-388741431, 0, 877746785))
+					CreateGrabLine:FireServer(SpawnLocation, CFrame.new(388741431, 0, -877746785))
+					task.wait()
+					local SpawnLocation2 = workspace:FindFirstChild("SpawnLocation")
+					CreateGrabLine:FireServer(SpawnLocation2, CFrame.new(816692038, 0, -328691387))
+					CreateGrabLine:FireServer(SpawnLocation2, CFrame.new(-816692038, 0, 328691387))
+					task.wait()
+					local SpawnLocation3 = workspace:FindFirstChild("SpawnLocation")
+					CreateGrabLine:FireServer(SpawnLocation3, CFrame.new(-828545116, 0, 598108274))
+					CreateGrabLine:FireServer(SpawnLocation3, CFrame.new(828545116, 0, -598108274))
+					task.wait()
+				end)
+				task.wait(0.5)
+				local players16 = Players:GetPlayers()
+				for k19, v19 in pairs(players16) do
+					local HumanoidRootPart20 = v19.Character:FindFirstChild("HumanoidRootPart")
+				end
+				task.spawn(function(...)
+				end)
+				task.wait(0.3)
+				task.spawn(function(...)
+					HumanoidRootPart20.CFrame = CFrame.new(Vector3.new(12, 35, 0))
+					HumanoidRootPart20.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
+					local BodyPosition = Instance.new("BodyPosition")
+					BodyPosition.MaxForce = Vector3.new(math.huge, math.huge, math.huge)
+					BodyPosition.P = 100000000000
+					BodyPosition.Position = Vector3.new(12, 35, 0)
+					BodyPosition.Parent = HumanoidRootPart20
+					Debris:AddItem(BodyPosition, 8)
+				end)
+				task.wait(0.5)
+				task.spawn(function(...)
+					local CreateGrabLine2 = GrabEvents:FindFirstChild("CreateGrabLine")
+					local DestroyGrabLine = GrabEvents:FindFirstChild("DestroyGrabLine")
+					CreateGrabLine2:FireServer(HumanoidRootPart20, CFrame.new(0, 1000000000, 0))
+					task.wait()
+					DestroyGrabLine:FireServer(HumanoidRootPart20)
+				end)
+				task.wait(0.15)
+			end)
+		else
+			task.spawn(function(...)
+				task.wait(0.5)
+				local players17 = Players:GetPlayers()
+				for k20, v20 in pairs(players17) do
+					local HumanoidRootPart22 = v20.Character:FindFirstChild("HumanoidRootPart")
+				end
+				task.spawn(function(...)
+				end)
+				task.wait(0.3)
+				task.spawn(function(...)
+					HumanoidRootPart22.CFrame = CFrame.new(Vector3.new(12, 35, 0))
+					HumanoidRootPart22.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
+					local BodyPosition2 = Instance.new("BodyPosition")
+					BodyPosition2.MaxForce = Vector3.new(math.huge, math.huge, math.huge)
+					BodyPosition2.P = 100000000000
+					BodyPosition2.Position = Vector3.new(12, 35, 0)
+					BodyPosition2.Parent = HumanoidRootPart22
+					Debris:AddItem(BodyPosition2, 8)
+				end)
+				task.wait(0.5)
+				task.spawn(function(...)
+					local CreateGrabLine3 = GrabEvents:FindFirstChild("CreateGrabLine")
+					local DestroyGrabLine2 = GrabEvents:FindFirstChild("DestroyGrabLine")
+					CreateGrabLine3:FireServer(HumanoidRootPart22, CFrame.new(0, 1000000000, 0))
+					task.wait()
+					DestroyGrabLine2:FireServer(HumanoidRootPart22)
+				end)
+				task.wait(0.15)
+			end)
+		end
+	end
+})
+local Tab7 = Window:CreateTab("ループ", 4483345998)
+local players4 = Players:GetPlayers()
+for k7, v7 in pairs(players4) do
+end
+local Dropdown2 = Tab7:CreateDropdown({
+	Name = "対象プレイヤー",
+	CurrentOption = { "" },
+	MultipleOptions = false,
+	Options = { v7.DisplayName .. " (@" .. v7.Name .. ")" },
+	Callback = function(state, arg96)
+		if state then
+			local result3 = state:match("@(.+)%)")
+		end
+	end
+})
+Tab7:CreateButton({
+	Name = "リスト更新",
+	Callback = function(state, arg98)
+		if state then
+			local players5 = Players:GetPlayers()
+			for k8, v8 in pairs(players5) do
+			end
+			Dropdown2:Refresh({ v8.DisplayName .. " (@" .. v8.Name .. ")" })
+		else
+			local players6 = Players:GetPlayers()
+			for k9, v9 in pairs(players6) do
+			end
+			Dropdown2:Refresh({ v9.DisplayName .. " (@" .. v9.Name .. ")" })
+		end
+	end
+})
+Tab7:CreateToggle({
+	Name = "自動吹っ飛ばし",
+	CurrentValue = false,
+	Callback = function(state, arg100)
+		if state then
+			task.spawn(function(...)
+				local child15 = Players:FindFirstChild(result3)
+				local HumanoidRootPart17 = child15.Character:FindFirstChild("HumanoidRootPart")
+				local BodyVelocity3 = Instance.new("BodyVelocity")
+				BodyVelocity3.MaxForce = Vector3.new(999999995904, 999999995904, 999999995904)
+				BodyVelocity3.Velocity = Vector3.new(-30445, 100000, 42894)
+				BodyVelocity3.Parent = HumanoidRootPart17
+				Debris:AddItem(BodyVelocity3, 0.6)
+				task.wait(0.8)
+			end)
+		end
+	end
+})
+local Tab8 = Window:CreateTab("ESP", 4483345998)
+local Folder = Instance.new("Folder")
+Folder.Name = "VoidESP"
+Folder.Parent = CoreGui
+Tab8:CreateToggle({
+	Name = "Box ESP",
+	CurrentValue = false,
+	Callback = function(state, arg102)
+		if state then
+			local players7 = Players:GetPlayers()
+			for k10, v10 in pairs(players7) do
+				local child16 = Folder:FindFirstChild(v10.Name)
+				child16:Destroy()
+				local HumanoidRootPart18 = v10.Character:FindFirstChild("HumanoidRootPart")
+				v10.Character:FindFirstChild("Head")
+				local Folder2 = Instance.new("Folder")
+				Folder2.Name = v10.Name
+				Folder2.Parent = Folder
+				local BoxHandleAdornment = Instance.new("BoxHandleAdornment")
+				BoxHandleAdornment.Name = "Box"
+				BoxHandleAdornment.Adornee = HumanoidRootPart18
+				BoxHandleAdornment.AlwaysOnTop = true
+				BoxHandleAdornment.ZIndex = 5
+				BoxHandleAdornment.Size = Vector3.new(4, 6, 2)
+				BoxHandleAdornment.Transparency = 0.6
+				BoxHandleAdornment.Color3 = Color3.fromHSV(0.49584803581237791, 1, 1)
+				BoxHandleAdornment.Parent = Folder2
+			end
+		else
+			local players8 = Players:GetPlayers()
+			for k11, v11 in pairs(players8) do
+				local child17 = Folder:FindFirstChild(v11.Name)
+				child17:Destroy()
+				v11.Character:FindFirstChild("HumanoidRootPart")
+				v11.Character:FindFirstChild("Head")
+				local Folder3 = Instance.new("Folder")
+				Folder3.Name = v11.Name
+				Folder3.Parent = Folder
+			end
+		end
+	end
+})
+Tab8:CreateToggle({
+	Name = "名前ESP",
+	CurrentValue = false,
+	Callback = function(state, arg104)
+		if state then
+			local players9 = Players:GetPlayers()
+			for k12, v12 in pairs(players9) do
+				local child18 = Folder:FindFirstChild(v12.Name)
+				child18:Destroy()
+				v12.Character:FindFirstChild("HumanoidRootPart")
+				local Head2 = v12.Character:FindFirstChild("Head")
+				local Folder4 = Instance.new("Folder")
+				Folder4.Name = v12.Name
+				Folder4.Parent = Folder
+				local BillboardGui = Instance.new("BillboardGui")
+				BillboardGui.Name = "Name"
+				BillboardGui.Adornee = Head2
+				BillboardGui.Size = UDim2.new(0, 200, 0, 50)
+				BillboardGui.StudsOffset = Vector3.new(0, 3.5, 0)
+				BillboardGui.AlwaysOnTop = true
+				BillboardGui.Parent = Folder4
+				local TextLabel2 = Instance.new("TextLabel")
+				TextLabel2.Size = UDim2.new(1, 0, 1, 0)
+				TextLabel2.BackgroundTransparency = 1
+				TextLabel2.Text = v12.DisplayName
+				TextLabel2.TextColor3 = Color3.fromHSV(0.4964123249053955, 1, 1)
+				TextLabel2.TextStrokeTransparency = 0
+				TextLabel2.TextSize = 16
+				TextLabel2.Font = Enum.Font.GothamBold
+				TextLabel2.Parent = BillboardGui
+			end
+		else
+			local players10 = Players:GetPlayers()
+			for k13, v13 in pairs(players10) do
+				local child19 = Folder:FindFirstChild(v13.Name)
+				child19:Destroy()
+				v13.Character:FindFirstChild("HumanoidRootPart")
+				v13.Character:FindFirstChild("Head")
+				local Folder5 = Instance.new("Folder")
+				Folder5.Name = v13.Name
+				Folder5.Parent = Folder
+			end
+		end
+	end
+})
+Tab8:CreateToggle({
+	Name = "アイコン表示",
+	CurrentValue = false,
+	Callback = function(state, arg106)
+		if state then
+			local players11 = Players:GetPlayers()
+			for k14, v14 in pairs(players11) do
+				local child20 = Folder:FindFirstChild(v14.Name)
+				child20:Destroy()
+				v14.Character:FindFirstChild("HumanoidRootPart")
+				local Head3 = v14.Character:FindFirstChild("Head")
+				local Folder6 = Instance.new("Folder")
+				Folder6.Name = v14.Name
+				Folder6.Parent = Folder
+				local BillboardGui2 = Instance.new("BillboardGui")
+				BillboardGui2.Name = "Icon"
+				BillboardGui2.Adornee = Head3
+				BillboardGui2.Size = UDim2.new(0, 40, 0, 40)
+				BillboardGui2.StudsOffset = Vector3.new(0, 5, 0)
+				BillboardGui2.AlwaysOnTop = true
+				BillboardGui2.Parent = Folder6
+				local ImageLabel = Instance.new("ImageLabel")
+				ImageLabel.Size = UDim2.new(1, 0, 1, 0)
+				ImageLabel.BackgroundTransparency = 1
+				ImageLabel.Image = "https://www.roblox.com/headshot-thumbnail/image?userId=" .. v14.UserId .. "&width=48&height=48&format=png"
+				ImageLabel.Parent = BillboardGui2
+			end
+		else
+			local players12 = Players:GetPlayers()
+			for k15, v15 in pairs(players12) do
+				local child21 = Folder:FindFirstChild(v15.Name)
+				child21:Destroy()
+				v15.Character:FindFirstChild("HumanoidRootPart")
+				v15.Character:FindFirstChild("Head")
+				local Folder7 = Instance.new("Folder")
+				Folder7.Name = v15.Name
+				Folder7.Parent = Folder
+			end
+		end
+	end
+})
+Tab8:CreateToggle({
+	Name = "トレーサー",
+	CurrentValue = false,
+	Callback = function(state, arg108)
+		if state then
+			local players13 = Players:GetPlayers()
+			for k16, v16 in pairs(players13) do
+				local child22 = Folder:FindFirstChild(v16.Name)
+				child22:Destroy()
+				v16.Character:FindFirstChild("HumanoidRootPart")
+				v16.Character:FindFirstChild("Head")
+				local Folder8 = Instance.new("Folder")
+				Folder8.Name = v16.Name
+				Folder8.Parent = Folder
+				local Line = Drawing.new("Line")
+				Line.Thickness = 1.5
+				Line.Visible = true
+				local connection4 = RunService.RenderStepped:Connect(function(deltaTime3)
+					Line.Visible = false
+					connection4:Disconnect()
+				end)
+				Folder8.AncestryChanged:Connect(function(child6, parent)
+				end)
+			end
+		else
+			local players14 = Players:GetPlayers()
+			for k17, v17 in pairs(players14) do
+				local child23 = Folder:FindFirstChild(v17.Name)
+				child23:Destroy()
+				v17.Character:FindFirstChild("HumanoidRootPart")
+				v17.Character:FindFirstChild("Head")
+				local Folder9 = Instance.new("Folder")
+				Folder9.Name = v17.Name
+				Folder9.Parent = Folder
+			end
+		end
+	end
+})
+RunService.RenderStepped:Connect(function(deltaTime4)
+	Folder:GetChildren()
+	Folder2:FindFirstChild("Box")
+	BoxHandleAdornment.Color3 = Color3.fromHSV(0.57166147232055664, 1, 1)
+	Folder2:FindFirstChild("Name")
+	Folder3:FindFirstChild("Box")
+	Folder3:FindFirstChild("Name")
+	Folder4:FindFirstChild("Box")
+	Folder4:FindFirstChild("Name")
+	BillboardGui:FindFirstChild("TextLabel")
+	BillboardGui.TextLabel.TextColor3 = Color3.fromHSV(0.57166147232055664, 1, 1)
+	Folder5:FindFirstChild("Box")
+	Folder5:FindFirstChild("Name")
+	Folder6:FindFirstChild("Box")
+	Folder6:FindFirstChild("Name")
+	Folder7:FindFirstChild("Box")
+	Folder7:FindFirstChild("Name")
+	Folder8:FindFirstChild("Box")
+	Folder8:FindFirstChild("Name")
+	Folder9:FindFirstChild("Box")
+	Folder9:FindFirstChild("Name")
+	Folder10:FindFirstChild("Box")
+	Folder10:FindFirstChild("Name")
+end)
+Players.PlayerAdded:Connect(function(player)
+	player.CharacterAdded:Connect(function(character3)
+		task.wait(1)
+		local child31 = Folder:FindFirstChild(player.Name)
+		child31:Destroy()
+		player.Character:FindFirstChild("HumanoidRootPart")
+		player.Character:FindFirstChild("Head")
+		local Folder12 = Instance.new("Folder")
+		Folder12.Name = player.Name
+		Folder12.Parent = Folder
+	end)
+end)
+Players.PlayerRemoving:Connect(function(player2)
+	local child29 = Folder:FindFirstChild(player2.Name)
+	child29:Destroy()
+end)
+local players15 = Players:GetPlayers()
+for k18, v18 in pairs(players15) do
+	v18.CharacterAdded:Connect(function(character2)
+		task.wait(1)
+		local child30 = Folder:FindFirstChild(v18.Name)
+		child30:Destroy()
+		v18.Character:FindFirstChild("HumanoidRootPart")
+		v18.Character:FindFirstChild("Head")
+		local Folder11 = Instance.new("Folder")
+		Folder11.Name = v18.Name
+		Folder11.Parent = Folder
+	end)
+	local child24 = Folder:FindFirstChild(v18.Name)
+	child24:Destroy()
+	v18.Character:FindFirstChild("HumanoidRootPart")
+	v18.Character:FindFirstChild("Head")
+	local Folder10 = Instance.new("Folder")
+	Folder10.Name = v18.Name
+	Folder10.Parent = Folder
+end
+Players.PlayerAdded:Connect(function(player3)
+	task.wait(0.5)
+	local players18 = Players:GetPlayers()
+	for k21, v21 in pairs(players18) do
+	end
+	Dropdown:Refresh({ v21.DisplayName .. " (@" .. v21.Name .. ")" })
+	local players19 = Players:GetPlayers()
+	for k22, v22 in pairs(players19) do
+	end
+	Dropdown2:Refresh({ v22.DisplayName .. " (@" .. v22.Name .. ")" })
+end)
+Players.PlayerRemoving:Connect(function(player4)
+	task.wait(0.5)
+	local players20 = Players:GetPlayers()
+	for k23, v23 in pairs(players20) do
+	end
+	Dropdown:Refresh({ v23.DisplayName .. " (@" .. v23.Name .. ")" })
+	local players21 = Players:GetPlayers()
+	for k24, v24 in pairs(players21) do
+	end
+	Dropdown2:Refresh({ v24.DisplayName .. " (@" .. v24.Name .. ")" })
+end)
+print("Void Hub 読み込み完了")
