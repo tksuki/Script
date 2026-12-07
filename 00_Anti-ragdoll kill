@@ -1,0 +1,117 @@
+local Players = game:GetService("Players")
+local Workspace = game:GetService("Workspace")
+local LocalPlayer = Players.LocalPlayer
+
+local antiRagdollKill = true
+
+local arkConns = {}
+local arkCharParts = {}
+
+local function arkCleanup()
+    for _, conn in ipairs(arkConns) do
+        pcall(function() conn:Disconnect() end)
+    end
+    table.clear(arkConns)
+    table.clear(arkCharParts)
+end
+
+local function arkTrack(conn)
+    table.insert(arkConns, conn)
+    return conn
+end
+
+local function arkRefreshCharParts(char)
+    table.clear(arkCharParts)
+    if not char then return end
+    for _, desc in ipairs(char:GetDescendants()) do
+        if desc:IsA("BasePart") then
+            arkCharParts[desc] = true
+        end
+    end
+    arkTrack(char.DescendantAdded:Connect(function(desc)
+        if antiRagdollKill and desc:IsA("BasePart") then
+            arkCharParts[desc] = true
+        end
+    end))
+    arkTrack(char.DescendantRemoving:Connect(function(desc)
+        arkCharParts[desc] = nil
+    end))
+end
+
+local function arkCheckJoint(joint)
+    if not antiRagdollKill or not joint or not joint.Parent then return end
+    if not (joint:IsA("WeldConstraint") or joint:IsA("JointInstance")) then return end
+
+    local p0 = joint.Part0
+    local p1 = joint.Part1
+    if not p0 or not p1 then return end
+
+    local p0Mine = arkCharParts[p0] == true
+    local p1Mine = arkCharParts[p1] == true
+    if p0Mine == p1Mine then return end
+
+    local otherPart = p0Mine and p1 or p0
+    local myFolder = Workspace:FindFirstChild(LocalPlayer.Name .. "SpawnedInToys")
+    if myFolder and (otherPart:IsDescendantOf(myFolder) or joint:IsDescendantOf(myFolder)) then
+        return
+    end
+
+    local waypoints = Workspace:FindFirstChild("Waypoints")
+    if waypoints and (otherPart:IsDescendantOf(waypoints) or joint:IsDescendantOf(waypoints)) then
+        return
+    end
+
+    pcall(function() joint:Destroy() end)
+
+    local otherModel = otherPart:FindFirstAncestorOfClass("Model")
+    local otherPlayer = otherModel and Players:GetPlayerFromCharacter(otherModel)
+    if not otherPlayer then
+        pcall(function() otherPart:Destroy() end)
+    end
+end
+
+local function arkWatchJoint(joint)
+    if not (joint:IsA("WeldConstraint") or joint:IsA("JointInstance")) then return end
+    arkCheckJoint(joint)
+    if joint.Parent then
+        local c0, c1
+        c0 = joint:GetPropertyChangedSignal("Part0"):Connect(function()
+            arkCheckJoint(joint)
+            if not joint.Parent and c0 then c0:Disconnect() end
+        end)
+        c1 = joint:GetPropertyChangedSignal("Part1"):Connect(function()
+            arkCheckJoint(joint)
+            if not joint.Parent and c1 then c1:Disconnect() end
+        end)
+        arkTrack(c0)
+        arkTrack(c1)
+    end
+end
+
+if LocalPlayer.Character then
+    arkRefreshCharParts(LocalPlayer.Character)
+end
+
+arkTrack(LocalPlayer.CharacterAdded:Connect(function(char)
+    arkRefreshCharParts(char)
+    task.defer(function()
+        if not antiRagdollKill then return end
+        for _, desc in ipairs(Workspace:GetDescendants()) do
+            if desc:IsA("WeldConstraint") or desc:IsA("JointInstance") then
+                arkCheckJoint(desc)
+            end
+        end
+    end)
+end))
+
+arkTrack(Workspace.DescendantAdded:Connect(function(desc)
+    if antiRagdollKill and (desc:IsA("WeldConstraint") or desc:IsA("JointInstance")) then
+        arkWatchJoint(desc)
+    end
+end))
+
+for _, desc in ipairs(Workspace:GetDescendants()) do
+    if desc:IsA("WeldConstraint") or desc:IsA("JointInstance") then
+        arkCheckJoint(desc)
+    end
+end
