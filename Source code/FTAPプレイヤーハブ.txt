@@ -1,0 +1,1691 @@
+local ancestryChanged64 = game:GetService("HttpService").AncestryChanged
+local ancestryChanged65 = game:GetService("HttpService").AncestryChanged
+local ancestryChanged70 = game:GetService("RunService").AncestryChanged
+local ancestryChanged71 = game:GetService("RunService").AncestryChanged
+local UILibrary = loadstring(game:HttpGet("https://pastebin.com/raw/tcRN62qd"))()
+task.spawn(function(...)
+    local sendAsync76 = game:GetService("TextChatService").TextChannels.RBXGeneral.SendAsync 
+end)
+local window1 = UILibrary:MakeWindow({
+    Name = "Player Hub",
+    IntroEnabled = false,
+    SaveConfig = false
+})
+local tab2 = window1:MakeTab({ Name = "Anti", Icon = "rbxassetid://7734056608" })
+local tab3 = window1:MakeTab({ Name = "Grab", Icon = "rbxassetid://7733955740" })
+local tab4 = window1:MakeTab({ Name = "Blobman", Icon = "rbxassetid://7734058599" })
+local tab5 = window1:MakeTab({ Name = "Character", Icon = "rbxassetid://7743871002" })
+local tab6 = window1:MakeTab({ Name = "Explosion", Icon = "rbxassetid://17837704089" })
+local tab7 = window1:MakeTab({ Name = "Fun", Icon = "rbxassetid://7733917120" })
+local tab8 = window1:MakeTab({ Name = "Break", Icon = "rbxassetid://16570630989" })
+local tab9 = window1:MakeTab({ Name = "All", Icon = "rbxassetid://7733917120" })
+local tab10 = window1:MakeTab({ Name = "Loop", Icon = "rbxassetid://7733964640" })
+local tab11 = window1:MakeTab({ Name = "ESP", Icon = "rbxassetid://7733774602" })
+local section12 = tab2:AddSection({ Name = "Anti Grab & Anti Kill" })
+local LocalPlayer = game.Players.LocalPlayer
+local toggle13 = tab2:AddToggle({
+    Name = "Anti Grab",
+    Default = false,
+    Callback = function(state)
+        local conn79
+        local conn96
+        local conn99
+        local conn104
+        if state then
+            conn79 = LocalPlayer.IsHeld:GetPropertyChangedSignal("Value"):Connect(function()
+                task.spawn(function(...)
+                    while true do
+                        task.wait() 
+                    end 
+                end)
+                task.spawn(function(...)
+                    cameraSubject1282.Sit = false
+                    game.Players.LocalPlayer.Character.HumanoidRootPart.Anchored = true
+                    game.Players.LocalPlayer.Character.HumanoidRootPart.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
+                    game.Players.LocalPlayer.Character.HumanoidRootPart.AssemblyAngularVelocity = Vector3.new(0, 0, 0)
+                    task.wait()
+                    cameraSubject1282.Sit = false
+                    game.Players.LocalPlayer.Character.HumanoidRootPart.Anchored = true
+                    game.Players.LocalPlayer.Character.HumanoidRootPart.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
+                    game.Players.LocalPlayer.Character.HumanoidRootPart.AssemblyAngularVelocity = Vector3.new(0, 0, 0)
+                    task.wait()
+                    game.Players.LocalPlayer.Character.HumanoidRootPart.Anchored = false 
+                end) 
+            end)
+            task.spawn(function(...)
+                conn87:Disconnect()
+                game.Players.LocalPlayer.Character.Head.Anchored = false
+                game.Players.LocalPlayer.Character.Head.PartOwner.Anchored = false
+                game.Players.LocalPlayer.Character.Torso.Anchored = false
+                game.Players.LocalPlayer.Character.Torso.PartOwner.Anchored = false
+                game.Players.LocalPlayer.Character.HumanoidRootPart.Anchored = false
+                game.Players.LocalPlayer.Character.HumanoidRootPart.PartOwner.Anchored = false
+                game.Players.LocalPlayer.Character.HumanoidRootPart.FirePlayerPart.Anchored = false
+                game.Players.LocalPlayer.Character["Left Leg"].Anchored = false
+                game.Players.LocalPlayer.Character["Left Leg"].PartOwner.Anchored = false
+                game.Players.LocalPlayer.Character["Right Leg"].Anchored = false
+                game.Players.LocalPlayer.Character["Right Leg"].PartOwner.Anchored = false
+                game.Players.LocalPlayer.Character["Left Arm"].Anchored = false
+                game.Players.LocalPlayer.Character["Left Arm"].PartOwner.Anchored = false
+                game.Players.LocalPlayer.Character["Right Arm"].Anchored = false
+                game.Players.LocalPlayer.Character["Right Arm"].PartOwner.Anchored = false
+                game.Players.LocalPlayer.Character.Humanoid.Ragdolled.Anchored = false
+                game.Players.LocalPlayer.Character.Humanoid.PartOwner.Anchored = false
+                game.Players.LocalPlayer.Character.Animate.PartOwner.Anchored = false
+                character662.CamPart.Anchored = false
+                conn104 = game.Players.LocalPlayer.Character.Humanoid.Ragdolled:GetPropertyChangedSignal("Value"):Connect(function() end) 
+            end)
+            conn96 = LocalPlayer.CharacterAdded:Connect(function() end)
+            conn99 = game:GetService("RunService").Heartbeat:Connect(function() end)
+        else
+            conn96:Disconnect()
+            conn79:Disconnect()
+            game.Players.LocalPlayer.Character.Head.Anchored = false
+            game.Players.LocalPlayer.Character.Head.PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character.Torso.Anchored = false
+            game.Players.LocalPlayer.Character.Torso.PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character.HumanoidRootPart.Anchored = false
+            game.Players.LocalPlayer.Character.HumanoidRootPart.PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character.HumanoidRootPart.FirePlayerPart.Anchored = false
+            game.Players.LocalPlayer.Character["Left Leg"].Anchored = false
+            game.Players.LocalPlayer.Character["Left Leg"].PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character["Right Leg"].Anchored = false
+            game.Players.LocalPlayer.Character["Right Leg"].PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character["Left Arm"].Anchored = false
+            game.Players.LocalPlayer.Character["Left Arm"].PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character["Right Arm"].Anchored = false
+            game.Players.LocalPlayer.Character["Right Arm"].PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character.Humanoid.Ragdolled.Anchored = false
+            game.Players.LocalPlayer.Character.Humanoid.PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character.Animate.PartOwner.Anchored = false
+            character662.CamPart.Anchored = false
+            conn104:Disconnect()
+            game.Players.LocalPlayer.Character.Head.Anchored = false
+            game.Players.LocalPlayer.Character.Head.PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character.Torso.Anchored = false
+            game.Players.LocalPlayer.Character.Torso.PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character.HumanoidRootPart.Anchored = false
+            game.Players.LocalPlayer.Character.HumanoidRootPart.PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character.HumanoidRootPart.FirePlayerPart.Anchored = false
+            game.Players.LocalPlayer.Character["Left Leg"].Anchored = false
+            game.Players.LocalPlayer.Character["Left Leg"].PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character["Right Leg"].Anchored = false
+            game.Players.LocalPlayer.Character["Right Leg"].PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character["Left Arm"].Anchored = false
+            game.Players.LocalPlayer.Character["Left Arm"].PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character["Right Arm"].Anchored = false
+            game.Players.LocalPlayer.Character["Right Arm"].PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character.Humanoid.Ragdolled.Anchored = false
+            game.Players.LocalPlayer.Character.Humanoid.PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character.Animate.PartOwner.Anchored = false
+            character662.CamPart.Anchored = false
+            game.Players.LocalPlayer.Character.HumanoidRootPart.Anchored = false
+            conn99:Disconnect()
+        end 
+    end
+})
+local toggle14 = tab2:AddToggle({
+    Name = "Simple Anti Kill",
+    Default = false,
+    Callback = function(state)
+        local conn116
+        if state then
+            conn116 = game:GetService("RunService").Heartbeat:Connect(function() end)
+        else
+            conn116:Disconnect()
+            game.Players.LocalPlayer.Character.HumanoidRootPart.Anchored = false
+        end 
+    end
+})
+local toggle15 = tab2:AddToggle({
+    Name = "Anti Kill (Bypass)",
+    Default = false,
+    Callback = function(state)
+        if state then
+            workspace.FallenPartsDestroyHeight = 0 / 0
+            local instPart123 = Instance.new("Part")
+            instPart123.Name = "BypassCameraTarget"
+            instPart123.Size = Vector3.new(1, 1, 1)
+            instPart123.Transparency = 1
+            instPart123.Anchored = true
+            instPart123.CanCollide = false
+            local cFrame125 = game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame
+            instPart123.CFrame = cFrame125
+            workspace.CurrentCamera.CameraSubject = instPart123
+            workspace.CurrentCamera.CameraType = Enum.CameraType.Custom
+            game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(4327.84375, -9996.7, -8962.302734375)
+            local waitres132 = game:GetService("RunService").RenderStepped:Wait()
+            task.wait(0.017036666666666665)
+        else
+            game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(100, 3.3, 100)
+            workspace.FallenPartsDestroyHeight = -500
+            workspace.CurrentCamera.CameraSubject = cameraSubject1282
+            workspace.CurrentCamera.CameraType = Enum.CameraType.Custom
+        end 
+    end
+})
+local section16 = tab2:AddSection({ Name = "Auto Attack" })
+local toggle17 = tab2:AddToggle({
+    Name = "Auto Attack",
+    Default = false,
+    Callback = function(state)
+        if state then
+            task.spawn(function(...)
+                while true do
+                    task.wait(0.05) 
+                end 
+            end)
+        end 
+    end
+})
+local section18 = tab2:AddSection({ Name = "Gucci" })
+local toggle19 = tab2:AddToggle({
+    Name = "Seatless Gucci",
+    Default = false,
+    Callback = function(state)
+        if state then
+            task.spawn(function(...)
+                local partOwner156 = game.Players.LocalPlayer.Character["Left Leg"].PartOwner
+                local value157 = game.Players.LocalPlayer.Character["Left Leg"].PartOwner.Value
+                local partOwner158 = game.Players.LocalPlayer.Character["Right Leg"].PartOwner
+                local value159 = game.Players.LocalPlayer.Character["Right Leg"].PartOwner.Value
+                local partOwner160 = game.Players.LocalPlayer.Character["Left Arm"].PartOwner
+                local value161 = game.Players.LocalPlayer.Character["Left Arm"].PartOwner.Value
+                local partOwner162 = game.Players.LocalPlayer.Character["Right Arm"].PartOwner
+                local value163 = game.Players.LocalPlayer.Character["Right Arm"].PartOwner.Value
+                cameraSubject1282.AutoRotate = true
+                character662.CamPart.PartOwner.Value = ""
+                task.wait()
+                local partOwner200 = game.Players.LocalPlayer.Character["Left Leg"].PartOwner
+                local value201 = game.Players.LocalPlayer.Character["Left Leg"].PartOwner.Value
+                local partOwner202 = game.Players.LocalPlayer.Character["Right Leg"].PartOwner
+                local value203 = game.Players.LocalPlayer.Character["Right Leg"].PartOwner.Value
+                local partOwner204 = game.Players.LocalPlayer.Character["Left Arm"].PartOwner
+                local value205 = game.Players.LocalPlayer.Character["Left Arm"].PartOwner.Value
+                local partOwner206 = game.Players.LocalPlayer.Character["Right Arm"].PartOwner
+                local value207 = game.Players.LocalPlayer.Character["Right Arm"].PartOwner.Value
+                task.wait() 
+            end)
+        end 
+    end
+})
+local localPlayer220 = game.Players.LocalPlayer
+local toggle20 = tab2:AddToggle({
+    Name = "Train Gucci",
+    Default = false,
+    Callback = function(state)
+    end
+})
+localPlayer220.CharacterAdded:Connect(function() end)
+task.spawn(function(...)
+    while true do
+        task.wait(0.016) 
+    end
+    task.wait(0.016)
+    while true do
+        local character_12 = localPlayer1536.Character 
+    end 
+end)
+game:GetService("RunService").Heartbeat:Connect(function() end)
+local localPlayer230 = game.Players.LocalPlayer
+local toggle21 = tab2:AddToggle({
+    Name = "Ragdoll Gucci",
+    Default = false,
+    Callback = function(state)
+        local conn233
+        if state then
+            conn233 = localPlayer230.CharacterAdded:Connect(function() end)
+            task.spawn(function(...)
+                while true do
+                    task.wait(0.1) 
+                end 
+            end)
+            task.spawn(function(...)
+                game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(0, -35524763.5, 0)
+                task.wait(0.01)
+                task.wait()
+                task.wait(0.5)
+                game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(100, 3.3, 100) 
+            end)
+        else
+            conn233:Disconnect()
+            game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(100, 3.3, 100)
+        end 
+    end
+})
+local section22 = tab2:AddSection({ Name = "Input" })
+local localPlayer247 = game.Players.LocalPlayer
+local toggle23 = tab2:AddToggle({
+    Name = "Anti Input",
+    Default = false,
+    Callback = function(state)
+        local conn250
+        local conn253
+        if state then
+            conn250 = game:GetService("RunService").Heartbeat:Connect(function() end)
+            conn253 = localPlayer247.CharacterAdded:Connect(function() end)
+            print("Protection active (Banjo).")
+        else
+            conn250:Disconnect()
+            conn253:Disconnect()
+            print("Protection stopped.")
+        end 
+    end
+})
+local toggle24 = tab2:AddToggle({
+    Name = "Anti Input Break",
+    Default = false,
+    Callback = function(state)
+        local conn258
+        local conn261
+        if state then
+            conn258 = workspace.ChildAdded:Connect(function() end)
+            conn261 = game:GetService("RunService").Heartbeat:Connect(function() end)
+        else
+            conn261:Disconnect()
+            conn258:Disconnect()
+        end 
+    end
+})
+local section25 = tab2:AddSection({ Name = "Anti Blobman" })
+local toggle26 = tab2:AddToggle({
+    Name = "Anti Blobman Aura",
+    Default = false,
+    Callback = function(state)
+        local conn266
+        if state then
+            conn266 = game:GetService("RunService").Heartbeat:Connect(function() end)
+        else
+            conn266:Disconnect()
+        end 
+    end
+})
+local toggle27 = tab2:AddToggle({
+    Name = "Anti Blobman Kill",
+    Default = false,
+    Callback = function(state)
+        if state then
+            task.spawn(function(...)
+                local waitres273 = game:GetService("RunService").Heartbeat:Wait()
+                task.wait(0.017406666666666668)
+                local waitres277 = game:GetService("RunService").Heartbeat:Wait()
+                task.wait(0.017776666666666666) 
+            end)
+        end 
+    end
+})
+local section28 = tab2:AddSection({ Name = "Anti Ragdoll" })
+local localPlayer280 = game.Players.LocalPlayer
+localPlayer280.CharacterAdded:Connect(function() end)
+local toggle29 = tab2:AddToggle({
+    Name = "Anti Ragdoll",
+    Default = false,
+    Callback = function(state)
+        local conn294
+        local conn297
+        local conn302
+        local conn306
+        local conn311
+        if state then
+            cameraSubject1282.BreakJointsOnDeath = false
+            cameraSubject1282.AutoRotate = true
+            cameraSubject1282.PlatformStand = false
+            conn294 = cameraSubject1282.HealthChanged:Connect(function() end)
+            local died296 = cameraSubject1282.Died
+            conn297 = died296:Connect(function()
+                task.spawn(function(...)
+                    while true do
+                        task.wait(0.1) 
+                    end
+                    task.wait(0.1) 
+                end) 
+            end)
+            conn302 = cameraSubject1282:GetPropertyChangedSignal("AutoRotate"):Connect(function() local autoRotate304 = cameraSubject1282.AutoRotate end)
+            conn306 = cameraSubject1282:GetPropertyChangedSignal("PlatformStand"):Connect(function() local platformStand308 = cameraSubject1282.PlatformStand end)
+            conn311 = game:GetService("RunService").RenderStepped:Connect(function() end)
+        else
+            conn294:Disconnect()
+            conn297:Disconnect()
+            conn302:Disconnect()
+            conn306:Disconnect()
+            conn311:Disconnect()
+        end 
+    end
+})
+local localPlayer315 = game.Players.LocalPlayer
+local toggle30 = tab2:AddToggle({
+    Name = "Anti Ragdoll (On Blob)",
+    Flag = "AntiRagdoll",
+    Default = false,
+    Callback = function(state)
+        local conn319
+        local conn324
+        if state then
+            conn319 = cameraSubject1282:GetPropertyChangedSignal("SeatPart"):Connect(function() local seatPart321 = cameraSubject1282.SeatPart end)
+            conn324 = localPlayer315.CharacterAdded:Connect(function() end)
+        else
+            conn324:Disconnect()
+            conn319:Disconnect()
+        end 
+    end
+})
+local section31 = tab2:AddSection({ Name = "Other" })
+local localPlayer326 = game.Players.LocalPlayer
+local toggle32 = tab2:AddToggle({
+    Name = "Anti Explosion",
+    Default = false,
+    Callback = function(state)
+        local conn335
+        local conn338
+        if state then
+            task.spawn(function(...)
+                conn330:Disconnect()
+                game.Players.LocalPlayer.Character.Head.Anchored = false
+                game.Players.LocalPlayer.Character.Head.PartOwner.Anchored = false
+                game.Players.LocalPlayer.Character.Torso.Anchored = false
+                game.Players.LocalPlayer.Character.Torso.PartOwner.Anchored = false
+                game.Players.LocalPlayer.Character.HumanoidRootPart.Anchored = false
+                game.Players.LocalPlayer.Character.HumanoidRootPart.PartOwner.Anchored = false
+                game.Players.LocalPlayer.Character.HumanoidRootPart.FirePlayerPart.Anchored = false
+                game.Players.LocalPlayer.Character["Left Leg"].Anchored = false
+                game.Players.LocalPlayer.Character["Left Leg"].PartOwner.Anchored = false
+                game.Players.LocalPlayer.Character["Right Leg"].Anchored = false
+                game.Players.LocalPlayer.Character["Right Leg"].PartOwner.Anchored = false
+                game.Players.LocalPlayer.Character["Left Arm"].Anchored = false
+                game.Players.LocalPlayer.Character["Left Arm"].PartOwner.Anchored = false
+                game.Players.LocalPlayer.Character["Right Arm"].Anchored = false
+                game.Players.LocalPlayer.Character["Right Arm"].PartOwner.Anchored = false
+                game.Players.LocalPlayer.Character.Humanoid.Ragdolled.Anchored = false
+                game.Players.LocalPlayer.Character.Humanoid.PartOwner.Anchored = false
+                game.Players.LocalPlayer.Character.Animate.PartOwner.Anchored = false
+                character662.CamPart.Anchored = false
+                character662.CamPart.PartOwner.Anchored = false
+                conn338 = game.Players.LocalPlayer.Character.Humanoid.Ragdolled:GetPropertyChangedSignal("Value"):Connect(function()
+                    local value340 = game.Players.LocalPlayer.Character.Humanoid.Ragdolled.Value
+                    game.Players.LocalPlayer.Character.Head.Anchored = value340
+                    game.Players.LocalPlayer.Character.Head.PartOwner.Anchored = 0
+                    game.Players.LocalPlayer.Character.Torso.Anchored = 0
+                    game.Players.LocalPlayer.Character.Torso.PartOwner.Anchored = 0
+                    game.Players.LocalPlayer.Character.HumanoidRootPart.Anchored = 0
+                    game.Players.LocalPlayer.Character.HumanoidRootPart.PartOwner.Anchored = 0
+                    game.Players.LocalPlayer.Character.HumanoidRootPart.FirePlayerPart.Anchored = 0
+                    game.Players.LocalPlayer.Character["Left Leg"].Anchored = 0
+                    game.Players.LocalPlayer.Character["Left Leg"].PartOwner.Anchored = 0
+                    game.Players.LocalPlayer.Character["Right Leg"].Anchored = 0
+                    game.Players.LocalPlayer.Character["Right Leg"].PartOwner.Anchored = 0
+                    game.Players.LocalPlayer.Character["Left Arm"].Anchored = 0
+                    game.Players.LocalPlayer.Character["Left Arm"].PartOwner.Anchored = 0
+                    game.Players.LocalPlayer.Character["Right Arm"].Anchored = 0
+                    game.Players.LocalPlayer.Character["Right Arm"].PartOwner.Anchored = 0
+                    game.Players.LocalPlayer.Character.Humanoid.Ragdolled.Anchored = 0
+                    game.Players.LocalPlayer.Character.Humanoid.PartOwner.Anchored = 0
+                    game.Players.LocalPlayer.Character.Animate.PartOwner.Anchored = 0
+                    character662.CamPart.Anchored = 0
+                    character662.CamPart.PartOwner.Anchored = 0 
+                end)
+                local value341 = game.Players.LocalPlayer.Character.Humanoid.Ragdolled.Value
+                game.Players.LocalPlayer.Character.Head.Anchored = value341
+                game.Players.LocalPlayer.Character.Head.PartOwner.Anchored = 0
+                game.Players.LocalPlayer.Character.Torso.Anchored = 0
+                game.Players.LocalPlayer.Character.Torso.PartOwner.Anchored = 0
+                game.Players.LocalPlayer.Character.HumanoidRootPart.Anchored = 0
+                game.Players.LocalPlayer.Character.HumanoidRootPart.PartOwner.Anchored = 0
+                game.Players.LocalPlayer.Character.HumanoidRootPart.FirePlayerPart.Anchored = 0
+                game.Players.LocalPlayer.Character["Left Leg"].Anchored = 0
+                game.Players.LocalPlayer.Character["Left Leg"].PartOwner.Anchored = 0
+                game.Players.LocalPlayer.Character["Right Leg"].Anchored = 0
+                game.Players.LocalPlayer.Character["Right Leg"].PartOwner.Anchored = 0
+                game.Players.LocalPlayer.Character["Left Arm"].Anchored = 0
+                game.Players.LocalPlayer.Character["Left Arm"].PartOwner.Anchored = 0
+                game.Players.LocalPlayer.Character["Right Arm"].Anchored = 0
+                game.Players.LocalPlayer.Character["Right Arm"].PartOwner.Anchored = 0
+                game.Players.LocalPlayer.Character.Humanoid.Ragdolled.Anchored = 0
+                game.Players.LocalPlayer.Character.Humanoid.PartOwner.Anchored = 0
+                game.Players.LocalPlayer.Character.Animate.PartOwner.Anchored = 0
+                character662.CamPart.Anchored = 0
+                character662.CamPart.PartOwner.Anchored = 0 
+            end)
+            conn335 = localPlayer326.CharacterAdded:Connect(function() end)
+        else
+            conn335:Disconnect()
+            conn338:Disconnect()
+            game.Players.LocalPlayer.Character.Head.Anchored = false
+            game.Players.LocalPlayer.Character.Head.PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character.Torso.Anchored = false
+            game.Players.LocalPlayer.Character.Torso.PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character.HumanoidRootPart.Anchored = false
+            game.Players.LocalPlayer.Character.HumanoidRootPart.PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character.HumanoidRootPart.FirePlayerPart.Anchored = false
+            game.Players.LocalPlayer.Character["Left Leg"].Anchored = false
+            game.Players.LocalPlayer.Character["Left Leg"].PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character["Right Leg"].Anchored = false
+            game.Players.LocalPlayer.Character["Right Leg"].PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character["Left Arm"].Anchored = false
+            game.Players.LocalPlayer.Character["Left Arm"].PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character["Right Arm"].Anchored = false
+            game.Players.LocalPlayer.Character["Right Arm"].PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character.Humanoid.Ragdolled.Anchored = false
+            game.Players.LocalPlayer.Character.Humanoid.PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character.Animate.PartOwner.Anchored = false
+            character662.CamPart.Anchored = false
+            character662.CamPart.PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character.Head.Anchored = false
+            game.Players.LocalPlayer.Character.Head.PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character.Torso.Anchored = false
+            game.Players.LocalPlayer.Character.Torso.PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character.HumanoidRootPart.Anchored = false
+            game.Players.LocalPlayer.Character.HumanoidRootPart.PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character.HumanoidRootPart.FirePlayerPart.Anchored = false
+            game.Players.LocalPlayer.Character["Left Leg"].Anchored = false
+            game.Players.LocalPlayer.Character["Left Leg"].PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character["Right Leg"].Anchored = false
+            game.Players.LocalPlayer.Character["Right Leg"].PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character["Left Arm"].Anchored = false
+            game.Players.LocalPlayer.Character["Left Arm"].PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character["Right Arm"].Anchored = false
+            game.Players.LocalPlayer.Character["Right Arm"].PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character.Humanoid.Ragdolled.Anchored = false
+            game.Players.LocalPlayer.Character.Humanoid.PartOwner.Anchored = false
+            game.Players.LocalPlayer.Character.Animate.PartOwner.Anchored = false
+            character662.CamPart.Anchored = false
+            character662.CamPart.PartOwner.Anchored = false
+        end 
+    end
+})
+game:GetService("RunService").Heartbeat:Connect(function() end)
+local toggle33 = tab2:AddToggle({
+    Name = "Anti Fire",
+    Default = true,
+    Callback = function(state)
+        if not state then
+            workspace.Map.Hole.PoisonBigHole.ExtinguishPart.CFrame = CFrame.new(0, -35550452, 0)
+        end 
+    end
+})
+local conn352 = workspace.DescendantAdded:Connect(function() end)
+game.Players.LocalPlayer.Character.Head.CanTouch = false
+game.Players.LocalPlayer.Character.Head.CanQuery = false
+game.Players.LocalPlayer.Character.Torso.CanTouch = false
+game.Players.LocalPlayer.Character.Torso.CanQuery = false
+game.Players.LocalPlayer.Character.HumanoidRootPart.CanTouch = false
+game.Players.LocalPlayer.Character.HumanoidRootPart.CanQuery = false
+game.Players.LocalPlayer.Character["Left Leg"].CanTouch = false
+game.Players.LocalPlayer.Character["Left Leg"].CanQuery = false
+game.Players.LocalPlayer.Character["Right Leg"].CanTouch = false
+game.Players.LocalPlayer.Character["Right Leg"].CanQuery = false
+game.Players.LocalPlayer.Character["Left Arm"].CanTouch = false
+game.Players.LocalPlayer.Character["Left Arm"].CanQuery = false
+game.Players.LocalPlayer.Character["Right Arm"].CanTouch = false
+game.Players.LocalPlayer.Character["Right Arm"].CanQuery = false
+character662.CamPart.CanTouch = false
+character662.CamPart.CanQuery = false
+local toggle34 = tab2:AddToggle({
+    Name = "Anti Paint",
+    Flag = "AntiPaint",
+    Default = true,
+    Callback = function(state)
+        local conn356
+        if state then
+            conn356 = workspace.DescendantAdded:Connect(function() end)
+            game.Players.LocalPlayer.Character.Head.CanTouch = false
+            game.Players.LocalPlayer.Character.Head.CanQuery = false
+            game.Players.LocalPlayer.Character.Torso.CanTouch = false
+            game.Players.LocalPlayer.Character.Torso.CanQuery = false
+            game.Players.LocalPlayer.Character.HumanoidRootPart.CanTouch = false
+            game.Players.LocalPlayer.Character.HumanoidRootPart.CanQuery = false
+            game.Players.LocalPlayer.Character["Left Leg"].CanTouch = false
+            game.Players.LocalPlayer.Character["Left Leg"].CanQuery = false
+            game.Players.LocalPlayer.Character["Right Leg"].CanTouch = false
+            game.Players.LocalPlayer.Character["Right Leg"].CanQuery = false
+            game.Players.LocalPlayer.Character["Left Arm"].CanTouch = false
+            game.Players.LocalPlayer.Character["Left Arm"].CanQuery = false
+            game.Players.LocalPlayer.Character["Right Arm"].CanTouch = false
+            game.Players.LocalPlayer.Character["Right Arm"].CanQuery = false
+            character662.CamPart.CanTouch = false
+            character662.CamPart.CanQuery = false
+        else
+            conn352:Disconnect()
+            conn356:Disconnect()
+            game.Players.LocalPlayer.Character.Head.CanTouch = true
+            game.Players.LocalPlayer.Character.Head.CanQuery = true
+            game.Players.LocalPlayer.Character.Torso.CanTouch = true
+            game.Players.LocalPlayer.Character.Torso.CanQuery = true
+            game.Players.LocalPlayer.Character.HumanoidRootPart.CanTouch = true
+            game.Players.LocalPlayer.Character.HumanoidRootPart.CanQuery = true
+            game.Players.LocalPlayer.Character["Left Leg"].CanTouch = true
+            game.Players.LocalPlayer.Character["Left Leg"].CanQuery = true
+            game.Players.LocalPlayer.Character["Right Leg"].CanTouch = true
+            game.Players.LocalPlayer.Character["Right Leg"].CanQuery = true
+            game.Players.LocalPlayer.Character["Left Arm"].CanTouch = true
+            game.Players.LocalPlayer.Character["Left Arm"].CanQuery = true
+            game.Players.LocalPlayer.Character["Right Arm"].CanTouch = true
+            game.Players.LocalPlayer.Character["Right Arm"].CanQuery = true
+            character662.CamPart.CanTouch = true
+            character662.CamPart.CanQuery = true
+        end 
+    end
+})
+local localPlayer358 = game.Players.LocalPlayer
+localPlayer358.CharacterAdded:Connect(function() end)
+local toggle35 = tab2:AddToggle({
+    Name = "Anti Sticky",
+    Default = false,
+    Callback = function(state)
+        if state then
+            workspace.LocalPlayerSpawnedInToys.ChildAdded:Connect(function() end)
+            task.wait(0.05)
+        end 
+    end
+})
+local localPlayer368 = game.Players.LocalPlayer
+local toggle36 = tab2:AddToggle({
+    Name = "Anti Lag",
+    Default = true,
+    Callback = function(state)
+        game.Players.LocalPlayer.PlayerScripts.CharacterAndBeamMove.Disabled = state 
+    end
+})
+local toggle37 = tab2:AddToggle({
+    Name = "Anti Void",
+    Default = true,
+    Callback = function(state)
+        if state then
+            workspace.FallenPartsDestroyHeight = -1e+95
+        else
+            workspace.FallenPartsDestroyHeight = -500
+        end 
+    end
+})
+local section38 = tab2:AddSection({ Name = "Anti Kick" })
+local toggle39 = tab2:AddToggle({
+    Name = "Anti Kick",
+    Default = false,
+    Callback = function(state)
+        local conn380
+        if state then
+            task.spawn(function(...)
+                while true do
+                    task.wait(0.005) 
+                end 
+            end)
+            conn380 = localPlayer368.CharacterAdded:Connect(function() end)
+        else
+            conn380:Disconnect()
+        end 
+    end
+})
+local toggle40 = tab2:AddToggle({
+    Name = "PCLD Break",
+    Default = true,
+    Callback = function(state)
+        if state then
+            localPlayer368.CharacterAdded:Connect(function() end)
+            cameraSubject1282.Health = 0
+        else
+            localPlayer368.CharacterAdded:Connect(function() end)
+        end 
+    end
+})
+local section41 = tab2:AddSection({ Name = "Target Anti" })
+local dropdown42 = tab2:AddDropdown({
+    Name = "Target Select",
+    Default = {},
+    Options = { "OtherPlayer (@OtherPlayer)" },
+    MultipleSelection = true,
+    Callback = function(option
+    end
+})
+game.Players.PlayerAdded:Connect(function() end)
+game.Players.PlayerRemoving:Connect(function() end)
+local toggle43 = tab2:AddToggle({
+    Name = "Anti-Grab",
+    Default = false,
+    Callback = function(state)
+        if state then
+            task.spawn(function(...)
+                local waitres417 = game:GetService("RunService").RenderStepped:Wait()
+                task.wait(0.018146666666666665)
+                local waitres420 = game:GetService("RunService").RenderStepped:Wait()
+                task.wait(0.018516666666666667) 
+            end)
+        end 
+    end
+})
+local toggle44 = tab2:AddToggle({
+    Name = "Anti-Kick",
+    Default = false,
+    Callback = function(state)
+        if state then
+            task.spawn(function(...)
+                local waitres423 = game:GetService("RunService").RenderStepped:Wait()
+                task.wait(0.017036666666666665)
+                local waitres425 = game:GetService("RunService").RenderStepped:Wait()
+                task.wait(0.017406666666666668) 
+            end)
+        end 
+    end
+})
+local toggle45 = tab3:AddToggle({
+    Name = "Throw",
+    Flag = "ThrowToggle",
+    Default = false,
+    Callback = function(state)
+    end
+})
+local slider46 = tab3:AddSlider({
+    Name = "Throw Strength",
+    Flag = "ThrowStrength",
+    Default = 850,
+    Max = 30000,
+    Min = 0,
+    Increment = 50,
+    Suffix = " Force",
+    Color = Color3.fromRGB(255, 0, 0),
+    Callback = function(value)
+    end
+})
+workspace.ChildAdded:Connect(function() end)
+local toggle47 = tab3:AddToggle({
+    Name = "Spin Grab",
+    Flag = "GrabSpinToggle",
+    Default = false,
+    Callback = function(state)
+    end
+})
+local slider48 = tab3:AddSlider({
+    Name = "Spin Speed",
+    Flag = "GrabSpinSpeed",
+    Default = 25,
+    Range = { 0, 200 },
+    Increment = 5,
+    Suffix = " Speed",
+    Color = Color3.fromRGB(255, 255, 255),
+    Callback = function(value)
+    end
+})
+workspace.ChildAdded:Connect(function() end)
+local toggle49 = tab3:AddToggle({
+    Name = "Kick Grab",
+    Default = false,
+    Callback = function(state)
+        local conn447
+        if state then
+            task.spawn(function(...)
+                while true do
+                    task.wait()
+                    local genv450 = getgenv() 
+                end 
+            end)
+            local genv445 = getgenv()
+            conn447 = game:GetService("UserInputService").InputBegan:Connect(function(input, gameProcessedEvent) end)
+            getgenv().FKeyInputConnection = RBXScriptConnection
+        else
+            local genv455 = getgenv()
+            conn447:Disconnect()
+            local genv456 = getgenv()
+        end 
+    end
+})
+local section50 = tab3:AddSection({ Name = "Line" })
+local toggle51 = tab3:AddToggle({
+    Name = "Rainbow Line",
+    Flag = "RainbowLine",
+    Default = false,
+    Callback = function(state)
+        if state then
+            task.spawn(function(...)
+                while true do
+                    task.wait(0.1) 
+                end 
+            end)
+        end 
+    end
+})
+local section52 = tab3:AddSection({ Name = "Lag" })
+local toggle53 = tab3:AddToggle({
+    Name = "Lag Server",
+    Default = false,
+    Callback = function(state) if state then task.wait() end end
+})
+local localPlayer465 = game.Players.LocalPlayer
+localPlayer465.CharacterAdded:Connect(function() end)
+local section54 = tab3:AddSection({ Name = "Packet Lag" })
+local slider55 = tab3:AddSlider({
+    Name = "Size of Packets to Packet Lag",
+    Flag = "PacketsSize",
+    Default = 0.1,
+    Max = 2.5,
+    Min = 0.01,
+    Increment = 0.01,
+    Color = Color3.fromRGB(255, 150, 0),
+    Save = false,
+    ValueName = "MB",
+    Callback = function(value)
+    end
+})
+local label56 = tab3:AddLabel("Sent packets: 0")
+local toggle57 = tab3:AddToggle({
+    Name = "Packet Lag Server",
+    Default = false,
+    Callback = function(state)
+        if state then
+            task.spawn(function(...)
+                label56:Set("Sent packets:1")
+                task.wait(0.05)
+                label56:Set("Sent packets:2")
+                task.wait(0.05) 
+            end)
+        end 
+    end
+})
+local section58 = tab3:AddSection({ Name = "Destroy Server" })
+local dropdown59 = tab3:AddDropdown({
+    Name = "Height Destruction Mode",
+    Default = "Spawn",
+    Options = { "Spawn", "Heaven" },
+    Callback = function(option)
+        local makenotification60 = UILibrary:MakeNotification({ Name = "Height Mode", Content = "Spawn", Time = 2 }) 
+    end
+})
+local button61 = tab3:AddButton({
+    Name = "Destroy Server",
+    Callback = function()
+        task.spawn(function(...)
+            task.wait(1)
+            local makenotification62 = UILibrary:MakeNotification({ Name = "Destroy", Content = "1 players found", Time = 2 })
+            game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(40, 40, 5)
+            game.Players.LocalPlayer.Character.HumanoidRootPart.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
+            task.wait(0.2)
+            task.wait()
+            humanoidRootPart1275.CFrame = CFrame.new(40, 35, 0)
+            humanoidRootPart1275.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
+            humanoidRootPart1275.Velocity = Vector3.new(0, 0, 0)
+            local instBodyPosition565 = Instance.new("BodyPosition")
+            instBodyPosition565.MaxForce = Vector3.new(8999999488, 8999999488, 8999999488)
+            instBodyPosition565.P = 50000000
+            instBodyPosition565.Position = Vector3.new(40, 35, 0)
+            instBodyPosition565.Parent = humanoidRootPart1275
+            task.wait()
+            local makenotification73 = UILibrary:MakeNotification({
+                Name = "Destroy",
+                Content = "Executing line destruction...",
+                Time = 2
+            })
+            task.wait() 
+        end)
+        task.wait() 
+    end
+})
+local section63 = tab4:AddSection({ Name = "Blobman Aura" })
+local toggle64 = tab4:AddToggle({
+    Name = "Speed/Jump Control Aura",
+    Default = false,
+    Callback = function(state)
+        if state then
+            task.spawn(function(...)
+                Players.OtherPlayer.Character.Humanoid.WalkSpeed = 16
+                Players.OtherPlayer.Character.Humanoid.UseJumpPower = true
+                Players.OtherPlayer.Character.Humanoid.JumpPower = 50
+                task.wait(0.01)
+                Players.OtherPlayer.Character.Humanoid.WalkSpeed = 16
+                Players.OtherPlayer.Character.Humanoid.UseJumpPower = true
+                Players.OtherPlayer.Character.Humanoid.JumpPower = 50
+                task.wait(0.01) 
+            end)
+        end 
+    end
+})
+local slider65 = tab4:AddSlider({
+    Name = "Walk Speed",
+    Default = 16,
+    Max = 500,
+    Min = 0,
+    Increment = 1,
+    Color = Color3.fromRGB(255, 255, 255),
+    ValueName = "Speed",
+    Callback = function(value)
+    end
+})
+local slider66 = tab4:AddSlider({
+    Name = "Jump Power",
+    Default = 50,
+    Max = 500,
+    Min = 0,
+    Increment = 1,
+    Color = Color3.fromRGB(255, 255, 255),
+    ValueName = "Power",
+    Callback = function(value)
+    end
+})
+local toggle67 = tab4:AddToggle({
+    Name = "Speed/Jump Aura Whitelist Friends",
+    Default = true,
+    Callback = function(state)
+    end
+})
+local section68 = tab4:AddSection({ Name = "Auto" })
+local toggle69 = tab4:AddToggle({
+    Name = "Auto Sit Blobman",
+    Flag = "AutoSitBlobmanToggle",
+    Default = false,
+    Callback = function(state)
+        if state then
+            task.spawn(function(...)
+                while true do
+                    task.wait(0.5) 
+                end 
+            end)
+        end 
+    end
+})
+local section70 = tab4:AddSection({ Name = "All" })
+workspace.ChildAdded:Connect(function() end)
+local button71 = tab4:AddButton({
+    Name = "\xf0\x9f\x94\x84 BlackHole\xe3\x82\xab\xe3\x82\xa6\xe3\x83\xb3\xe3\x83\x88\xe3\x83\xaa\xe3\x82\xbb\xe3\x83\x83\xe3\x83\x88",
+    Callback = function()
+        local makenotification72 = UILibrary:MakeNotification({
+            Name = "\xe3\x83\xaa\xe3\x82\xbb\xe3\x83\x83\xe3\x83\x88",
+            Content = "BlackHoleKick\xe3\x81\xae\xe3\x82\xab\xe3\x82\xa6\xe3\x83\xb3\xe3\x83\x88\xe3\x82\x92\xe3\x83\xaa\xe3\x82\xbb\xe3\x83\x83\xe3\x83\x88\xe3\x81\x97\xe3\x81\xbe\xe3\x81\x97\xe3\x81\x9f",
+            Time = 2
+        }) 
+    end
+})
+local button74 = tab4:AddButton({
+    Name = "Kick All",
+    Callback = function()
+        print("Kick All\xe3\x83\x9c\xe3\x82\xbf\xe3\x83\xb3\xe3\x81\x8c\xe6\x8a\xbc\xe3\x81\x95\xe3\x82\x8c\xe3\x81\xbe\xe3\x81\x97\xe3\x81\x9f") 
+    end
+})
+tab5:CreateSection("Walkspeed")
+tab5:CreateToggle({
+    Name = "Walkspeed",
+    Flag = "CFrameWalkspeed",
+    CurrentValue = false,
+    Callback = function(state)
+    end
+})
+tab5:CreateSlider({
+    Name = "Speed",
+    Flag = "SpeedMultiplier",
+    CurrentValue = 16,
+    Max = 500,
+    Min = 0,
+    Range = { 0, 500 },
+    Increment = 1,
+    Suffix = " Boost",
+    Callback = function(value)
+    end
+})
+game:GetService("RunService").Heartbeat:Connect(function() end)
+local conn742 = game:GetService("RunService").Heartbeat:Connect(function() end)
+tab5:CreateSection("Jump Power")
+tab5:CreateToggle({
+    Name = "Jump Power",
+    Flag = "JumpToggle",
+    CurrentValue = false,
+    Callback = function(state)
+        local conn746
+        if state then
+            conn742:Disconnect()
+            conn746 = game:GetService("RunService").Heartbeat:Connect(function() end)
+        else
+            conn746:Disconnect()
+            game:GetService("RunService").Heartbeat:Connect(function() end)
+        end 
+    end
+})
+tab5:CreateSlider({
+    Name = "Power",
+    Flag = "JumpSlider",
+    CurrentValue = 50,
+    Max = 500,
+    Min = 0,
+    Range = { 0, 500 },
+    Increment = 5,
+    Suffix = " Power",
+    Callback = function(value)
+    end
+})
+tab5:CreateSection("Inf jump")
+tab5:CreateToggle({
+    Name = "Inf jump",
+    Flag = "InfJump",
+    CurrentValue = false,
+    Callback = function(state)
+    end
+})
+tab5:CreateSection("Teleport")
+local localPlayer753 = game.Players.LocalPlayer
+playerGui775.CAG2.ImageButtonTeleportGucci.MouseButton1Click:Connect(function() end)
+local toggle84 = tab5:AddToggle({
+    Name = "Teleport (F)",
+    Flag = "teleportbind_toggle",
+    Default = false,
+    Save = true,
+    Callback = function(state)
+        if state then
+            playerGui775.CAG2.ImageButtonTeleportGucci.Visible = true
+            playerGui775.CAG2.ImageButtonTeleportGucci.Active = true
+            local cb775 = function() end
+        else
+            playerGui775.CAG2.ImageButtonTeleportGucci.Visible = false
+            playerGui775.CAG2.ImageButtonTeleportGucci.Active = false
+        end 
+    end
+})
+local jumpRequest776 = game:GetService("UserInputService").JumpRequest
+jumpRequest776:Connect(function() end)
+tab5:CreateSection("Noclip")
+tab5:CreateToggle({
+    Name = "Noclip",
+    Flag = "NoclipFlag",
+    CurrentValue = false,
+    Callback = function(state)
+        local conn781
+        if state then
+            conn781 = game:GetService("RunService").Stepped:Connect(function() end)
+        else
+            conn781:Disconnect()
+        end 
+    end
+})
+tab5:CreateSection("FLY")
+tab5:CreateButton({
+    Name = "FLY GUI",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/XNEOFF/FlyGuiV3/main/FlyGuiV3.txt"))() 
+    end
+})
+tab5:CreateSection("Third person")
+tab5:CreateButton({
+    Name = "Third person",
+    Callback = function()
+        localPlayer753.CameraMaxZoomDistance = 99999
+        localPlayer753.CameraMode = Enum.CameraMode.Classic 
+    end
+})
+tab5:CreateSection("Rejoin")
+tab5:CreateButton({ Name = "Rejoin Server", Callback = function()
+    end })
+local section93 = tab6:AddSection({ Name = "Settings" })
+local dropdown94 = tab6:AddDropdown({
+    Name = "Target Select",
+    CurrentOption = { "LocalPlayer (@LocalPlayer)" },
+    Options = { "OtherPlayer (@OtherPlayer)" },
+    MultipleOptions = false,
+    Callback = function(option)
+    end
+})
+local dropdown95 = tab6:AddDropdown({
+    Name = "Explosion Type",
+    Default = "Missile",
+    Options = {
+        "Missile",
+        "Firework",
+        "Void",
+        "Balloon",
+        "Small Present",
+        "Big Present"
+    },
+    Callback = function(option)
+    end
+})
+local slider96 = tab6:AddSlider({
+    Name = "Bomb Amount",
+    Default = 3,
+    Max = 10,
+    Min = 1,
+    Increment = 1,
+    Color = Color3.fromRGB(255, 255, 255),
+    ValueName = "bombs",
+    Callback = function(value)
+    end
+})
+local section97 = tab6:AddSection({ Name = "Auto Explode" })
+local toggle98 = tab6:AddToggle({
+    Name = "Loop Explode",
+    Default = false,
+    Callback = function(state)
+        if state then
+            task.spawn(function(...)
+                task.wait(0.1)
+                task.wait()
+                task.wait(0.02)
+                task.wait(0.15)
+                task.wait(0.2)
+                while true do
+                    local character = localPlayer1009.Character 
+                end 
+            end)
+        else
+            task.wait(0.3)
+        end 
+    end
+})
+game.Players.PlayerAdded:Connect(function() end)
+game.Players.PlayerRemoving:Connect(function() end)
+local localPlayer1009 = game.Players.LocalPlayer
+tab7:CreateDropdown({
+    Name = "Target Select",
+    CurrentOption = { "LocalPlayer (@LocalPlayer)" },
+    Options = {
+        "LocalPlayer (@LocalPlayer)",
+        "OtherPlayer (@OtherPlayer)"
+    },
+    MultipleOptions = false,
+    Callback = function(option
+    end
+})
+local cb1016 = function() end
+game.Players.PlayerAdded:Connect(cb1016)
+game.Players.PlayerRemoving:Connect(cb1016)
+tab7:CreateSection("Sparkler")
+tab7:CreateButton({
+    Name = "Synchronize all fireworks",
+    Callback = function()
+    end
+})
+tab7:CreateButton({ Name = "Unsync", Callback = function()
+    end })
+tab7:CreateSlider({
+    Name = "Height",
+    CurrentValue = 5,
+    Max = 150,
+    Min = -20,
+    Range = { -20, 150 },
+    Increment = 1,
+    Color = Color3.fromRGB(255, 255, 255),
+    Callback = function(value)
+    end
+})
+tab7:CreateSlider({
+    Name = "Radius",
+    CurrentValue = 15,
+    Max = 100,
+    Min = 2,
+    Range = { 2, 100 },
+    Increment = 1,
+    Color = Color3.fromRGB(170, 0, 255),
+    Callback = function(value)
+    end
+})
+tab7:CreateSlider({
+    Name = "Rotation speed",
+    CurrentValue = 2,
+    Max = 20,
+    Min = 0,
+    Range = { 0, 20 },
+    Increment = 0.1,
+    Color = Color3.fromRGB(0, 150, 255),
+    Callback = function(value)
+    end
+})
+tab7:CreateDropdown({
+    Name = "Select shape",
+    CurrentOption = { "\xe6\x83\x91\xe6\x98\x9f" },
+    Options = {
+        "\xe6\x83\x91\xe6\x98\x9f",
+        "\xe7\xab\x9c\xe5\xb7\xbb",
+        "\xe5\x86\x86\xe6\x9f\xb1",
+        "\xe3\x83\x8f\xe3\x83\xbc\xe3\x83\x88"
+    },
+    MultipleOptions = false,
+    Callback = function(option)
+    end
+})
+game:GetService("RunService").RenderStepped:Connect(function() end)
+workspace.ControlSoundEffect.Name = "ControlSoundEffect"
+workspace.ControlSoundEffect.SoundId = "rbxassetid://9126228625"
+workspace.ControlSoundEffect.PlaybackSpeed = 1.25
+game.Lighting.ControlEffectSatur.Name = "ControlEffectSatur"
+game.Lighting.ControlEffectSatur.Enabled = false
+tab7:CreateSection("House Utility")
+tab7:CreateToggle({
+    Name = "Preserve Time",
+    Flag = "autosavehousetimeremaining_toggle",
+    CurrentValue = false,
+    Callback = function(state)
+    end
+})
+tab7:CreateLabel("Time: Checking...")
+task.spawn(function(...)
+    while true do
+        task.wait(1) 
+    end
+    task.wait(1)
+    while true do
+        local plots_1 = workspace.Plots 
+    end 
+end)
+local plots1171 = workspace.Plots
+plots1171.DescendantAdded:Connect(function() end)
+local localPlayer1175 = game.Players.LocalPlayer
+game:GetService("UserInputService").InputBegan:Connect(function(input, gameProcessedEvent) end)
+game:GetService("UserInputService").InputChanged:Connect(function(input, gameProcessedEvent) end)
+tab7:CreateSection("Map")
+local instScreenGui1182 = Instance.new("ScreenGui")
+instScreenGui1182.Name = "PlayerHubMiniMap"
+instScreenGui1182.ResetOnSpawn = false
+instScreenGui1182.Parent = game:GetService("CoreGui")
+local instFrame1183 = Instance.new("Frame")
+instFrame1183.Name = "MapFrame"
+instFrame1183.Size = UDim2.new(0, 300, 0, 300)
+instFrame1183.Position = UDim2.new(0.5, -150, 0.5, -150)
+instFrame1183.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+instFrame1183.BorderSizePixel = 0
+instFrame1183.ClipsDescendants = false
+instFrame1183.Active = true
+instFrame1183.Visible = false
+instFrame1183.Parent = instScreenGui1182
+instFrame1183.InputBegan:Connect(function(input, gameProcessedEvent)
+    local position1187 = instFrame1183.Position 
+end)
+instFrame1183.InputChanged:Connect(function(input, gameProcessedEvent) end)
+game:GetService("UserInputService").InputChanged:Connect(function(input, gameProcessedEvent) end)
+local mouseEnter1194 = instFrame1183.MouseEnter
+mouseEnter1194:Connect(function(x, y) end)
+local mouseLeave1197 = instFrame1183.MouseLeave
+mouseLeave1197:Connect(function(x, y) end)
+instFrame1183.InputBegan:Connect(function(input, gameProcessedEvent) end)
+instFrame1183.InputEnded:Connect(function(input, gameProcessedEvent) end)
+instFrame1183.InputChanged:Connect(function(input, gameProcessedEvent) end)
+local instUICorner1209 = Instance.new("UICorner")
+instUICorner1209.CornerRadius = UDim.new(0, 10)
+instUICorner1209.Parent = instFrame1183
+local instUIStroke1210 = Instance.new("UIStroke")
+instUIStroke1210.Color = Color3.fromRGB(0, 0, 0)
+instUIStroke1210.Thickness = 2.5
+instUIStroke1210.Parent = instFrame1183
+local instTextLabel1211 = Instance.new("TextLabel")
+instTextLabel1211.Name = "PlayerCount"
+instTextLabel1211.Size = UDim2.new(0, 115, 0, 32)
+instTextLabel1211.Position = UDim2.new(1, 0, 0, -38)
+instTextLabel1211.AnchorPoint = Vector2.new(1, 0)
+instTextLabel1211.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+instTextLabel1211.BackgroundTransparency = 0.1
+instTextLabel1211.TextColor3 = Color3.fromRGB(255, 255, 255)
+instTextLabel1211.TextSize = 16
+instTextLabel1211.Font = Enum.Font.GothamBold
+instTextLabel1211.TextStrokeTransparency = 0
+instTextLabel1211.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
+instTextLabel1211.Text = "\xf0\x9f\x91\xa4 Players: 0"
+instTextLabel1211.Parent = instFrame1183
+local instUICorner1212 = Instance.new("UICorner")
+instUICorner1212.CornerRadius = UDim.new(0, 8)
+instUICorner1212.Parent = instTextLabel1211
+local instUIStroke1213 = Instance.new("UIStroke")
+instUIStroke1213.Color = Color3.fromRGB(0, 0, 0)
+instUIStroke1213.Thickness = 2
+instUIStroke1213.Parent = instTextLabel1211
+local instViewportFrame1214 = Instance.new("ViewportFrame")
+instViewportFrame1214.Size = UDim2.new(1, 0, 1, 0)
+instViewportFrame1214.BackgroundTransparency = 1
+instViewportFrame1214.ClipsDescendants = true
+instViewportFrame1214.Parent = instFrame1183
+local instUICorner1215 = Instance.new("UICorner")
+instUICorner1215.CornerRadius = UDim.new(0, 10)
+instUICorner1215.Parent = instViewportFrame1214
+local instCamera1216 = Instance.new("Camera")
+instCamera1216.FieldOfView = 60
+instViewportFrame1214.CurrentCamera = instCamera1216
+instCamera1216.Parent = instViewportFrame1214
+Map.Parent = instViewportFrame1214
+game:GetService("RunService").RenderStepped:Connect(function() end)
+tab7:CreateToggle({
+    Name = "MiniMap (M Key)",
+    Flag = "MiniMapEnabled",
+    CurrentValue = false,
+    Callback = function(state)
+    end
+})
+local section112 = tab7:AddSection({ Name = "Custom Skybox" })
+local toggle113 = tab7:AddToggle({
+    Name = "Enable Custom Skybox",
+    Default = false,
+    Callback = function(state)
+        if state then
+            game.Lighting.Sky.SkyboxBk = "rbxassetid://15502511288"
+            game.Lighting.Sky.SkyboxDn = "rbxassetid://15502508460"
+            game.Lighting.Sky.SkyboxFt = "rbxassetid://15502510289"
+            game.Lighting.Sky.SkyboxLf = "rbxassetid://15502507918"
+            game.Lighting.Sky.SkyboxRt = "rbxassetid://15502509398"
+            game.Lighting.Sky.SkyboxUp = "rbxassetid://15502511911"
+        else
+            game.Lighting.Sky.SkyboxBk = ""
+            game.Lighting.Sky.SkyboxDn = ""
+            game.Lighting.Sky.SkyboxFt = ""
+            game.Lighting.Sky.SkyboxLf = ""
+            game.Lighting.Sky.SkyboxRt = ""
+            game.Lighting.Sky.SkyboxUp = ""
+        end 
+    end
+})
+local dropdown114 = tab7:AddDropdown({
+    Name = "Select Skybox",
+    Default = "Black Storm",
+    Options = {
+        [1] = "Arctic",
+        [10] = "Deep Space 1",
+        [11] = "Deep Space 2",
+        [12] = "Galaxy",
+        [13] = "HD",
+        [14] = "Minecraft",
+        [15] = "Pink",
+        [16] = "Pink Skies",
+        [17] = "Purple Sunset",
+        [18] = "Realistic",
+        [19] = "Red Night",
+        [2] = "Black Cloudy Rain",
+        [20] = "Roblox Default",
+        [21] = "Snow",
+        [22] = "Space",
+        [23] = "Stormy",
+        [24] = "Stylized",
+        [25] = "Summer",
+        [26] = "Sunset",
+        [3] = "Black Storm",
+        [4] = "Blossom Daylight",
+        [5] = "Blue Nebula",
+        [6] = "Blue Night",
+        [7] = "Blue Planet",
+        [8] = "Blue Space",
+        [9] = "Cloudy Rain"
+    },
+    Callback = function(option)
+    end
+})
+local section115 = tab7:AddSection({ Name = "Animation" })
+local dropdown116 = tab7:AddDropdown({
+    Name = "Animation",
+    Default = "Crouch",
+    Options = { "Crouch", "FireFlailAnimation", "Flail", "Type" },
+    Callback = function(option)
+    end
+})
+local toggle117 = tab7:AddToggle({
+    Name = "Play Animation",
+    Default = false,
+    Callback = function(state)
+        if state then
+        else
+            local character1242 = localPlayer1175.Character
+        end 
+    end
+})
+localPlayer1175.CharacterAdded:Connect(function() end)
+local section118 = tab8:AddSection({ Name = "Barrier Break" })
+local toggle119 = tab8:AddToggle({
+    Name = "Auto Barrier Break",
+    Default = false,
+    Callback = function(state)
+        if state then
+            task.spawn(function(...)
+                print("[Debug] \xe3\x82\xb9\xe3\x82\xad\xe3\x83\x83\xe3\x83\x97")
+                task.wait(0.5)
+                print("[Debug] \xe3\x82\xb9\xe3\x82\xad\xe3\x83\x83\xe3\x83\x97")
+                task.wait(0.5) 
+            end)
+        end 
+    end
+})
+local localPlayer1248 = game.Players.LocalPlayer
+local character1250 = localPlayer1248.Character
+task.spawn(function(...) end, character1250)
+localPlayer1248.CharacterAdded:Connect(function() end)
+local localPlayer1254 = game.Players.LocalPlayer
+localPlayer1254.CharacterAdded:Connect(function() end)
+local section120 = tab8:AddSection({ Name = "Plot Break" })
+local toggle121 = tab8:AddToggle({
+    Name = "Break All Plots",
+    Default = false,
+    Callback = function(state)
+        if state then
+            task.spawn(function(...)
+                local conn1262 = workspace.LocalPlayerSpawnedInToys.ChildAdded:Connect(function() end)
+                task.wait()
+                task.wait()
+                conn1262:Disconnect()
+                workspace.LocalPlayerSpawnedInToys.ChildAdded:Connect(function() end) 
+            end)
+        end 
+    end
+})
+game:GetService("UserInputService").InputBegan:Connect(function(input, gameProcessedEvent) end)
+local section122 = tab8:AddSection({ Name = "BaseGround Break" })
+local toggle123 = tab8:AddToggle({
+    Name = "BaseGround Break (Target Part Select Q Key)",
+    Default = false,
+    Callback = function(state)
+        if state then task.spawn(function(...) task.wait(0.5) end) end 
+    end
+})
+local section124 = tab8:AddSection({ Name = "Ocean Break" })
+local button125 = tab8:AddButton({ Name = "Ocean Break", Callback = function()
+    end })
+local localPlayer1348 = game.Players.LocalPlayer
+local section126 = tab9:AddSection({ Name = "Fire All" })
+local toggle127 = tab9:AddToggle({
+    Name = "Fire All",
+    Default = false,
+    Callback = function(state)
+        if state then
+            task.spawn(function(...)
+                workspace.LocalPlayerSpawnedInToys.Campfire.Name = "CampFireAll"
+                task.wait(0.1)
+                local cFrame1357 = humanoidRootPart1275.CFrame
+                workspace.LocalPlayerSpawnedInToys.Campfire.SoundPart.CFrame = cFrame1357
+                task.wait(0.1)
+                task.wait(0.05) 
+            end)
+        end 
+    end
+})
+local toggle128 = tab9:AddToggle({
+    Name = "Whitelist Friends",
+    Default = true,
+    Callback = function(state
+    end
+})
+local section129 = tab9:AddSection({ Name = "Banana All" })
+local toggle130 = tab9:AddToggle({
+    Name = "Banana All",
+    Default = false,
+    Callback = function(state)
+        if state then
+            task.spawn(function(...)
+                task.wait(0.05)
+                task.wait(0.5) 
+            end)
+        else
+            local character1365 = localPlayer1348.Character
+        end 
+    end
+})
+local toggle131 = tab9:AddToggle({
+    Name = "Banana Whitelist Friends",
+    Default = true,
+    Callback = function(state)
+    end
+})
+local section132 = tab9:AddSection({ Name = "Nigger All" })
+local toggle133 = tab9:AddToggle({
+    Name = "Nigger All",
+    Default = false,
+    Callback = function(state)
+        if state then
+            task.spawn(function(...)
+                workspace.LocalPlayerSpawnedInToys.OvenDarkGray.Name = "BurnOvenDarkGray"
+                task.wait(0.1)
+                local cFrame1375 = humanoidRootPart1275.CFrame
+                workspace.LocalPlayerSpawnedInToys.OvenDarkGray.SoundPart.CFrame = cFrame1375
+                task.wait(0.1) 
+            end)
+        end 
+    end
+})
+local toggle134 = tab9:AddToggle({
+    Name = "Nigger Whitelist Friends",
+    Default = true,
+    Callback = function(state)
+    end
+})
+local dropdown135 = tab10:AddDropdown({
+    Name = "Target Select",
+    Default = {},
+    Options = {
+        "[\xe8\x87\xaa\xe5\x88\x86] LocalPlayer (@LocalPlayer)",
+        "OtherPlayer (@OtherPlayer)"
+    },
+    MultipleSelection = true,
+    Callback = function(option)
+    end
+})
+local button136 = tab10:AddButton({
+    Name = "Reset List",
+    Callback = function()
+        dropdown135:Refresh({}, true)
+        task.spawn(function(...) task.wait(0.05) end)
+        local makenotification137 = UILibrary:MakeNotification({
+            Name = "Selection Reset",
+            Content = "The list and selection have been fully reset",
+            Time = 3
+        }) 
+    end
+})
+game.Players.PlayerAdded:Connect(function() end)
+game.Players.PlayerRemoving:Connect(function() end)
+task.spawn(function(...)
+    while true do
+        task.wait(0.01) 
+    end 
+end)
+task.spawn(function(...)
+    while true do
+        task.wait(0.5) 
+    end 
+end)
+local section138 = tab10:AddSection({ Name = "Teleport & Camera" })
+local toggle139 = tab10:AddToggle({
+    Name = "Loop Teleport",
+    Default = false,
+    Callback = function(state)
+    end
+})
+local toggle140 = tab10:AddToggle({
+    Name = "View",
+    Default = false,
+    Callback = function(state)
+        if not state then currentCamera1461.CameraSubject = cameraSubject1462 end 
+    end
+})
+local section141 = tab10:AddSection({ Name = "Gucci Break" })
+local toggle142 = tab10:AddToggle({
+    Name = "Loop Gucci Break",
+    Default = false,
+    Callback = function(state)
+        if state then task.spawn(function(...) task.wait(1) end) end 
+    end
+})
+local section143 = tab10:AddSection({ Name = "Fling" })
+local toggle144 = tab10:AddToggle({
+    Name = "Decoy Fling",
+    Default = false,
+    Callback = function(state)
+    end
+})
+local section145 = tab10:AddSection({ Name = "Kill" })
+Players.OtherPlayer.CharacterAdded:Connect(function() end)
+game.Players.PlayerAdded:Connect(function() end)
+local toggle146 = tab10:AddToggle({
+    Name = "Loop Kill",
+    Default = false,
+    Callback = function(state)
+        if state then
+            task.spawn(function(...)
+                game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(40, 40, 5)
+                while true do
+                    task.wait(0.1)
+                    game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(40, 40, 5) 
+                end 
+            end)
+        end 
+    end
+})
+local localPlayer1496 = game.Players.LocalPlayer
+task.spawn(function(...)
+    while true do
+        task.wait(0.03) 
+    end 
+end)
+game:GetService("RunService").Heartbeat:Connect(function() end)
+localPlayer1496.CharacterAdded:Connect(function() end)
+local toggle147 = tab10:AddToggle({
+    Name = "Loop Blobman Kill",
+    Default = false,
+    Callback = function(state)
+        if state then
+            local character1504 = localPlayer1496.Character
+        end 
+    end
+})
+local section148 = tab10:AddSection({ Name = "Kick" })
+local localPlayer1507 = game.Players.LocalPlayer
+localPlayer1507.CharacterAdded:Connect(function() end)
+local toggle149 = tab10:AddToggle({
+    Name = "Spam Grab Kick",
+    Default = false,
+    Callback = function(state)
+        if state then
+            task.spawn(function(...)
+                local waitres1514 = game:GetService("RunService").RenderStepped:Wait()
+                task.wait(0.017776666666666666)
+                local waitres1516 = game:GetService("RunService").RenderStepped:Wait()
+                task.wait(0.018146666666666665) 
+            end)
+        end 
+    end
+})
+local toggle150 = tab10:AddToggle({
+    Name = "Loop Kick",
+    Default = false,
+    Callback = function(state)
+        if state then
+            task.spawn(function(...)
+                while true do
+                    task.wait() 
+                end 
+            end)
+        end 
+    end
+})
+local section151 = tab10:AddSection({ Name = "Anti Anti" })
+local toggle152 = tab10:AddToggle({
+    Name = "Anti Anti Kick",
+    Flag = "RemoveAntiKickToggle",
+    Default = false,
+    Callback = function(state)
+        if state then task.spawn(function(...) task.wait(0.1) end) end 
+    end
+})
+local localPlayer1536 = game.Players.LocalPlayer
+Players.OtherPlayer.CharacterAdded:Connect(function() end)
+local character1542 = Players.OtherPlayer.Character
+local instHighlight1543 = Instance.new("Highlight")
+instHighlight1543.Name = "ArkadiaESP"
+instHighlight1543.FillTransparency = 0.5
+instHighlight1543.OutlineTransparency = 0
+instHighlight1543.FillColor = Color3.fromRGB(255, 0, 0)
+instHighlight1543.Enabled = false
+instHighlight1543.Parent = character1542
+local instBillboardGui1544 = Instance.new("BillboardGui")
+instBillboardGui1544.Name = "ArkadiaBox"
+instBillboardGui1544.Size = UDim2.new(5.5, 0, 7, 0)
+instBillboardGui1544.AlwaysOnTop = true
+instBillboardGui1544.ResetOnSpawn = false
+instBillboardGui1544.Enabled = true
+instBillboardGui1544.Adornee = humanoidRootPart1275
+local instFrame1545 = Instance.new("Frame")
+instFrame1545.Name = "MainFrame"
+instFrame1545.Parent = instBillboardGui1544
+instFrame1545.BackgroundTransparency = 1
+instFrame1545.Size = UDim2.new(1, 0, 1, 0)
+local instUIStroke1546 = Instance.new("UIStroke")
+instUIStroke1546.Name = "BoxStroke"
+instUIStroke1546.Thickness = 2.5
+instUIStroke1546.Color = Color3.fromRGB(255, 0, 0)
+instUIStroke1546.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+instUIStroke1546.Transparency = 1
+instUIStroke1546.Parent = instFrame1545
+local instTextLabel1547 = Instance.new("TextLabel")
+instTextLabel1547.Name = "DistanceLabel"
+instTextLabel1547.Parent = instFrame1545
+instTextLabel1547.BackgroundTransparency = 1
+instTextLabel1547.AnchorPoint = Vector2.new(1, 1)
+instTextLabel1547.Position = UDim2.new(1, -4, 1, -4)
+instTextLabel1547.Size = UDim2.new(0, 80, 0, 15)
+instTextLabel1547.Font = Enum.Font.Code
+instTextLabel1547.TextColor3 = Color3.fromRGB(255, 255, 255)
+instTextLabel1547.TextSize = 12
+instTextLabel1547.TextXAlignment = Enum.TextXAlignment.Right
+instTextLabel1547.TextYAlignment = Enum.TextYAlignment.Bottom
+instTextLabel1547.TextStrokeTransparency = 0
+instTextLabel1547.Visible = false
+instTextLabel1547.Text = ""
+instBillboardGui1544.Parent = character1542
+local drawline1548 = Drawing.new("Line")
+game:GetService("RunService").RenderStepped:Connect(function() end)
+local drawtext1552 = Drawing.new("Text")
+game.Players.PlayerAdded:Connect(function() end)
+game.Players.PlayerRemoving:Connect(function() end)
+game:GetService("RunService").RenderStepped:Connect(function() end)
+game:GetService("RunService").RenderStepped:Connect(function() end)
+local toggle153 = tab11:AddToggle({
+    Name = "Enable Player Highlights",
+    Flag = "EspToggle",
+    Default = false,
+    Callback = function(state) instHighlight1543.Enabled = state end
+})
+local toggle154 = tab11:AddToggle({
+    Name = "Enable The Red ESP Box",
+    Flag = "BoxToggle",
+    Default = false,
+    Callback = function(state)
+        if state then
+            instUIStroke1546.Transparency = 0
+        else
+            instUIStroke1546.Transparency = 1
+        end 
+    end
+})
+local toggle155 = tab11:AddToggle({
+    Name = "Enable The Red Snap Line",
+    Flag = "SnaplineToggle",
+    Default = false,
+    Callback = function(state)
+    end
+})
+local toggle156 = tab11:AddToggle({
+    Name = "Enable Name ESP",
+    Flag = "NameESP",
+    Default = false,
+    Callback = function(state)
+    end
+})
+local section157 = tab11:AddSection({ Name = "PCLD ESP Settings" })
+local toggle158 = tab11:AddToggle({
+    Name = "PCLD ESP",
+    Flag = "PCLD_ESP_Toggle",
+    Default = false,
+    Callback = function(state)
+        local conn1572
+        if state then
+            conn1572 = workspace.DescendantAdded:Connect(function() end)
+            task.spawn(function(...)
+                while true do
+                    task.wait(5) 
+                end 
+            end)
+        else
+            conn1572:Disconnect()
+        end 
+    end
+})
+local slider159 = tab11:AddSlider({
+    Name = "PCLD Transparency",
+    Default = 5,
+    Max = 10,
+    Min = 0,
+    Increment = 1,
+    Color = Color3.fromRGB(255, 0, 0),
+    ValueName = "/10",
+    Callback = function(value
+    end
+})
+UILibrary:Init()
+task.wait(0.01)
+task.wait(0.03)
+task.wait(0.0001)
+task.wait()
+task.wait(0.01)
+task.wait(0.03)
+task.wait()

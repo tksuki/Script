@@ -1,0 +1,297 @@
+-- Execute in Delta Executor
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local UserInputService = game:GetService("UserInputService")
+local StarterGui = game:GetService("StarterGui")
+
+local player = Players.LocalPlayer
+local mouse = player:GetMouse()
+local camera = workspace.CurrentCamera
+
+-- // Execution Credits Notification \\ --
+pcall(function()
+    StarterGui:SetCore("SendNotification", {
+        Title = "Credits",
+        Text = "Creator: gvghk_tt\nTester: gvghk_test2",
+        Duration = 5
+    })
+end)
+
+-- // Configuration \\ --
+local SPIN_SPEED = 150000 
+local STRIKE_DURATION = 0.3 
+local CAM_SPEED = 2.0 
+local ROTATION_SENSITIVITY = 0.004
+local isFlinging = false
+local freeCamEnabled = false
+
+-- Character Anchor Lock Tracking
+local lockedPos = nil
+local originalWalkSpeed = 16
+
+-- Free Cam Tracking
+local camPos = Vector3.new()
+local yaw, pitch = 0, 0
+local moveVector = Vector3.new(0, 0, 0)
+
+-- Multi-Touch Tracking
+local leftTouchInput = nil
+local leftTouchStart = nil
+local rightTouchInput = nil
+local rightTouchLast = nil
+local tapStartPos = nil
+
+-- // Create Screen GUI \\ --
+local screenGui = Instance.new("ScreenGui")
+screenGui.Name = "FlingFreeCamGui"
+screenGui.ResetOnSpawn = false
+screenGui.Parent = player:WaitForChild("PlayerGui")
+
+-- // Main Toggle Button (Top-Right) \\ --
+local toggleBtn = Instance.new("TextButton")
+toggleBtn.Name = "FreeCamToggle"
+toggleBtn.Size = UDim2.new(0, 140, 0, 45)
+toggleBtn.Position = UDim2.new(1, -160, 0, 15)
+toggleBtn.BackgroundColor3 = Color3.fromRGB(25, 25, 25)
+toggleBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+toggleBtn.BorderSizePixel = 0
+toggleBtn.Font = Enum.Font.SourceSansBold
+toggleBtn.TextSize = 18
+toggleBtn.Text = "Free Cam: OFF"
+toggleBtn.Parent = screenGui
+
+local corner = Instance.new("UICorner")
+corner.CornerRadius = UDim.new(0, 8)
+corner.Parent = toggleBtn
+
+local stroke = Instance.new("UIStroke")
+stroke.Color = Color3.fromRGB(255, 50, 50)
+stroke.Thickness = 2
+stroke.Parent = toggleBtn
+
+-- // Draggable Button Handler \\ --
+local dragging = false
+local dragStart, startPos
+
+toggleBtn.InputBegan:Connect(function(input)
+    if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+        dragging = true
+        dragStart = input.Position
+        startPos = toggleBtn.Position
+    end
+end)
+
+toggleBtn.InputChanged:Connect(function(input)
+    if dragging and (input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch) then
+        local delta = input.Position - dragStart
+        toggleBtn.Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X, startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+    end
+end)
+
+UserInputService.InputEnded:Connect(function(input)
+    if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+        dragging = false
+    end
+end)
+
+-- // Target Identification \\ --
+local function getTarget()
+    local target = mouse.Target
+    if target and target.Parent then
+        local char = target.Parent:IsA("Model") and target.Parent or target.Parent.Parent
+        local root = char:FindFirstChild("HumanoidRootPart")
+        if root and char ~= player.Character then return root end
+    end
+    return nil
+end
+
+-- // Universal Fling Engine \\ --
+local function startFling()
+    local char = player.Character
+    local root = char and char:FindFirstChild("HumanoidRootPart")
+    local hum = char and char:FindFirstChildOfClass("Humanoid")
+    
+    local target = getTarget()
+    if not root or not target or isFlinging then return end
+    
+    isFlinging = true
+    local originalLocation = lockedPos or root.CFrame
+    local savedCamCFrame = camera.CFrame
+
+    -- Temporarily restore walk speed for physics strike
+    if hum then hum.WalkSpeed = originalWalkSpeed end
+
+    camera.CameraType = Enum.CameraType.Scriptable
+    camera.CFrame = savedCamCFrame
+
+    for _, part in pairs(char:GetDescendants()) do
+        if part:IsA("BasePart") then 
+            part.CanCollide = false 
+            part.CustomPhysicalProperties = PhysicalProperties.new(100, 0, 0, 0, 0)
+        end
+    end
+    root.CanCollide = true
+
+    task.spawn(function()
+        local startTime = os.clock()
+        
+        while os.clock() - startTime < STRIKE_DURATION do
+            RunService.Heartbeat:Wait()
+            if not target or not target.Parent then break end
+            
+            root.CFrame = target.CFrame
+            root.RotVelocity = Vector3.new(0, SPIN_SPEED, 0)
+            root.Velocity = Vector3.new(30, 0, 30)
+        end
+        
+        root.Velocity = Vector3.new(0, 0, 0)
+        root.RotVelocity = Vector3.new(0, 0, 0)
+        root.CFrame = originalLocation
+        
+        if freeCamEnabled then
+            if hum then hum.WalkSpeed = 0 end
+            camera.CameraType = Enum.CameraType.Scriptable
+            camera.CFrame = CFrame.new(camPos) * CFrame.Angles(0, yaw, 0) * CFrame.Angles(pitch, 0, 0)
+        else
+            camera.CameraType = Enum.CameraType.Custom
+        end
+        
+        for _, v in pairs(char:GetDescendants()) do
+            if v:IsA("BasePart") then v.CanCollide = true end
+        end
+        
+        if hum then hum:ChangeState(Enum.HumanoidStateType.GettingUp) end
+        
+        task.wait(0.2)
+        isFlinging = false
+    end)
+end
+
+-- // Free Cam Engine & Avatar Freeze Loop \\ --
+RunService.RenderStepped:Connect(function()
+    if freeCamEnabled and not isFlinging then
+        camera.CameraType = Enum.CameraType.Scriptable
+        
+        local char = player.Character
+        local root = char and char:FindFirstChild("HumanoidRootPart")
+        local hum = char and char:FindFirstChildOfClass("Humanoid")
+        
+        -- Lock character position so body never moves on ground
+        if root and lockedPos then
+            root.CFrame = lockedPos
+            root.Velocity = Vector3.new(0, 0, 0)
+        end
+        if hum then
+            hum.WalkSpeed = 0
+        end
+        
+        local currentRotation = CFrame.Angles(0, yaw, 0) * CFrame.Angles(pitch, 0, 0)
+        
+        if moveVector.Magnitude > 0 then
+            local relativeMove = (currentRotation.RightVector * moveVector.X) + (currentRotation.LookVector * moveVector.Z)
+            camPos = camPos + (relativeMove * CAM_SPEED)
+        end
+        
+        camera.CFrame = CFrame.new(camPos) * currentRotation
+    end
+end)
+
+-- // True Multi-Touch Input Handling \\ --
+UserInputService.InputBegan:Connect(function(input, processed)
+    if input.UserInputType == Enum.UserInputType.Touch or input.UserInputType == Enum.UserInputType.MouseButton1 then
+        tapStartPos = input.Position
+        
+        if freeCamEnabled then
+            local screenWidth = camera.ViewportSize.X
+            
+            if input.Position.X < screenWidth * 0.5 and not leftTouchInput then
+                leftTouchInput = input
+                leftTouchStart = input.Position
+            elseif input.Position.X >= screenWidth * 0.5 and not rightTouchInput then
+                rightTouchInput = input
+                rightTouchLast = input.Position
+            end
+        end
+    end
+end)
+
+UserInputService.InputChanged:Connect(function(input)
+    if freeCamEnabled and not isFlinging then
+        if input.UserInputType == Enum.UserInputType.Touch or input.UserInputType == Enum.UserInputType.MouseMovement then
+            if input == leftTouchInput and leftTouchStart then
+                local delta = input.Position - leftTouchStart
+                local rawDir = Vector3.new(delta.X, 0, -delta.Y)
+                if rawDir.Magnitude > 10 then
+                    moveVector = rawDir.Unit
+                else
+                    moveVector = Vector3.new(0, 0, 0)
+                end
+            elseif input == rightTouchInput and rightTouchLast then
+                local delta = input.Position - rightTouchLast
+                rightTouchLast = input.Position
+                
+                yaw = yaw - (delta.X * ROTATION_SENSITIVITY)
+                pitch = math.clamp(pitch - (delta.Y * ROTATION_SENSITIVITY), math.rad(-80), math.rad(80))
+            end
+        end
+    end
+end)
+
+UserInputService.InputEnded:Connect(function(input, processed)
+    if input.UserInputType == Enum.UserInputType.Touch or input.UserInputType == Enum.UserInputType.MouseButton1 then
+        if tapStartPos and input.Position then
+            local isTap = (input.Position - tapStartPos).Magnitude <= 12
+            if isTap and not processed then
+                startFling()
+            end
+        end
+        
+        if input == leftTouchInput then
+            leftTouchInput = nil
+            leftTouchStart = nil
+            moveVector = Vector3.new(0, 0, 0)
+        elseif input == rightTouchInput then
+            rightTouchInput = nil
+            rightTouchLast = nil
+        end
+        
+        tapStartPos = nil
+    end
+end)
+
+-- // Toggle Button Handler \\ --
+toggleBtn.MouseButton1Click:Connect(function()
+    freeCamEnabled = not freeCamEnabled
+    local char = player.Character
+    local root = char and char:FindFirstChild("HumanoidRootPart")
+    local hum = char and char:FindFirstChildOfClass("Humanoid")
+    
+    if freeCamEnabled then
+        if root then lockedPos = root.CFrame end
+        if hum then 
+            originalWalkSpeed = hum.WalkSpeed > 0 and hum.WalkSpeed or 16
+            hum.WalkSpeed = 0 
+        end
+        
+        camPos = camera.CFrame.Position
+        local _, yAngle, _ = camera.CFrame:ToOrientation()
+        yaw = yAngle
+        pitch = 0
+        
+        camera.CameraType = Enum.CameraType.Scriptable
+        
+        toggleBtn.Text = "Free Cam: ON"
+        toggleBtn.BackgroundColor3 = Color3.fromRGB(40, 160, 60)
+        stroke.Color = Color3.fromRGB(50, 255, 50)
+    else
+        lockedPos = nil
+        if hum then hum.WalkSpeed = originalWalkSpeed end
+        camera.CameraType = Enum.CameraType.Custom
+        moveVector = Vector3.new(0, 0, 0)
+        leftTouchInput, rightTouchInput = nil, nil
+        
+        toggleBtn.Text = "Free Cam: OFF"
+        toggleBtn.BackgroundColor3 = Color3.fromRGB(25, 25, 25)
+        stroke.Color = Color3.fromRGB(255, 50, 50)
+    end
+end)

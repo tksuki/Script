@@ -1,0 +1,4257 @@
+task.wait(3)
+local service1 = game:GetService("TextChatService")
+local chatVersion2 = service1.ChatVersion
+local service3 = game:GetService("ReplicatedStorage")
+local child4 = service3:FindFirstChild("DefaultChatSystemChatEvents")
+print("[Aloe Hub] Aloe hub script made by suu_2772")
+local isLoaded5 = game:IsLoaded()
+task.wait()
+local isLoaded6 = game:IsLoaded()
+local service7 = game:GetService("Players")
+local localPlayer8 = service7.LocalPlayer
+task.wait()
+local localPlayer10 = service7.LocalPlayer
+local localPlayer12 = service7.LocalPlayer
+local character13 = localPlayer12.Character
+task.wait()
+local localPlayer15 = service7.LocalPlayer
+local character16 = localPlayer15.Character
+local service18 = game:GetService("Workspace")
+local service20 = game:GetService("RunService")
+local service21 = game:GetService("UserInputService")
+local service23 = game:GetService("Lighting")
+local service24 = game:GetService("Debris")
+local localPlayer25 = service7.LocalPlayer
+local getMouse26 = localPlayer25:GetMouse()
+local service27 = game:GetService("TweenService")
+local service28 = game:GetService("CoreGui")
+local rng29 = Random.new()
+local instScreenGui30 = Instance.new("ScreenGui", service28)
+instScreenGui30.DisplayOrder = 1000000
+instScreenGui30.IgnoreGuiInset = true
+local instFrame31 = Instance.new("Frame", instScreenGui30)
+local res32 = UDim2.new(1, 0, 1, 0)
+instFrame31.Size = res32
+local res33 = Color3.fromRGB(10, 10, 10)
+instFrame31.BackgroundColor3 = res33
+instFrame31.BorderSizePixel = 0
+local service34 = game:GetService("SoundService")
+local instSound35 = Instance.new("Sound", service34)
+instSound35.SoundId = "rbxassetid://6097367958"
+instSound35.Volume = 3
+local play36 = instSound35:Play()
+instSound35:Play()
+local instFrame37 = Instance.new("Frame", instFrame31)
+local res38 = UDim2.new(0, 200, 0, 200)
+instFrame37.Size = res38
+local res39 = UDim2.new(0.5, 0, 0.4, 0)
+instFrame37.Position = res39
+local res40 = Vector2.new(0.5, 0.5)
+instFrame37.AnchorPoint = res40
+instFrame37.BackgroundTransparency = 1
+local instFrame41 = Instance.new("Frame", instFrame37)
+local res42 = UDim2.new(0, 8, 0, 8)
+instFrame41.Size = res42
+local res43 = Color3.fromRGB(0, 255, 255)
+instFrame41.BackgroundColor3 = res43
+instFrame41.BorderSizePixel = 0
+local res44 = UDim2.new(0, 0, 1, 0)
+instFrame41.Position = res44
+local instUICorner45 = Instance.new("UICorner", instFrame41)
+local res46 = UDim.new(1, 0)
+instUICorner45.CornerRadius = res46
+local instFrame47 = Instance.new("Frame", instFrame37)
+local res48 = UDim2.new(0, 8, 0, 8)
+instFrame47.Size = res48
+local res49 = Color3.fromRGB(0, 255, 255)
+instFrame47.BackgroundColor3 = res49
+instFrame47.BorderSizePixel = 0
+local res50 = UDim2.new(0, 0, 0, 0)
+instFrame47.Position = res50
+local instUICorner51 = Instance.new("UICorner", instFrame47)
+local res52 = UDim.new(1, 0)
+instUICorner51.CornerRadius = res52
+local instFrame53 = Instance.new("Frame", instFrame37)
+local res54 = UDim2.new(0, 8, 0, 8)
+instFrame53.Size = res54
+local res55 = Color3.fromRGB(0, 255, 255)
+instFrame53.BackgroundColor3 = res55
+instFrame53.BorderSizePixel = 0
+local res56 = UDim2.new(0, 0, 1, 0)
+instFrame53.Position = res56
+local instUICorner57 = Instance.new("UICorner", instFrame53)
+local res58 = UDim.new(1, 0)
+instUICorner57.CornerRadius = res58
+local instFrame59 = Instance.new("Frame", instFrame37)
+local res60 = UDim2.new(0, 8, 0, 8)
+instFrame59.Size = res60
+local res61 = Color3.fromRGB(0, 255, 255)
+instFrame59.BackgroundColor3 = res61
+instFrame59.BorderSizePixel = 0
+local res62 = UDim2.new(0, 0, 0, 0)
+instFrame59.Position = res62
+local instUICorner63 = Instance.new("UICorner", instFrame59)
+local res64 = UDim.new(1, 0)
+instUICorner63.CornerRadius = res64
+local instFrame65 = Instance.new("Frame", instFrame37)
+local res66 = UDim2.new(0, 8, 0, 8)
+instFrame65.Size = res66
+local res67 = Color3.fromRGB(0, 255, 255)
+instFrame65.BackgroundColor3 = res67
+instFrame65.BorderSizePixel = 0
+local res68 = UDim2.new(1, 0, 1, 0)
+instFrame65.Position = res68
+local instUICorner69 = Instance.new("UICorner", instFrame65)
+local res70 = UDim.new(1, 0)
+instUICorner69.CornerRadius = res70
+local instFrame71 = Instance.new("Frame", instFrame37)
+local res72 = UDim2.new(0, 8, 0, 8)
+instFrame71.Size = res72
+local res73 = Color3.fromRGB(0, 255, 255)
+instFrame71.BackgroundColor3 = res73
+instFrame71.BorderSizePixel = 0
+local res74 = UDim2.new(1, 0, 0, 0)
+instFrame71.Position = res74
+local instUICorner75 = Instance.new("UICorner", instFrame71)
+local res76 = UDim.new(1, 0)
+instUICorner75.CornerRadius = res76
+local instFrame77 = Instance.new("Frame", instFrame37)
+local res78 = UDim2.new(0, 8, 0, 8)
+instFrame77.Size = res78
+local res79 = Color3.fromRGB(0, 255, 255)
+instFrame77.BackgroundColor3 = res79
+instFrame77.BorderSizePixel = 0
+local res80 = UDim2.new(1, 0, 1, 0)
+instFrame77.Position = res80
+local instUICorner81 = Instance.new("UICorner", instFrame77)
+local res82 = UDim.new(1, 0)
+instUICorner81.CornerRadius = res82
+local instFrame83 = Instance.new("Frame", instFrame37)
+local res84 = UDim2.new(0, 8, 0, 8)
+instFrame83.Size = res84
+local res85 = Color3.fromRGB(0, 255, 255)
+instFrame83.BackgroundColor3 = res85
+instFrame83.BorderSizePixel = 0
+local res86 = UDim2.new(1, 0, 0, 0)
+instFrame83.Position = res86
+local instUICorner87 = Instance.new("UICorner", instFrame83)
+local res88 = UDim.new(1, 0)
+instUICorner87.CornerRadius = res88
+local instTextLabel89 = Instance.new("TextLabel", instFrame31)
+local res90 = UDim2.new(1, 0, 0, 50)
+instTextLabel89.Size = res90
+local res91 = UDim2.new(0, 0, 0.65, 0)
+instTextLabel89.Position = res91
+instTextLabel89.BackgroundTransparency = 1
+instTextLabel89.Text = "ALOE HUB! | v2.3.1 BOOT"
+local res92 = Color3.fromRGB(0, 255, 255)
+instTextLabel89.TextColor3 = res92
+instTextLabel89.TextSize = 30
+instTextLabel89.Font = Enum.Font.Code
+local instTextLabel93 = Instance.new("TextLabel", instFrame31)
+local res94 = UDim2.new(1, 0, 0, 30)
+instTextLabel93.Size = res94
+local res95 = UDim2.new(0, 0, 0.75, 0)
+instTextLabel93.Position = res95
+instTextLabel93.BackgroundTransparency = 1
+instTextLabel93.Text = "LOADING..."
+local res96 = Color3.fromRGB(255, 255, 255)
+instTextLabel93.TextColor3 = res96
+instTextLabel93.TextSize = 18
+instTextLabel93.Font = Enum.Font.Code
+task.spawn(function(...)
+    local res97 = TweenInfo.new(5, Enum.EasingStyle.Linear, Enum.EasingDirection.InOut, -1)
+    local tween98 = service27:Create(instFrame37, res97, {
+  ["Rotation"] = 360
+})
+    local play99 = tween98:Play()
+    task.spawn(function(...)
+    local instFrame100 = Instance.new("Frame", instFrame31)
+    local res101 = UDim2.new(0, 5, 0, 5)
+    instFrame100.Size = res101
+    local res102 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame100.Position = res102
+    local res103 = Color3.fromRGB(255, 255, 255)
+    instFrame100.BackgroundColor3 = res103
+    local res104 = rng29:NextNumber(0, 6.283185307179586)
+    local res105 = rng29:NextInteger(200, 500)
+    local res106 = TweenInfo.new(0.5)
+    local res107 = UDim2.new(0.515481108662265, 0, 0.5990320798864727, 0)
+    local tween108 = service27:Create(instFrame100, res106, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res107
+})
+    local play109 = tween108:Play()
+    task.delay(0.5, function(...)
+    local destroy301 = instFrame100:Destroy()
+    end)
+    local instFrame110 = Instance.new("Frame", instFrame31)
+    local res111 = UDim2.new(0, 5, 0, 5)
+    instFrame110.Size = res111
+    local res112 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame110.Position = res112
+    local res113 = Color3.fromRGB(255, 255, 255)
+    instFrame110.BackgroundColor3 = res113
+    local res114 = rng29:NextNumber(0, 6.283185307179586)
+    local res115 = rng29:NextInteger(200, 500)
+    local res116 = TweenInfo.new(0.5)
+    local res117 = UDim2.new(0.7399540486780705, 0, 0.5489810550416154, 0)
+    local tween118 = service27:Create(instFrame110, res116, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res117
+})
+    local play119 = tween118:Play()
+    task.delay(0.5, function(...)
+    local destroy302 = instFrame110:Destroy()
+    end)
+    local instFrame120 = Instance.new("Frame", instFrame31)
+    local res121 = UDim2.new(0, 5, 0, 5)
+    instFrame120.Size = res121
+    local res122 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame120.Position = res122
+    local res123 = Color3.fromRGB(255, 255, 255)
+    instFrame120.BackgroundColor3 = res123
+    local res124 = rng29:NextNumber(0, 6.283185307179586)
+    local res125 = rng29:NextInteger(200, 500)
+    local res126 = TweenInfo.new(0.5)
+    local res127 = UDim2.new(0.7465225871136021, 0, 0.25965580350223794, 0)
+    local tween128 = service27:Create(instFrame120, res126, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res127
+})
+    local play129 = tween128:Play()
+    task.delay(0.5, function(...)
+    local destroy303 = instFrame120:Destroy()
+    end)
+    local instFrame130 = Instance.new("Frame", instFrame31)
+    local res131 = UDim2.new(0, 5, 0, 5)
+    instFrame130.Size = res131
+    local res132 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame130.Position = res132
+    local res133 = Color3.fromRGB(255, 255, 255)
+    instFrame130.BackgroundColor3 = res133
+    local res134 = rng29:NextNumber(0, 6.283185307179586)
+    local res135 = rng29:NextInteger(200, 500)
+    local res136 = TweenInfo.new(0.5)
+    local res137 = UDim2.new(0.6279890443088334, 0, 0.7061951233620567, 0)
+    local tween138 = service27:Create(instFrame130, res136, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res137
+})
+    local play139 = tween138:Play()
+    task.delay(0.5, function(...)
+    local destroy304 = instFrame130:Destroy()
+    end)
+    local instFrame140 = Instance.new("Frame", instFrame31)
+    local res141 = UDim2.new(0, 5, 0, 5)
+    instFrame140.Size = res141
+    local res142 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame140.Position = res142
+    local res143 = Color3.fromRGB(255, 255, 255)
+    instFrame140.BackgroundColor3 = res143
+    local res144 = rng29:NextNumber(0, 6.283185307179586)
+    local res145 = rng29:NextInteger(200, 500)
+    local res146 = TweenInfo.new(0.5)
+    local res147 = UDim2.new(0.4610884077468858, 0, 0.59847536473026, 0)
+    local tween148 = service27:Create(instFrame140, res146, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res147
+})
+    local play149 = tween148:Play()
+    task.delay(0.5, function(...)
+    local destroy305 = instFrame140:Destroy()
+    end)
+    local instFrame150 = Instance.new("Frame", instFrame31)
+    local res151 = UDim2.new(0, 5, 0, 5)
+    instFrame150.Size = res151
+    local res152 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame150.Position = res152
+    local res153 = Color3.fromRGB(255, 255, 255)
+    instFrame150.BackgroundColor3 = res153
+    local res154 = rng29:NextNumber(0, 6.283185307179586)
+    local res155 = rng29:NextInteger(200, 500)
+    local res156 = TweenInfo.new(0.5)
+    local res157 = UDim2.new(0.5506662787088669, 0, 0.01692871440826288, 0)
+    local tween158 = service27:Create(instFrame150, res156, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res157
+})
+    local play159 = tween158:Play()
+    task.delay(0.5, function(...)
+    local destroy306 = instFrame150:Destroy()
+    end)
+    local instFrame160 = Instance.new("Frame", instFrame31)
+    local res161 = UDim2.new(0, 5, 0, 5)
+    instFrame160.Size = res161
+    local res162 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame160.Position = res162
+    local res163 = Color3.fromRGB(255, 255, 255)
+    instFrame160.BackgroundColor3 = res163
+    local res164 = rng29:NextNumber(0, 6.283185307179586)
+    local res165 = rng29:NextInteger(200, 500)
+    local res166 = TweenInfo.new(0.5)
+    local res167 = UDim2.new(0.6868202195451046, 0, 0.5639124930951305, 0)
+    local tween168 = service27:Create(instFrame160, res166, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res167
+})
+    local play169 = tween168:Play()
+    task.delay(0.5, function(...)
+    local destroy307 = instFrame160:Destroy()
+    end)
+    local instFrame170 = Instance.new("Frame", instFrame31)
+    local res171 = UDim2.new(0, 5, 0, 5)
+    instFrame170.Size = res171
+    local res172 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame170.Position = res172
+    local res173 = Color3.fromRGB(255, 255, 255)
+    instFrame170.BackgroundColor3 = res173
+    local res174 = rng29:NextNumber(0, 6.283185307179586)
+    local res175 = rng29:NextInteger(200, 500)
+    local res176 = TweenInfo.new(0.5)
+    local res177 = UDim2.new(0.32927980168788795, 0, 0.14373513520024145, 0)
+    local tween178 = service27:Create(instFrame170, res176, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res177
+})
+    local play179 = tween178:Play()
+    task.delay(0.5, function(...)
+    local destroy308 = instFrame170:Destroy()
+    end)
+    local instFrame180 = Instance.new("Frame", instFrame31)
+    local res181 = UDim2.new(0, 5, 0, 5)
+    instFrame180.Size = res181
+    local res182 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame180.Position = res182
+    local res183 = Color3.fromRGB(255, 255, 255)
+    instFrame180.BackgroundColor3 = res183
+    local res184 = rng29:NextNumber(0, 6.283185307179586)
+    local res185 = rng29:NextInteger(200, 500)
+    local res186 = TweenInfo.new(0.5)
+    local res187 = UDim2.new(0.6798524459333136, 0, 0.45283767987102597, 0)
+    local tween188 = service27:Create(instFrame180, res186, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res187
+})
+    local play189 = tween188:Play()
+    task.delay(0.5, function(...)
+    local destroy309 = instFrame180:Destroy()
+    end)
+    local instFrame190 = Instance.new("Frame", instFrame31)
+    local res191 = UDim2.new(0, 5, 0, 5)
+    instFrame190.Size = res191
+    local res192 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame190.Position = res192
+    local res193 = Color3.fromRGB(255, 255, 255)
+    instFrame190.BackgroundColor3 = res193
+    local res194 = rng29:NextNumber(0, 6.283185307179586)
+    local res195 = rng29:NextInteger(200, 500)
+    local res196 = TweenInfo.new(0.5)
+    local res197 = UDim2.new(0.32282993598140186, 0, 0.6069102355672806, 0)
+    local tween198 = service27:Create(instFrame190, res196, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res197
+})
+    local play199 = tween198:Play()
+    task.delay(0.5, function(...)
+    local destroy310 = instFrame190:Destroy()
+    end)
+    end)
+    task.wait(0.43)
+    task.spawn(function(...)
+    local instFrame201 = Instance.new("Frame", instFrame31)
+    local res202 = UDim2.new(0, 5, 0, 5)
+    instFrame201.Size = res202
+    local res203 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame201.Position = res203
+    local res204 = Color3.fromRGB(255, 255, 255)
+    instFrame201.BackgroundColor3 = res204
+    local res205 = rng29:NextNumber(0, 6.283185307179586)
+    local res206 = rng29:NextInteger(200, 500)
+    local res207 = TweenInfo.new(0.5)
+    local res208 = UDim2.new(0.579656608803692, 0, 0.8271371121192772, 0)
+    local tween209 = service27:Create(instFrame201, res207, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res208
+})
+    local play210 = tween209:Play()
+    task.delay(0.5, function(...)
+    local destroy411 = instFrame201:Destroy()
+    end)
+    local instFrame211 = Instance.new("Frame", instFrame31)
+    local res212 = UDim2.new(0, 5, 0, 5)
+    instFrame211.Size = res212
+    local res213 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame211.Position = res213
+    local res214 = Color3.fromRGB(255, 255, 255)
+    instFrame211.BackgroundColor3 = res214
+    local res215 = rng29:NextNumber(0, 6.283185307179586)
+    local res216 = rng29:NextInteger(200, 500)
+    local res217 = TweenInfo.new(0.5)
+    local res218 = UDim2.new(0.6676491391112829, 0, 0.310778114312043, 0)
+    local tween219 = service27:Create(instFrame211, res217, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res218
+})
+    local play220 = tween219:Play()
+    task.delay(0.5, function(...)
+    local destroy412 = instFrame211:Destroy()
+    end)
+    local instFrame221 = Instance.new("Frame", instFrame31)
+    local res222 = UDim2.new(0, 5, 0, 5)
+    instFrame221.Size = res222
+    local res223 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame221.Position = res223
+    local res224 = Color3.fromRGB(255, 255, 255)
+    instFrame221.BackgroundColor3 = res224
+    local res225 = rng29:NextNumber(0, 6.283185307179586)
+    local res226 = rng29:NextInteger(200, 500)
+    local res227 = TweenInfo.new(0.5)
+    local res228 = UDim2.new(0.5568132477725717, 0, 0.14123519309621302, 0)
+    local tween229 = service27:Create(instFrame221, res227, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res228
+})
+    local play230 = tween229:Play()
+    task.delay(0.5, function(...)
+    local destroy413 = instFrame221:Destroy()
+    end)
+    local instFrame231 = Instance.new("Frame", instFrame31)
+    local res232 = UDim2.new(0, 5, 0, 5)
+    instFrame231.Size = res232
+    local res233 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame231.Position = res233
+    local res234 = Color3.fromRGB(255, 255, 255)
+    instFrame231.BackgroundColor3 = res234
+    local res235 = rng29:NextNumber(0, 6.283185307179586)
+    local res236 = rng29:NextInteger(200, 500)
+    local res237 = TweenInfo.new(0.5)
+    local res238 = UDim2.new(0.4903331252075336, 0, 0.08194543969287299, 0)
+    local tween239 = service27:Create(instFrame231, res237, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res238
+})
+    local play240 = tween239:Play()
+    task.delay(0.5, function(...)
+    local destroy414 = instFrame231:Destroy()
+    end)
+    local instFrame241 = Instance.new("Frame", instFrame31)
+    local res242 = UDim2.new(0, 5, 0, 5)
+    instFrame241.Size = res242
+    local res243 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame241.Position = res243
+    local res244 = Color3.fromRGB(255, 255, 255)
+    instFrame241.BackgroundColor3 = res244
+    local res245 = rng29:NextNumber(0, 6.283185307179586)
+    local res246 = rng29:NextInteger(200, 500)
+    local res247 = TweenInfo.new(0.5)
+    local res248 = UDim2.new(0.5856191199400262, 0, 0.7017458231341043, 0)
+    local tween249 = service27:Create(instFrame241, res247, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res248
+})
+    local play250 = tween249:Play()
+    task.delay(0.5, function(...)
+    local destroy415 = instFrame241:Destroy()
+    end)
+    local instFrame251 = Instance.new("Frame", instFrame31)
+    local res252 = UDim2.new(0, 5, 0, 5)
+    instFrame251.Size = res252
+    local res253 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame251.Position = res253
+    local res254 = Color3.fromRGB(255, 255, 255)
+    instFrame251.BackgroundColor3 = res254
+    local res255 = rng29:NextNumber(0, 6.283185307179586)
+    local res256 = rng29:NextInteger(200, 500)
+    local res257 = TweenInfo.new(0.5)
+    local res258 = UDim2.new(0.5776328310691767, 0, 0.6495651161734742, 0)
+    local tween259 = service27:Create(instFrame251, res257, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res258
+})
+    local play260 = tween259:Play()
+    task.delay(0.5, function(...)
+    local destroy416 = instFrame251:Destroy()
+    end)
+    local instFrame261 = Instance.new("Frame", instFrame31)
+    local res262 = UDim2.new(0, 5, 0, 5)
+    instFrame261.Size = res262
+    local res263 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame261.Position = res263
+    local res264 = Color3.fromRGB(255, 255, 255)
+    instFrame261.BackgroundColor3 = res264
+    local res265 = rng29:NextNumber(0, 6.283185307179586)
+    local res266 = rng29:NextInteger(200, 500)
+    local res267 = TweenInfo.new(0.5)
+    local res268 = UDim2.new(0.29331541543210227, 0, 0.30094991162897994, 0)
+    local tween269 = service27:Create(instFrame261, res267, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res268
+})
+    local play270 = tween269:Play()
+    task.delay(0.5, function(...)
+    local destroy417 = instFrame261:Destroy()
+    end)
+    local instFrame271 = Instance.new("Frame", instFrame31)
+    local res272 = UDim2.new(0, 5, 0, 5)
+    instFrame271.Size = res272
+    local res273 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame271.Position = res273
+    local res274 = Color3.fromRGB(255, 255, 255)
+    instFrame271.BackgroundColor3 = res274
+    local res275 = rng29:NextNumber(0, 6.283185307179586)
+    local res276 = rng29:NextInteger(200, 500)
+    local res277 = TweenInfo.new(0.5)
+    local res278 = UDim2.new(0.3198935661825115, 0, 0.4107722038754392, 0)
+    local tween279 = service27:Create(instFrame271, res277, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res278
+})
+    local play280 = tween279:Play()
+    task.delay(0.5, function(...)
+    local destroy418 = instFrame271:Destroy()
+    end)
+    local instFrame281 = Instance.new("Frame", instFrame31)
+    local res282 = UDim2.new(0, 5, 0, 5)
+    instFrame281.Size = res282
+    local res283 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame281.Position = res283
+    local res284 = Color3.fromRGB(255, 255, 255)
+    instFrame281.BackgroundColor3 = res284
+    local res285 = rng29:NextNumber(0, 6.283185307179586)
+    local res286 = rng29:NextInteger(200, 500)
+    local res287 = TweenInfo.new(0.5)
+    local res288 = UDim2.new(0.25908665392583907, 0, 0.4188203298435812, 0)
+    local tween289 = service27:Create(instFrame281, res287, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res288
+})
+    local play290 = tween289:Play()
+    task.delay(0.5, function(...)
+    local destroy419 = instFrame281:Destroy()
+    end)
+    local instFrame291 = Instance.new("Frame", instFrame31)
+    local res292 = UDim2.new(0, 5, 0, 5)
+    instFrame291.Size = res292
+    local res293 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame291.Position = res293
+    local res294 = Color3.fromRGB(255, 255, 255)
+    instFrame291.BackgroundColor3 = res294
+    local res295 = rng29:NextNumber(0, 6.283185307179586)
+    local res296 = rng29:NextInteger(200, 500)
+    local res297 = TweenInfo.new(0.5)
+    local res298 = UDim2.new(0.25052041466432584, 0, 0.3357549519641683, 0)
+    local tween299 = service27:Create(instFrame291, res297, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res298
+})
+    local play300 = tween299:Play()
+    task.delay(0.5, function(...)
+    local destroy420 = instFrame291:Destroy()
+    end)
+    end)
+    task.wait(0.43)
+    task.spawn(function(...)
+    local instFrame311 = Instance.new("Frame", instFrame31)
+    local res312 = UDim2.new(0, 5, 0, 5)
+    instFrame311.Size = res312
+    local res313 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame311.Position = res313
+    local res314 = Color3.fromRGB(255, 255, 255)
+    instFrame311.BackgroundColor3 = res314
+    local res315 = rng29:NextNumber(0, 6.283185307179586)
+    local res316 = rng29:NextInteger(200, 500)
+    local res317 = TweenInfo.new(0.5)
+    local res318 = UDim2.new(0.6604073447762795, 0, 0.2220968206896598, 0)
+    local tween319 = service27:Create(instFrame311, res317, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res318
+})
+    local play320 = tween319:Play()
+    task.delay(0.5, function(...)
+    local destroy521 = instFrame311:Destroy()
+    end)
+    local instFrame321 = Instance.new("Frame", instFrame31)
+    local res322 = UDim2.new(0, 5, 0, 5)
+    instFrame321.Size = res322
+    local res323 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame321.Position = res323
+    local res324 = Color3.fromRGB(255, 255, 255)
+    instFrame321.BackgroundColor3 = res324
+    local res325 = rng29:NextNumber(0, 6.283185307179586)
+    local res326 = rng29:NextInteger(200, 500)
+    local res327 = TweenInfo.new(0.5)
+    local res328 = UDim2.new(0.4212594601697191, 0, 0.6302281855494407, 0)
+    local tween329 = service27:Create(instFrame321, res327, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res328
+})
+    local play330 = tween329:Play()
+    task.delay(0.5, function(...)
+    local destroy522 = instFrame321:Destroy()
+    end)
+    local instFrame331 = Instance.new("Frame", instFrame31)
+    local res332 = UDim2.new(0, 5, 0, 5)
+    instFrame331.Size = res332
+    local res333 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame331.Position = res333
+    local res334 = Color3.fromRGB(255, 255, 255)
+    instFrame331.BackgroundColor3 = res334
+    local res335 = rng29:NextNumber(0, 6.283185307179586)
+    local res336 = rng29:NextInteger(200, 500)
+    local res337 = TweenInfo.new(0.5)
+    local res338 = UDim2.new(0.6481079164883893, 0, 0.05816989786842963, 0)
+    local tween339 = service27:Create(instFrame331, res337, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res338
+})
+    local play340 = tween339:Play()
+    task.delay(0.5, function(...)
+    local destroy523 = instFrame331:Destroy()
+    end)
+    local instFrame341 = Instance.new("Frame", instFrame31)
+    local res342 = UDim2.new(0, 5, 0, 5)
+    instFrame341.Size = res342
+    local res343 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame341.Position = res343
+    local res344 = Color3.fromRGB(255, 255, 255)
+    instFrame341.BackgroundColor3 = res344
+    local res345 = rng29:NextNumber(0, 6.283185307179586)
+    local res346 = rng29:NextInteger(200, 500)
+    local res347 = TweenInfo.new(0.5)
+    local res348 = UDim2.new(0.677487188829412, 0, 0.4887543591116409, 0)
+    local tween349 = service27:Create(instFrame341, res347, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res348
+})
+    local play350 = tween349:Play()
+    task.delay(0.5, function(...)
+    local destroy524 = instFrame341:Destroy()
+    end)
+    local instFrame351 = Instance.new("Frame", instFrame31)
+    local res352 = UDim2.new(0, 5, 0, 5)
+    instFrame351.Size = res352
+    local res353 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame351.Position = res353
+    local res354 = Color3.fromRGB(255, 255, 255)
+    instFrame351.BackgroundColor3 = res354
+    local res355 = rng29:NextNumber(0, 6.283185307179586)
+    local res356 = rng29:NextInteger(200, 500)
+    local res357 = TweenInfo.new(0.5)
+    local res358 = UDim2.new(0.6204446314826119, 0, 0.085399406041613, 0)
+    local tween359 = service27:Create(instFrame351, res357, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res358
+})
+    local play360 = tween359:Play()
+    task.delay(0.5, function(...)
+    local destroy525 = instFrame351:Destroy()
+    end)
+    local instFrame361 = Instance.new("Frame", instFrame31)
+    local res362 = UDim2.new(0, 5, 0, 5)
+    instFrame361.Size = res362
+    local res363 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame361.Position = res363
+    local res364 = Color3.fromRGB(255, 255, 255)
+    instFrame361.BackgroundColor3 = res364
+    local res365 = rng29:NextNumber(0, 6.283185307179586)
+    local res366 = rng29:NextInteger(200, 500)
+    local res367 = TweenInfo.new(0.5)
+    local res368 = UDim2.new(0.5010525689183675, 0, 0.033338108158024626, 0)
+    local tween369 = service27:Create(instFrame361, res367, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res368
+})
+    local play370 = tween369:Play()
+    task.delay(0.5, function(...)
+    local destroy526 = instFrame361:Destroy()
+    end)
+    local instFrame371 = Instance.new("Frame", instFrame31)
+    local res372 = UDim2.new(0, 5, 0, 5)
+    instFrame371.Size = res372
+    local res373 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame371.Position = res373
+    local res374 = Color3.fromRGB(255, 255, 255)
+    instFrame371.BackgroundColor3 = res374
+    local res375 = rng29:NextNumber(0, 6.283185307179586)
+    local res376 = rng29:NextInteger(200, 500)
+    local res377 = TweenInfo.new(0.5)
+    local res378 = UDim2.new(0.5516922665358426, 0, 0.639452761659028, 0)
+    local tween379 = service27:Create(instFrame371, res377, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res378
+})
+    local play380 = tween379:Play()
+    task.delay(0.5, function(...)
+    local destroy527 = instFrame371:Destroy()
+    end)
+    local instFrame381 = Instance.new("Frame", instFrame31)
+    local res382 = UDim2.new(0, 5, 0, 5)
+    instFrame381.Size = res382
+    local res383 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame381.Position = res383
+    local res384 = Color3.fromRGB(255, 255, 255)
+    instFrame381.BackgroundColor3 = res384
+    local res385 = rng29:NextNumber(0, 6.283185307179586)
+    local res386 = rng29:NextInteger(200, 500)
+    local res387 = TweenInfo.new(0.5)
+    local res388 = UDim2.new(0.6383110058983837, 0, 0.11197837622245627, 0)
+    local tween389 = service27:Create(instFrame381, res387, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res388
+})
+    local play390 = tween389:Play()
+    task.delay(0.5, function(...)
+    local destroy528 = instFrame381:Destroy()
+    end)
+    local instFrame391 = Instance.new("Frame", instFrame31)
+    local res392 = UDim2.new(0, 5, 0, 5)
+    instFrame391.Size = res392
+    local res393 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame391.Position = res393
+    local res394 = Color3.fromRGB(255, 255, 255)
+    instFrame391.BackgroundColor3 = res394
+    local res395 = rng29:NextNumber(0, 6.283185307179586)
+    local res396 = rng29:NextInteger(200, 500)
+    local res397 = TweenInfo.new(0.5)
+    local res398 = UDim2.new(0.3095855821776011, 0, 0.23865279871925876, 0)
+    local tween399 = service27:Create(instFrame391, res397, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res398
+})
+    local play400 = tween399:Play()
+    task.delay(0.5, function(...)
+    local destroy529 = instFrame391:Destroy()
+    end)
+    local instFrame401 = Instance.new("Frame", instFrame31)
+    local res402 = UDim2.new(0, 5, 0, 5)
+    instFrame401.Size = res402
+    local res403 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame401.Position = res403
+    local res404 = Color3.fromRGB(255, 255, 255)
+    instFrame401.BackgroundColor3 = res404
+    local res405 = rng29:NextNumber(0, 6.283185307179586)
+    local res406 = rng29:NextInteger(200, 500)
+    local res407 = TweenInfo.new(0.5)
+    local res408 = UDim2.new(0.39698846371639007, 0, 0.5140476959418933, 0)
+    local tween409 = service27:Create(instFrame401, res407, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res408
+})
+    local play410 = tween409:Play()
+    task.delay(0.5, function(...)
+    local destroy530 = instFrame401:Destroy()
+    end)
+    end)
+    task.wait(0.43)
+    task.spawn(function(...)
+    local instFrame421 = Instance.new("Frame", instFrame31)
+    local res422 = UDim2.new(0, 5, 0, 5)
+    instFrame421.Size = res422
+    local res423 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame421.Position = res423
+    local res424 = Color3.fromRGB(255, 255, 255)
+    instFrame421.BackgroundColor3 = res424
+    local res425 = rng29:NextNumber(0, 6.283185307179586)
+    local res426 = rng29:NextInteger(200, 500)
+    local res427 = TweenInfo.new(0.5)
+    local res428 = UDim2.new(0.2838873993040507, 0, 0.18975780782125692, 0)
+    local tween429 = service27:Create(instFrame421, res427, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res428
+})
+    local play430 = tween429:Play()
+    task.delay(0.5, function(...)
+    local destroy531 = instFrame421:Destroy()
+    end)
+    local instFrame431 = Instance.new("Frame", instFrame31)
+    local res432 = UDim2.new(0, 5, 0, 5)
+    instFrame431.Size = res432
+    local res433 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame431.Position = res433
+    local res434 = Color3.fromRGB(255, 255, 255)
+    instFrame431.BackgroundColor3 = res434
+    local res435 = rng29:NextNumber(0, 6.283185307179586)
+    local res436 = rng29:NextInteger(200, 500)
+    local res437 = TweenInfo.new(0.5)
+    local res438 = UDim2.new(0.6885114752401694, 0, 0.17160959167211565, 0)
+    local tween439 = service27:Create(instFrame431, res437, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res438
+})
+    local play440 = tween439:Play()
+    task.delay(0.5, function(...)
+    local destroy532 = instFrame431:Destroy()
+    end)
+    local instFrame441 = Instance.new("Frame", instFrame31)
+    local res442 = UDim2.new(0, 5, 0, 5)
+    instFrame441.Size = res442
+    local res443 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame441.Position = res443
+    local res444 = Color3.fromRGB(255, 255, 255)
+    instFrame441.BackgroundColor3 = res444
+    local res445 = rng29:NextNumber(0, 6.283185307179586)
+    local res446 = rng29:NextInteger(200, 500)
+    local res447 = TweenInfo.new(0.5)
+    local res448 = UDim2.new(0.4763178452689288, 0, 0.594571173449908, 0)
+    local tween449 = service27:Create(instFrame441, res447, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res448
+})
+    local play450 = tween449:Play()
+    task.delay(0.5, function(...)
+    local destroy533 = instFrame441:Destroy()
+    end)
+    local instFrame451 = Instance.new("Frame", instFrame31)
+    local res452 = UDim2.new(0, 5, 0, 5)
+    instFrame451.Size = res452
+    local res453 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame451.Position = res453
+    local res454 = Color3.fromRGB(255, 255, 255)
+    instFrame451.BackgroundColor3 = res454
+    local res455 = rng29:NextNumber(0, 6.283185307179586)
+    local res456 = rng29:NextInteger(200, 500)
+    local res457 = TweenInfo.new(0.5)
+    local res458 = UDim2.new(0.34281796246891627, 0, 0.4898295635598419, 0)
+    local tween459 = service27:Create(instFrame451, res457, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res458
+})
+    local play460 = tween459:Play()
+    task.delay(0.5, function(...)
+    local destroy534 = instFrame451:Destroy()
+    end)
+    local instFrame461 = Instance.new("Frame", instFrame31)
+    local res462 = UDim2.new(0, 5, 0, 5)
+    instFrame461.Size = res462
+    local res463 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame461.Position = res463
+    local res464 = Color3.fromRGB(255, 255, 255)
+    instFrame461.BackgroundColor3 = res464
+    local res465 = rng29:NextNumber(0, 6.283185307179586)
+    local res466 = rng29:NextInteger(200, 500)
+    local res467 = TweenInfo.new(0.5)
+    local res468 = UDim2.new(0.4878757987038521, 0, 0.0024357069470199444, 0)
+    local tween469 = service27:Create(instFrame461, res467, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res468
+})
+    local play470 = tween469:Play()
+    task.delay(0.5, function(...)
+    local destroy535 = instFrame461:Destroy()
+    end)
+    local instFrame471 = Instance.new("Frame", instFrame31)
+    local res472 = UDim2.new(0, 5, 0, 5)
+    instFrame471.Size = res472
+    local res473 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame471.Position = res473
+    local res474 = Color3.fromRGB(255, 255, 255)
+    instFrame471.BackgroundColor3 = res474
+    local res475 = rng29:NextNumber(0, 6.283185307179586)
+    local res476 = rng29:NextInteger(200, 500)
+    local res477 = TweenInfo.new(0.5)
+    local res478 = UDim2.new(0.622138767470678, 0, 0.5181988332685821, 0)
+    local tween479 = service27:Create(instFrame471, res477, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res478
+})
+    local play480 = tween479:Play()
+    task.delay(0.5, function(...)
+    local destroy536 = instFrame471:Destroy()
+    end)
+    local instFrame481 = Instance.new("Frame", instFrame31)
+    local res482 = UDim2.new(0, 5, 0, 5)
+    instFrame481.Size = res482
+    local res483 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame481.Position = res483
+    local res484 = Color3.fromRGB(255, 255, 255)
+    instFrame481.BackgroundColor3 = res484
+    local res485 = rng29:NextNumber(0, 6.283185307179586)
+    local res486 = rng29:NextInteger(200, 500)
+    local res487 = TweenInfo.new(0.5)
+    local res488 = UDim2.new(0.6952749842247448, 0, 0.2396302242975566, 0)
+    local tween489 = service27:Create(instFrame481, res487, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res488
+})
+    local play490 = tween489:Play()
+    task.delay(0.5, function(...)
+    local destroy537 = instFrame481:Destroy()
+    end)
+    local instFrame491 = Instance.new("Frame", instFrame31)
+    local res492 = UDim2.new(0, 5, 0, 5)
+    instFrame491.Size = res492
+    local res493 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame491.Position = res493
+    local res494 = Color3.fromRGB(255, 255, 255)
+    instFrame491.BackgroundColor3 = res494
+    local res495 = rng29:NextNumber(0, 6.283185307179586)
+    local res496 = rng29:NextInteger(200, 500)
+    local res497 = TweenInfo.new(0.5)
+    local res498 = UDim2.new(0.5148654845764908, 0, 0.747143657317265, 0)
+    local tween499 = service27:Create(instFrame491, res497, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res498
+})
+    local play500 = tween499:Play()
+    task.delay(0.5, function(...)
+    local destroy538 = instFrame491:Destroy()
+    end)
+    local instFrame501 = Instance.new("Frame", instFrame31)
+    local res502 = UDim2.new(0, 5, 0, 5)
+    instFrame501.Size = res502
+    local res503 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame501.Position = res503
+    local res504 = Color3.fromRGB(255, 255, 255)
+    instFrame501.BackgroundColor3 = res504
+    local res505 = rng29:NextNumber(0, 6.283185307179586)
+    local res506 = rng29:NextInteger(200, 500)
+    local res507 = TweenInfo.new(0.5)
+    local res508 = UDim2.new(0.6389913489574073, 0, 0.6845364963034011, 0)
+    local tween509 = service27:Create(instFrame501, res507, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res508
+})
+    local play510 = tween509:Play()
+    task.delay(0.5, function(...)
+    local destroy539 = instFrame501:Destroy()
+    end)
+    local instFrame511 = Instance.new("Frame", instFrame31)
+    local res512 = UDim2.new(0, 5, 0, 5)
+    instFrame511.Size = res512
+    local res513 = UDim2.new(0.5, 0, 0.4, 0)
+    instFrame511.Position = res513
+    local res514 = Color3.fromRGB(255, 255, 255)
+    instFrame511.BackgroundColor3 = res514
+    local res515 = rng29:NextNumber(0, 6.283185307179586)
+    local res516 = rng29:NextInteger(200, 500)
+    local res517 = TweenInfo.new(0.5)
+    local res518 = UDim2.new(0.6148777733308481, 0, 0.6528166729978989, 0)
+    local tween519 = service27:Create(instFrame511, res517, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res518
+})
+    local play520 = tween519:Play()
+    task.delay(0.5, function(...)
+    local destroy540 = instFrame511:Destroy()
+    end)
+    end)
+        task.spawn(function(...)
+        end)
+        local instFrame1141 = Instance.new("Frame", instFrame31)
+        local res1142 = UDim2.new(0, 5, 0, 5)
+        instFrame1141.Size = res1142
+        local res1143 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1141.Position = res1143
+        local res1144 = Color3.fromRGB(255, 255, 255)
+        instFrame1141.BackgroundColor3 = res1144
+        local res1145 = rng29:NextNumber(0, 6.283185307179586)
+        local res1146 = rng29:NextInteger(200, 500)
+        local res1147 = TweenInfo.new(0.5)
+        local res1148 = UDim2.new(0.40644113663117437, 0, 0.5207826946660491, 0)
+        local tween1149 = service27:Create(instFrame1141, res1147, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1148
+})
+        local play1150 = tween1149:Play()
+        task.delay(0.5, function(...)
+                    local destroy2163 = instFrame1141:Destroy()
+        end)
+        local instFrame1151 = Instance.new("Frame", instFrame31)
+        local res1152 = UDim2.new(0, 5, 0, 5)
+        instFrame1151.Size = res1152
+        local res1153 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1151.Position = res1153
+        local res1154 = Color3.fromRGB(255, 255, 255)
+        instFrame1151.BackgroundColor3 = res1154
+        local res1155 = rng29:NextNumber(0, 6.283185307179586)
+        local res1156 = rng29:NextInteger(200, 500)
+        local res1157 = TweenInfo.new(0.5)
+        local res1158 = UDim2.new(0.6224006829925982, 0, 0.6145085292141211, 0)
+        local tween1159 = service27:Create(instFrame1151, res1157, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1158
+})
+        local play1160 = tween1159:Play()
+        task.delay(0.5, function(...)
+                    local destroy2164 = instFrame1151:Destroy()
+        end)
+        local instFrame1161 = Instance.new("Frame", instFrame31)
+        local res1162 = UDim2.new(0, 5, 0, 5)
+        instFrame1161.Size = res1162
+        local res1163 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1161.Position = res1163
+        local res1164 = Color3.fromRGB(255, 255, 255)
+        instFrame1161.BackgroundColor3 = res1164
+        local res1165 = rng29:NextNumber(0, 6.283185307179586)
+        local res1166 = rng29:NextInteger(200, 500)
+        local res1167 = TweenInfo.new(0.5)
+        local res1168 = UDim2.new(0.38009183750802084, 0, 0.2901379588389506, 0)
+        local tween1169 = service27:Create(instFrame1161, res1167, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1168
+})
+        local play1170 = tween1169:Play()
+        task.delay(0.5, function(...)
+                    local destroy2165 = instFrame1161:Destroy()
+        end)
+        local instFrame1171 = Instance.new("Frame", instFrame31)
+        local res1172 = UDim2.new(0, 5, 0, 5)
+        instFrame1171.Size = res1172
+        local res1173 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1171.Position = res1173
+        local res1174 = Color3.fromRGB(255, 255, 255)
+        instFrame1171.BackgroundColor3 = res1174
+        local res1175 = rng29:NextNumber(0, 6.283185307179586)
+        local res1176 = rng29:NextInteger(200, 500)
+        local res1177 = TweenInfo.new(0.5)
+        local res1178 = UDim2.new(0.3023850062632719, 0, 0.3395315380755083, 0)
+        local tween1179 = service27:Create(instFrame1171, res1177, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1178
+})
+        local play1180 = tween1179:Play()
+        task.delay(0.5, function(...)
+                    local destroy2166 = instFrame1171:Destroy()
+        end)
+        local instFrame1181 = Instance.new("Frame", instFrame31)
+        local res1182 = UDim2.new(0, 5, 0, 5)
+        instFrame1181.Size = res1182
+        local res1183 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1181.Position = res1183
+        local res1184 = Color3.fromRGB(255, 255, 255)
+        instFrame1181.BackgroundColor3 = res1184
+        local res1185 = rng29:NextNumber(0, 6.283185307179586)
+        local res1186 = rng29:NextInteger(200, 500)
+        local res1187 = TweenInfo.new(0.5)
+        local res1188 = UDim2.new(0.6714951127092038, 0, 0.6517256307728378, 0)
+        local tween1189 = service27:Create(instFrame1181, res1187, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1188
+})
+        local play1190 = tween1189:Play()
+        task.delay(0.5, function(...)
+                    local destroy2167 = instFrame1181:Destroy()
+        end)
+        local instFrame1191 = Instance.new("Frame", instFrame31)
+        local res1192 = UDim2.new(0, 5, 0, 5)
+        instFrame1191.Size = res1192
+        local res1193 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1191.Position = res1193
+        local res1194 = Color3.fromRGB(255, 255, 255)
+        instFrame1191.BackgroundColor3 = res1194
+        local res1195 = rng29:NextNumber(0, 6.283185307179586)
+        local res1196 = rng29:NextInteger(200, 500)
+        local res1197 = TweenInfo.new(0.5)
+        local res1198 = UDim2.new(0.612424399415102, 0, 0.379385198000499, 0)
+        local tween1199 = service27:Create(instFrame1191, res1197, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1198
+})
+        local play1200 = tween1199:Play()
+        task.delay(0.5, function(...)
+                    local destroy2168 = instFrame1191:Destroy()
+        end)
+        local instFrame1201 = Instance.new("Frame", instFrame31)
+        local res1202 = UDim2.new(0, 5, 0, 5)
+        instFrame1201.Size = res1202
+        local res1203 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1201.Position = res1203
+        local res1204 = Color3.fromRGB(255, 255, 255)
+        instFrame1201.BackgroundColor3 = res1204
+        local res1205 = rng29:NextNumber(0, 6.283185307179586)
+        local res1206 = rng29:NextInteger(200, 500)
+        local res1207 = TweenInfo.new(0.5)
+        local res1208 = UDim2.new(0.5639931768853592, 0, 0.06998471766873521, 0)
+        local tween1209 = service27:Create(instFrame1201, res1207, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1208
+})
+        local play1210 = tween1209:Play()
+        task.delay(0.5, function(...)
+                    local destroy2169 = instFrame1201:Destroy()
+        end)
+        local instFrame1211 = Instance.new("Frame", instFrame31)
+        local res1212 = UDim2.new(0, 5, 0, 5)
+        instFrame1211.Size = res1212
+        local res1213 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1211.Position = res1213
+        local res1214 = Color3.fromRGB(255, 255, 255)
+        instFrame1211.BackgroundColor3 = res1214
+        local res1215 = rng29:NextNumber(0, 6.283185307179586)
+        local res1216 = rng29:NextInteger(200, 500)
+        local res1217 = TweenInfo.new(0.5)
+        local res1218 = UDim2.new(0.6898869107198013, 0, 0.554605597867822, 0)
+        local tween1219 = service27:Create(instFrame1211, res1217, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1218
+})
+        local play1220 = tween1219:Play()
+        task.delay(0.5, function(...)
+                    local destroy2170 = instFrame1211:Destroy()
+        end)
+        local instFrame1221 = Instance.new("Frame", instFrame31)
+        local res1222 = UDim2.new(0, 5, 0, 5)
+        instFrame1221.Size = res1222
+        local res1223 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1221.Position = res1223
+        local res1224 = Color3.fromRGB(255, 255, 255)
+        instFrame1221.BackgroundColor3 = res1224
+        local res1225 = rng29:NextNumber(0, 6.283185307179586)
+        local res1226 = rng29:NextInteger(200, 500)
+        local res1227 = TweenInfo.new(0.5)
+        local res1228 = UDim2.new(0.4159340334194161, 0, 0.5124605229175714, 0)
+        local tween1229 = service27:Create(instFrame1221, res1227, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1228
+})
+        local play1230 = tween1229:Play()
+        task.delay(0.5, function(...)
+                    local destroy2171 = instFrame1221:Destroy()
+        end)
+        local instFrame1231 = Instance.new("Frame", instFrame31)
+        local res1232 = UDim2.new(0, 5, 0, 5)
+        instFrame1231.Size = res1232
+        local res1233 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1231.Position = res1233
+        local res1234 = Color3.fromRGB(255, 255, 255)
+        instFrame1231.BackgroundColor3 = res1234
+        local res1235 = rng29:NextNumber(0, 6.283185307179586)
+        local res1236 = rng29:NextInteger(200, 500)
+        local res1237 = TweenInfo.new(0.5)
+        local res1238 = UDim2.new(0.37557868835832675, 0, 0.7209813867796002, 0)
+        local tween1239 = service27:Create(instFrame1231, res1237, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1238
+})
+        local play1240 = tween1239:Play()
+        task.delay(0.5, function(...)
+                    local destroy2172 = instFrame1231:Destroy()
+        end)
+        task.wait(0.43)
+        task.spawn(function(...)
+        end)
+        local instFrame1241 = Instance.new("Frame", instFrame31)
+        local res1242 = UDim2.new(0, 5, 0, 5)
+        instFrame1241.Size = res1242
+        local res1243 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1241.Position = res1243
+        local res1244 = Color3.fromRGB(255, 255, 255)
+        instFrame1241.BackgroundColor3 = res1244
+        local res1245 = rng29:NextNumber(0, 6.283185307179586)
+        local res1246 = rng29:NextInteger(200, 500)
+        local res1247 = TweenInfo.new(0.5)
+        local res1248 = UDim2.new(0.6185443208923689, 0, 0.592137818261986, 0)
+        local tween1249 = service27:Create(instFrame1241, res1247, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1248
+})
+        local play1250 = tween1249:Play()
+        task.delay(0.5, function(...)
+                    local destroy2173 = instFrame1241:Destroy()
+        end)
+        local instFrame1251 = Instance.new("Frame", instFrame31)
+        local res1252 = UDim2.new(0, 5, 0, 5)
+        instFrame1251.Size = res1252
+        local res1253 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1251.Position = res1253
+        local res1254 = Color3.fromRGB(255, 255, 255)
+        instFrame1251.BackgroundColor3 = res1254
+        local res1255 = rng29:NextNumber(0, 6.283185307179586)
+        local res1256 = rng29:NextInteger(200, 500)
+        local res1257 = TweenInfo.new(0.5)
+        local res1258 = UDim2.new(0.6560988567243838, 0, 0.1450371997192073, 0)
+        local tween1259 = service27:Create(instFrame1251, res1257, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1258
+})
+        local play1260 = tween1259:Play()
+        task.delay(0.5, function(...)
+                    local destroy2174 = instFrame1251:Destroy()
+        end)
+        local instFrame1261 = Instance.new("Frame", instFrame31)
+        local res1262 = UDim2.new(0, 5, 0, 5)
+        instFrame1261.Size = res1262
+        local res1263 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1261.Position = res1263
+        local res1264 = Color3.fromRGB(255, 255, 255)
+        instFrame1261.BackgroundColor3 = res1264
+        local res1265 = rng29:NextNumber(0, 6.283185307179586)
+        local res1266 = rng29:NextInteger(200, 500)
+        local res1267 = TweenInfo.new(0.5)
+        local res1268 = UDim2.new(0.26973276100333576, 0, 0.1938675766309913, 0)
+        local tween1269 = service27:Create(instFrame1261, res1267, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1268
+})
+        local play1270 = tween1269:Play()
+        task.delay(0.5, function(...)
+                    local destroy2175 = instFrame1261:Destroy()
+        end)
+        local instFrame1271 = Instance.new("Frame", instFrame31)
+        local res1272 = UDim2.new(0, 5, 0, 5)
+        instFrame1271.Size = res1272
+        local res1273 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1271.Position = res1273
+        local res1274 = Color3.fromRGB(255, 255, 255)
+        instFrame1271.BackgroundColor3 = res1274
+        local res1275 = rng29:NextNumber(0, 6.283185307179586)
+        local res1276 = rng29:NextInteger(200, 500)
+        local res1277 = TweenInfo.new(0.5)
+        local res1278 = UDim2.new(0.5517169892598781, 0, -0.049016969813286515, 0)
+        local tween1279 = service27:Create(instFrame1271, res1277, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1278
+})
+        local play1280 = tween1279:Play()
+        task.delay(0.5, function(...)
+                    local destroy2176 = instFrame1271:Destroy()
+        end)
+        local instFrame1281 = Instance.new("Frame", instFrame31)
+        local res1282 = UDim2.new(0, 5, 0, 5)
+        instFrame1281.Size = res1282
+        local res1283 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1281.Position = res1283
+        local res1284 = Color3.fromRGB(255, 255, 255)
+        instFrame1281.BackgroundColor3 = res1284
+        local res1285 = rng29:NextNumber(0, 6.283185307179586)
+        local res1286 = rng29:NextInteger(200, 500)
+        local res1287 = TweenInfo.new(0.5)
+        local res1288 = UDim2.new(0.681957373673179, 0, 0.11585404927284954, 0)
+        local tween1289 = service27:Create(instFrame1281, res1287, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1288
+})
+        local play1290 = tween1289:Play()
+        task.delay(0.5, function(...)
+                    local destroy2177 = instFrame1281:Destroy()
+        end)
+        local instFrame1291 = Instance.new("Frame", instFrame31)
+        local res1292 = UDim2.new(0, 5, 0, 5)
+        instFrame1291.Size = res1292
+        local res1293 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1291.Position = res1293
+        local res1294 = Color3.fromRGB(255, 255, 255)
+        instFrame1291.BackgroundColor3 = res1294
+        local res1295 = rng29:NextNumber(0, 6.283185307179586)
+        local res1296 = rng29:NextInteger(200, 500)
+        local res1297 = TweenInfo.new(0.5)
+        local res1298 = UDim2.new(0.6264350169729942, 0, 0.5584359020471842, 0)
+        local tween1299 = service27:Create(instFrame1291, res1297, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1298
+})
+        local play1300 = tween1299:Play()
+        task.delay(0.5, function(...)
+                    local destroy2178 = instFrame1291:Destroy()
+        end)
+        local instFrame1301 = Instance.new("Frame", instFrame31)
+        local res1302 = UDim2.new(0, 5, 0, 5)
+        instFrame1301.Size = res1302
+        local res1303 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1301.Position = res1303
+        local res1304 = Color3.fromRGB(255, 255, 255)
+        instFrame1301.BackgroundColor3 = res1304
+        local res1305 = rng29:NextNumber(0, 6.283185307179586)
+        local res1306 = rng29:NextInteger(200, 500)
+        local res1307 = TweenInfo.new(0.5)
+        local res1308 = UDim2.new(0.2765687665259952, 0, 0.40297495828563074, 0)
+        local tween1309 = service27:Create(instFrame1301, res1307, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1308
+})
+        local play1310 = tween1309:Play()
+        task.delay(0.5, function(...)
+                    local destroy2179 = instFrame1301:Destroy()
+        end)
+        local instFrame1311 = Instance.new("Frame", instFrame31)
+        local res1312 = UDim2.new(0, 5, 0, 5)
+        instFrame1311.Size = res1312
+        local res1313 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1311.Position = res1313
+        local res1314 = Color3.fromRGB(255, 255, 255)
+        instFrame1311.BackgroundColor3 = res1314
+        local res1315 = rng29:NextNumber(0, 6.283185307179586)
+        local res1316 = rng29:NextInteger(200, 500)
+        local res1317 = TweenInfo.new(0.5)
+        local res1318 = UDim2.new(0.2778705572736003, 0, 0.6398640263908342, 0)
+        local tween1319 = service27:Create(instFrame1311, res1317, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1318
+})
+        local play1320 = tween1319:Play()
+        task.delay(0.5, function(...)
+                    local destroy2180 = instFrame1311:Destroy()
+        end)
+        local instFrame1321 = Instance.new("Frame", instFrame31)
+        local res1322 = UDim2.new(0, 5, 0, 5)
+        instFrame1321.Size = res1322
+        local res1323 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1321.Position = res1323
+        local res1324 = Color3.fromRGB(255, 255, 255)
+        instFrame1321.BackgroundColor3 = res1324
+        local res1325 = rng29:NextNumber(0, 6.283185307179586)
+        local res1326 = rng29:NextInteger(200, 500)
+        local res1327 = TweenInfo.new(0.5)
+        local res1328 = UDim2.new(0.6384517009298287, 0, 0.19061609586296838, 0)
+        local tween1329 = service27:Create(instFrame1321, res1327, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1328
+})
+        local play1330 = tween1329:Play()
+        task.delay(0.5, function(...)
+                    local destroy2181 = instFrame1321:Destroy()
+        end)
+        local instFrame1331 = Instance.new("Frame", instFrame31)
+        local res1332 = UDim2.new(0, 5, 0, 5)
+        instFrame1331.Size = res1332
+        local res1333 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1331.Position = res1333
+        local res1334 = Color3.fromRGB(255, 255, 255)
+        instFrame1331.BackgroundColor3 = res1334
+        local res1335 = rng29:NextNumber(0, 6.283185307179586)
+        local res1336 = rng29:NextInteger(200, 500)
+        local res1337 = TweenInfo.new(0.5)
+        local res1338 = UDim2.new(0.5870551347262272, 0, 0.022132293374291068, 0)
+        local tween1339 = service27:Create(instFrame1331, res1337, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1338
+})
+        local play1340 = tween1339:Play()
+        task.delay(0.5, function(...)
+                    local destroy2182 = instFrame1331:Destroy()
+        end)
+        task.spawn(function(...)
+        end)
+        local instFrame1341 = Instance.new("Frame", instFrame31)
+        local res1342 = UDim2.new(0, 5, 0, 5)
+        instFrame1341.Size = res1342
+        local res1343 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1341.Position = res1343
+        local res1344 = Color3.fromRGB(255, 255, 255)
+        instFrame1341.BackgroundColor3 = res1344
+        local res1345 = rng29:NextNumber(0, 6.283185307179586)
+        local res1346 = rng29:NextInteger(200, 500)
+        local res1347 = TweenInfo.new(0.5)
+        local res1348 = UDim2.new(0.35859750429418275, 0, 0.7665212768534775, 0)
+        local tween1349 = service27:Create(instFrame1341, res1347, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1348
+})
+        local play1350 = tween1349:Play()
+        task.delay(0.5, function(...)
+                    local destroy2183 = instFrame1341:Destroy()
+        end)
+        local instFrame1351 = Instance.new("Frame", instFrame31)
+        local res1352 = UDim2.new(0, 5, 0, 5)
+        instFrame1351.Size = res1352
+        local res1353 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1351.Position = res1353
+        local res1354 = Color3.fromRGB(255, 255, 255)
+        instFrame1351.BackgroundColor3 = res1354
+        local res1355 = rng29:NextNumber(0, 6.283185307179586)
+        local res1356 = rng29:NextInteger(200, 500)
+        local res1357 = TweenInfo.new(0.5)
+        local res1358 = UDim2.new(0.5691295237041649, 0, 0.5739240292123649, 0)
+        local tween1359 = service27:Create(instFrame1351, res1357, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1358
+})
+        local play1360 = tween1359:Play()
+        task.delay(0.5, function(...)
+                    local destroy2184 = instFrame1351:Destroy()
+        end)
+        local instFrame1361 = Instance.new("Frame", instFrame31)
+        local res1362 = UDim2.new(0, 5, 0, 5)
+        instFrame1361.Size = res1362
+        local res1363 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1361.Position = res1363
+        local res1364 = Color3.fromRGB(255, 255, 255)
+        instFrame1361.BackgroundColor3 = res1364
+        local res1365 = rng29:NextNumber(0, 6.283185307179586)
+        local res1366 = rng29:NextInteger(200, 500)
+        local res1367 = TweenInfo.new(0.5)
+        local res1368 = UDim2.new(0.3107526178993668, 0, 0.28215555136503684, 0)
+        local tween1369 = service27:Create(instFrame1361, res1367, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1368
+})
+        local play1370 = tween1369:Play()
+        task.delay(0.5, function(...)
+                    local destroy2185 = instFrame1361:Destroy()
+        end)
+        local instFrame1371 = Instance.new("Frame", instFrame31)
+        local res1372 = UDim2.new(0, 5, 0, 5)
+        instFrame1371.Size = res1372
+        local res1373 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1371.Position = res1373
+        local res1374 = Color3.fromRGB(255, 255, 255)
+        instFrame1371.BackgroundColor3 = res1374
+        local res1375 = rng29:NextNumber(0, 6.283185307179586)
+        local res1376 = rng29:NextInteger(200, 500)
+        local res1377 = TweenInfo.new(0.5)
+        local res1378 = UDim2.new(0.3953740389341693, 0, 0.21150530363531156, 0)
+        local tween1379 = service27:Create(instFrame1371, res1377, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1378
+})
+        local play1380 = tween1379:Play()
+        task.delay(0.5, function(...)
+                    local destroy2186 = instFrame1371:Destroy()
+        end)
+        local instFrame1381 = Instance.new("Frame", instFrame31)
+        local res1382 = UDim2.new(0, 5, 0, 5)
+        instFrame1381.Size = res1382
+        local res1383 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1381.Position = res1383
+        local res1384 = Color3.fromRGB(255, 255, 255)
+        instFrame1381.BackgroundColor3 = res1384
+        local res1385 = rng29:NextNumber(0, 6.283185307179586)
+        local res1386 = rng29:NextInteger(200, 500)
+        local res1387 = TweenInfo.new(0.5)
+        local res1388 = UDim2.new(0.3788095497948087, 0, 0.43649348347340466, 0)
+        local tween1389 = service27:Create(instFrame1381, res1387, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1388
+})
+        local play1390 = tween1389:Play()
+        task.delay(0.5, function(...)
+                    local destroy2187 = instFrame1381:Destroy()
+        end)
+        local instFrame1391 = Instance.new("Frame", instFrame31)
+        local res1392 = UDim2.new(0, 5, 0, 5)
+        instFrame1391.Size = res1392
+        local res1393 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1391.Position = res1393
+        local res1394 = Color3.fromRGB(255, 255, 255)
+        instFrame1391.BackgroundColor3 = res1394
+        local res1395 = rng29:NextNumber(0, 6.283185307179586)
+        local res1396 = rng29:NextInteger(200, 500)
+        local res1397 = TweenInfo.new(0.5)
+        local res1398 = UDim2.new(0.3033942817957387, 0, 0.6164421926007366, 0)
+        local tween1399 = service27:Create(instFrame1391, res1397, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1398
+})
+        local play1400 = tween1399:Play()
+        task.delay(0.5, function(...)
+                    local destroy2188 = instFrame1391:Destroy()
+        end)
+        local instFrame1401 = Instance.new("Frame", instFrame31)
+        local res1402 = UDim2.new(0, 5, 0, 5)
+        instFrame1401.Size = res1402
+        local res1403 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1401.Position = res1403
+        local res1404 = Color3.fromRGB(255, 255, 255)
+        instFrame1401.BackgroundColor3 = res1404
+        local res1405 = rng29:NextNumber(0, 6.283185307179586)
+        local res1406 = rng29:NextInteger(200, 500)
+        local res1407 = TweenInfo.new(0.5)
+        local res1408 = UDim2.new(0.35205174026682307, 0, 0.6902132248293231, 0)
+        local tween1409 = service27:Create(instFrame1401, res1407, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1408
+})
+        local play1410 = tween1409:Play()
+        task.delay(0.5, function(...)
+                    local destroy2189 = instFrame1401:Destroy()
+        end)
+        local instFrame1411 = Instance.new("Frame", instFrame31)
+        local res1412 = UDim2.new(0, 5, 0, 5)
+        instFrame1411.Size = res1412
+        local res1413 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1411.Position = res1413
+        local res1414 = Color3.fromRGB(255, 255, 255)
+        instFrame1411.BackgroundColor3 = res1414
+        local res1415 = rng29:NextNumber(0, 6.283185307179586)
+        local res1416 = rng29:NextInteger(200, 500)
+        local res1417 = TweenInfo.new(0.5)
+        local res1418 = UDim2.new(0.5928998025708727, 0, -0.012619222287118925, 0)
+        local tween1419 = service27:Create(instFrame1411, res1417, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1418
+})
+        local play1420 = tween1419:Play()
+        task.delay(0.5, function(...)
+                    local destroy2190 = instFrame1411:Destroy()
+        end)
+        local instFrame1421 = Instance.new("Frame", instFrame31)
+        local res1422 = UDim2.new(0, 5, 0, 5)
+        instFrame1421.Size = res1422
+        local res1423 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1421.Position = res1423
+        local res1424 = Color3.fromRGB(255, 255, 255)
+        instFrame1421.BackgroundColor3 = res1424
+        local res1425 = rng29:NextNumber(0, 6.283185307179586)
+        local res1426 = rng29:NextInteger(200, 500)
+        local res1427 = TweenInfo.new(0.5)
+        local res1428 = UDim2.new(0.7039715017959891, 0, 0.17833666467268686, 0)
+        local tween1429 = service27:Create(instFrame1421, res1427, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1428
+})
+        local play1430 = tween1429:Play()
+        task.delay(0.5, function(...)
+                    local destroy2191 = instFrame1421:Destroy()
+        end)
+        local instFrame1431 = Instance.new("Frame", instFrame31)
+        local res1432 = UDim2.new(0, 5, 0, 5)
+        instFrame1431.Size = res1432
+        local res1433 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1431.Position = res1433
+        local res1434 = Color3.fromRGB(255, 255, 255)
+        instFrame1431.BackgroundColor3 = res1434
+        local res1435 = rng29:NextNumber(0, 6.283185307179586)
+        local res1436 = rng29:NextInteger(200, 500)
+        local res1437 = TweenInfo.new(0.5)
+        local res1438 = UDim2.new(0.5587562796452573, 0, 0.7456736328841171, 0)
+        local tween1439 = service27:Create(instFrame1431, res1437, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1438
+})
+        local play1440 = tween1439:Play()
+        task.delay(0.5, function(...)
+                    local destroy2192 = instFrame1431:Destroy()
+        end)
+        task.spawn(function(...)
+        end)
+        local instFrame1445 = Instance.new("Frame", instFrame31)
+        local res1446 = UDim2.new(0, 5, 0, 5)
+        instFrame1445.Size = res1446
+        local res1447 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1445.Position = res1447
+        local res1448 = Color3.fromRGB(255, 255, 255)
+        instFrame1445.BackgroundColor3 = res1448
+        local res1449 = rng29:NextNumber(0, 6.283185307179586)
+        local res1450 = rng29:NextInteger(200, 500)
+        local res1451 = TweenInfo.new(0.5)
+        local res1452 = UDim2.new(0.5706869531598374, 0, 0.22123066213760856, 0)
+        local tween1453 = service27:Create(instFrame1445, res1451, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1452
+})
+        local play1454 = tween1453:Play()
+        task.delay(0.5, function(...)
+                    local destroy2193 = instFrame1445:Destroy()
+        end)
+        local instFrame1455 = Instance.new("Frame", instFrame31)
+        local res1456 = UDim2.new(0, 5, 0, 5)
+        instFrame1455.Size = res1456
+        local res1457 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1455.Position = res1457
+        local res1458 = Color3.fromRGB(255, 255, 255)
+        instFrame1455.BackgroundColor3 = res1458
+        local res1459 = rng29:NextNumber(0, 6.283185307179586)
+        local res1460 = rng29:NextInteger(200, 500)
+        local res1461 = TweenInfo.new(0.5)
+        local res1462 = UDim2.new(0.6038940263127485, 0, 0.30163757766382276, 0)
+        local tween1463 = service27:Create(instFrame1455, res1461, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1462
+})
+        local play1464 = tween1463:Play()
+        task.delay(0.5, function(...)
+                    local destroy2194 = instFrame1455:Destroy()
+        end)
+        local instFrame1465 = Instance.new("Frame", instFrame31)
+        local res1466 = UDim2.new(0, 5, 0, 5)
+        instFrame1465.Size = res1466
+        local res1467 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1465.Position = res1467
+        local res1468 = Color3.fromRGB(255, 255, 255)
+        instFrame1465.BackgroundColor3 = res1468
+        local res1469 = rng29:NextNumber(0, 6.283185307179586)
+        local res1470 = rng29:NextInteger(200, 500)
+        local res1471 = TweenInfo.new(0.5)
+        local res1472 = UDim2.new(0.5432115762999757, 0, 0.5966379915209193, 0)
+        local tween1473 = service27:Create(instFrame1465, res1471, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1472
+})
+        local play1474 = tween1473:Play()
+        task.delay(0.5, function(...)
+                    local destroy2195 = instFrame1465:Destroy()
+        end)
+        local instFrame1475 = Instance.new("Frame", instFrame31)
+        local res1476 = UDim2.new(0, 5, 0, 5)
+        instFrame1475.Size = res1476
+        local res1477 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1475.Position = res1477
+        local res1478 = Color3.fromRGB(255, 255, 255)
+        instFrame1475.BackgroundColor3 = res1478
+        local res1479 = rng29:NextNumber(0, 6.283185307179586)
+        local res1480 = rng29:NextInteger(200, 500)
+        local res1481 = TweenInfo.new(0.5)
+        local res1482 = UDim2.new(0.3315929583642103, 0, 0.44516451297793225, 0)
+        local tween1483 = service27:Create(instFrame1475, res1481, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1482
+})
+        local play1484 = tween1483:Play()
+        task.delay(0.5, function(...)
+                    local destroy2196 = instFrame1475:Destroy()
+        end)
+        local instFrame1485 = Instance.new("Frame", instFrame31)
+        local res1486 = UDim2.new(0, 5, 0, 5)
+        instFrame1485.Size = res1486
+        local res1487 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1485.Position = res1487
+        local res1488 = Color3.fromRGB(255, 255, 255)
+        instFrame1485.BackgroundColor3 = res1488
+        local res1489 = rng29:NextNumber(0, 6.283185307179586)
+        local res1490 = rng29:NextInteger(200, 500)
+        local res1491 = TweenInfo.new(0.5)
+        local res1492 = UDim2.new(0.43284682540371094, 0, 0.12074467182661919, 0)
+        local tween1493 = service27:Create(instFrame1485, res1491, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1492
+})
+        local play1494 = tween1493:Play()
+        task.delay(0.5, function(...)
+                    local destroy2197 = instFrame1485:Destroy()
+        end)
+        local instFrame1495 = Instance.new("Frame", instFrame31)
+        local res1496 = UDim2.new(0, 5, 0, 5)
+        instFrame1495.Size = res1496
+        local res1497 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1495.Position = res1497
+        local res1498 = Color3.fromRGB(255, 255, 255)
+        instFrame1495.BackgroundColor3 = res1498
+        local res1499 = rng29:NextNumber(0, 6.283185307179586)
+        local res1500 = rng29:NextInteger(200, 500)
+        local res1501 = TweenInfo.new(0.5)
+        local res1502 = UDim2.new(0.48360685831944006, 0, 0.07816869318640418, 0)
+        local tween1503 = service27:Create(instFrame1495, res1501, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1502
+})
+        local play1504 = tween1503:Play()
+        task.delay(0.5, function(...)
+                    local destroy2198 = instFrame1495:Destroy()
+        end)
+        local instFrame1505 = Instance.new("Frame", instFrame31)
+        local res1506 = UDim2.new(0, 5, 0, 5)
+        instFrame1505.Size = res1506
+        local res1507 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1505.Position = res1507
+        local res1508 = Color3.fromRGB(255, 255, 255)
+        instFrame1505.BackgroundColor3 = res1508
+        local res1509 = rng29:NextNumber(0, 6.283185307179586)
+        local res1510 = rng29:NextInteger(200, 500)
+        local res1511 = TweenInfo.new(0.5)
+        local res1512 = UDim2.new(0.4848910502487044, 0, 0.7313203975346152, 0)
+        local tween1513 = service27:Create(instFrame1505, res1511, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1512
+})
+        local play1514 = tween1513:Play()
+        task.delay(0.5, function(...)
+                    local destroy2199 = instFrame1505:Destroy()
+        end)
+        local instFrame1515 = Instance.new("Frame", instFrame31)
+        local res1516 = UDim2.new(0, 5, 0, 5)
+        instFrame1515.Size = res1516
+        local res1517 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1515.Position = res1517
+        local res1518 = Color3.fromRGB(255, 255, 255)
+        instFrame1515.BackgroundColor3 = res1518
+        local res1519 = rng29:NextNumber(0, 6.283185307179586)
+        local res1520 = rng29:NextInteger(200, 500)
+        local res1521 = TweenInfo.new(0.5)
+        local res1522 = UDim2.new(0.5420555813270338, 0, 0.22552998184397138, 0)
+        local tween1523 = service27:Create(instFrame1515, res1521, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1522
+})
+        local play1524 = tween1523:Play()
+        task.delay(0.5, function(...)
+                    local destroy2200 = instFrame1515:Destroy()
+        end)
+        local instFrame1525 = Instance.new("Frame", instFrame31)
+        local res1526 = UDim2.new(0, 5, 0, 5)
+        instFrame1525.Size = res1526
+        local res1527 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1525.Position = res1527
+        local res1528 = Color3.fromRGB(255, 255, 255)
+        instFrame1525.BackgroundColor3 = res1528
+        local res1529 = rng29:NextNumber(0, 6.283185307179586)
+        local res1530 = rng29:NextInteger(200, 500)
+        local res1531 = TweenInfo.new(0.5)
+        local res1532 = UDim2.new(0.5730579364299205, 0, 0.6989292445524067, 0)
+        local tween1533 = service27:Create(instFrame1525, res1531, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1532
+})
+        local play1534 = tween1533:Play()
+        task.delay(0.5, function(...)
+                    local destroy2201 = instFrame1525:Destroy()
+        end)
+        local instFrame1535 = Instance.new("Frame", instFrame31)
+        local res1536 = UDim2.new(0, 5, 0, 5)
+        instFrame1535.Size = res1536
+        local res1537 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1535.Position = res1537
+        local res1538 = Color3.fromRGB(255, 255, 255)
+        instFrame1535.BackgroundColor3 = res1538
+        local res1539 = rng29:NextNumber(0, 6.283185307179586)
+        local res1540 = rng29:NextInteger(200, 500)
+        local res1541 = TweenInfo.new(0.5)
+        local res1542 = UDim2.new(0.5096964250326983, 0, 0.7847992660798615, 0)
+        local tween1543 = service27:Create(instFrame1535, res1541, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1542
+})
+        local play1544 = tween1543:Play()
+        task.delay(0.5, function(...)
+                    local destroy2202 = instFrame1535:Destroy()
+        end)
+        task.spawn(function(...)
+        end)
+        local instFrame1545 = Instance.new("Frame", instFrame31)
+        local res1546 = UDim2.new(0, 5, 0, 5)
+        instFrame1545.Size = res1546
+        local res1547 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1545.Position = res1547
+        local res1548 = Color3.fromRGB(255, 255, 255)
+        instFrame1545.BackgroundColor3 = res1548
+        local res1549 = rng29:NextNumber(0, 6.283185307179586)
+        local res1550 = rng29:NextInteger(200, 500)
+        local res1551 = TweenInfo.new(0.5)
+        local res1552 = UDim2.new(0.3445179564036124, 0, 0.2454882027562375, 0)
+        local tween1553 = service27:Create(instFrame1545, res1551, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1552
+})
+        local play1554 = tween1553:Play()
+        task.delay(0.5, function(...)
+                    local destroy2203 = instFrame1545:Destroy()
+        end)
+        local instFrame1555 = Instance.new("Frame", instFrame31)
+        local res1556 = UDim2.new(0, 5, 0, 5)
+        instFrame1555.Size = res1556
+        local res1557 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1555.Position = res1557
+        local res1558 = Color3.fromRGB(255, 255, 255)
+        instFrame1555.BackgroundColor3 = res1558
+        local res1559 = rng29:NextNumber(0, 6.283185307179586)
+        local res1560 = rng29:NextInteger(200, 500)
+        local res1561 = TweenInfo.new(0.5)
+        local res1562 = UDim2.new(0.5897901607691725, 0, 0.641892254792424, 0)
+        local tween1563 = service27:Create(instFrame1555, res1561, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1562
+})
+        local play1564 = tween1563:Play()
+        task.delay(0.5, function(...)
+                    local destroy2204 = instFrame1555:Destroy()
+        end)
+        local instFrame1565 = Instance.new("Frame", instFrame31)
+        local res1566 = UDim2.new(0, 5, 0, 5)
+        instFrame1565.Size = res1566
+        local res1567 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1565.Position = res1567
+        local res1568 = Color3.fromRGB(255, 255, 255)
+        instFrame1565.BackgroundColor3 = res1568
+        local res1569 = rng29:NextNumber(0, 6.283185307179586)
+        local res1570 = rng29:NextInteger(200, 500)
+        local res1571 = TweenInfo.new(0.5)
+        local res1572 = UDim2.new(0.4120345096269145, 0, 0.1704246926622722, 0)
+        local tween1573 = service27:Create(instFrame1565, res1571, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1572
+})
+        local play1574 = tween1573:Play()
+        task.delay(0.5, function(...)
+                    local destroy2205 = instFrame1565:Destroy()
+        end)
+        local instFrame1575 = Instance.new("Frame", instFrame31)
+        local res1576 = UDim2.new(0, 5, 0, 5)
+        instFrame1575.Size = res1576
+        local res1577 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1575.Position = res1577
+        local res1578 = Color3.fromRGB(255, 255, 255)
+        instFrame1575.BackgroundColor3 = res1578
+        local res1579 = rng29:NextNumber(0, 6.283185307179586)
+        local res1580 = rng29:NextInteger(200, 500)
+        local res1581 = TweenInfo.new(0.5)
+        local res1582 = UDim2.new(0.40373954211808055, 0, 0.8131856009523241, 0)
+        local tween1583 = service27:Create(instFrame1575, res1581, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1582
+})
+        local play1584 = tween1583:Play()
+        task.delay(0.5, function(...)
+                    local destroy2206 = instFrame1575:Destroy()
+        end)
+        local instFrame1585 = Instance.new("Frame", instFrame31)
+        local res1586 = UDim2.new(0, 5, 0, 5)
+        instFrame1585.Size = res1586
+        local res1587 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1585.Position = res1587
+        local res1588 = Color3.fromRGB(255, 255, 255)
+        instFrame1585.BackgroundColor3 = res1588
+        local res1589 = rng29:NextNumber(0, 6.283185307179586)
+        local res1590 = rng29:NextInteger(200, 500)
+        local res1591 = TweenInfo.new(0.5)
+        local res1592 = UDim2.new(0.26777990644678, 0, 0.42950727184578014, 0)
+        local tween1593 = service27:Create(instFrame1585, res1591, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1592
+})
+        local play1594 = tween1593:Play()
+        task.delay(0.5, function(...)
+                    local destroy2207 = instFrame1585:Destroy()
+        end)
+        local instFrame1595 = Instance.new("Frame", instFrame31)
+        local res1596 = UDim2.new(0, 5, 0, 5)
+        instFrame1595.Size = res1596
+        local res1597 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1595.Position = res1597
+        local res1598 = Color3.fromRGB(255, 255, 255)
+        instFrame1595.BackgroundColor3 = res1598
+        local res1599 = rng29:NextNumber(0, 6.283185307179586)
+        local res1600 = rng29:NextInteger(200, 500)
+        local res1601 = TweenInfo.new(0.5)
+        local res1602 = UDim2.new(0.5444383156729284, 0, 0.10579262053320282, 0)
+        local tween1603 = service27:Create(instFrame1595, res1601, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1602
+})
+        local play1604 = tween1603:Play()
+        task.delay(0.5, function(...)
+                    local destroy2208 = instFrame1595:Destroy()
+        end)
+        local instFrame1605 = Instance.new("Frame", instFrame31)
+        local res1606 = UDim2.new(0, 5, 0, 5)
+        instFrame1605.Size = res1606
+        local res1607 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1605.Position = res1607
+        local res1608 = Color3.fromRGB(255, 255, 255)
+        instFrame1605.BackgroundColor3 = res1608
+        local res1609 = rng29:NextNumber(0, 6.283185307179586)
+        local res1610 = rng29:NextInteger(200, 500)
+        local res1611 = TweenInfo.new(0.5)
+        local res1612 = UDim2.new(0.3063106479259795, 0, 0.2767174890954257, 0)
+        local tween1613 = service27:Create(instFrame1605, res1611, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1612
+})
+        local play1614 = tween1613:Play()
+        task.delay(0.5, function(...)
+                    local destroy2209 = instFrame1605:Destroy()
+        end)
+        local instFrame1615 = Instance.new("Frame", instFrame31)
+        local res1616 = UDim2.new(0, 5, 0, 5)
+        instFrame1615.Size = res1616
+        local res1617 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1615.Position = res1617
+        local res1618 = Color3.fromRGB(255, 255, 255)
+        instFrame1615.BackgroundColor3 = res1618
+        local res1619 = rng29:NextNumber(0, 6.283185307179586)
+        local res1620 = rng29:NextInteger(200, 500)
+        local res1621 = TweenInfo.new(0.5)
+        local res1622 = UDim2.new(0.6739786368657676, 0, 0.07825978209581891, 0)
+        local tween1623 = service27:Create(instFrame1615, res1621, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1622
+})
+        local play1624 = tween1623:Play()
+        task.delay(0.5, function(...)
+                    local destroy2210 = instFrame1615:Destroy()
+        end)
+        local instFrame1625 = Instance.new("Frame", instFrame31)
+        local res1626 = UDim2.new(0, 5, 0, 5)
+        instFrame1625.Size = res1626
+        local res1627 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1625.Position = res1627
+        local res1628 = Color3.fromRGB(255, 255, 255)
+        instFrame1625.BackgroundColor3 = res1628
+        local res1629 = rng29:NextNumber(0, 6.283185307179586)
+        local res1630 = rng29:NextInteger(200, 500)
+        local res1631 = TweenInfo.new(0.5)
+        local res1632 = UDim2.new(0.6387976921490677, 0, 0.6241089728165415, 0)
+        local tween1633 = service27:Create(instFrame1625, res1631, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1632
+})
+        local play1634 = tween1633:Play()
+        task.delay(0.5, function(...)
+                    local destroy2211 = instFrame1625:Destroy()
+        end)
+        local instFrame1635 = Instance.new("Frame", instFrame31)
+        local res1636 = UDim2.new(0, 5, 0, 5)
+        instFrame1635.Size = res1636
+        local res1637 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1635.Position = res1637
+        local res1638 = Color3.fromRGB(255, 255, 255)
+        instFrame1635.BackgroundColor3 = res1638
+        local res1639 = rng29:NextNumber(0, 6.283185307179586)
+        local res1640 = rng29:NextInteger(200, 500)
+        local res1641 = TweenInfo.new(0.5)
+        local res1642 = UDim2.new(0.40180139676726445, 0, 0.4975882498191395, 0)
+        local tween1643 = service27:Create(instFrame1635, res1641, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1642
+})
+        local play1644 = tween1643:Play()
+        task.delay(0.5, function(...)
+                    local destroy2212 = instFrame1635:Destroy()
+        end)
+        task.spawn(function(...)
+        end)
+        local instFrame1645 = Instance.new("Frame", instFrame31)
+        local res1646 = UDim2.new(0, 5, 0, 5)
+        instFrame1645.Size = res1646
+        local res1647 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1645.Position = res1647
+        local res1648 = Color3.fromRGB(255, 255, 255)
+        instFrame1645.BackgroundColor3 = res1648
+        local res1649 = rng29:NextNumber(0, 6.283185307179586)
+        local res1650 = rng29:NextInteger(200, 500)
+        local res1651 = TweenInfo.new(0.5)
+        local res1652 = UDim2.new(0.41735386626988275, 0, 0.23082019613911098, 0)
+        local tween1653 = service27:Create(instFrame1645, res1651, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1652
+})
+        local play1654 = tween1653:Play()
+        task.delay(0.5, function(...)
+                    local destroy2213 = instFrame1645:Destroy()
+        end)
+        local instFrame1655 = Instance.new("Frame", instFrame31)
+        local res1656 = UDim2.new(0, 5, 0, 5)
+        instFrame1655.Size = res1656
+        local res1657 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1655.Position = res1657
+        local res1658 = Color3.fromRGB(255, 255, 255)
+        instFrame1655.BackgroundColor3 = res1658
+        local res1659 = rng29:NextNumber(0, 6.283185307179586)
+        local res1660 = rng29:NextInteger(200, 500)
+        local res1661 = TweenInfo.new(0.5)
+        local res1662 = UDim2.new(0.3937502586742825, 0, 0.40041680536706725, 0)
+        local tween1663 = service27:Create(instFrame1655, res1661, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1662
+})
+        local play1664 = tween1663:Play()
+        task.delay(0.5, function(...)
+                    local destroy2214 = instFrame1655:Destroy()
+        end)
+        local instFrame1665 = Instance.new("Frame", instFrame31)
+        local res1666 = UDim2.new(0, 5, 0, 5)
+        instFrame1665.Size = res1666
+        local res1667 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1665.Position = res1667
+        local res1668 = Color3.fromRGB(255, 255, 255)
+        instFrame1665.BackgroundColor3 = res1668
+        local res1669 = rng29:NextNumber(0, 6.283185307179586)
+        local res1670 = rng29:NextInteger(200, 500)
+        local res1671 = TweenInfo.new(0.5)
+        local res1672 = UDim2.new(0.49228530756326205, 0, 0.7089549934405469, 0)
+        local tween1673 = service27:Create(instFrame1665, res1671, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1672
+})
+        local play1674 = tween1673:Play()
+        task.delay(0.5, function(...)
+                    local destroy2215 = instFrame1665:Destroy()
+        end)
+        local instFrame1675 = Instance.new("Frame", instFrame31)
+        local res1676 = UDim2.new(0, 5, 0, 5)
+        instFrame1675.Size = res1676
+        local res1677 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1675.Position = res1677
+        local res1678 = Color3.fromRGB(255, 255, 255)
+        instFrame1675.BackgroundColor3 = res1678
+        local res1679 = rng29:NextNumber(0, 6.283185307179586)
+        local res1680 = rng29:NextInteger(200, 500)
+        local res1681 = TweenInfo.new(0.5)
+        local res1682 = UDim2.new(0.3655735642428183, 0, 0.37093961436636164, 0)
+        local tween1683 = service27:Create(instFrame1675, res1681, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1682
+})
+        local play1684 = tween1683:Play()
+        task.delay(0.5, function(...)
+                    local destroy2216 = instFrame1675:Destroy()
+        end)
+        local instFrame1685 = Instance.new("Frame", instFrame31)
+        local res1686 = UDim2.new(0, 5, 0, 5)
+        instFrame1685.Size = res1686
+        local res1687 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1685.Position = res1687
+        local res1688 = Color3.fromRGB(255, 255, 255)
+        instFrame1685.BackgroundColor3 = res1688
+        local res1689 = rng29:NextNumber(0, 6.283185307179586)
+        local res1690 = rng29:NextInteger(200, 500)
+        local res1691 = TweenInfo.new(0.5)
+        local res1692 = UDim2.new(0.6056458441171597, 0, 0.24939557646872174, 0)
+        local tween1693 = service27:Create(instFrame1685, res1691, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1692
+})
+        local play1694 = tween1693:Play()
+        task.delay(0.5, function(...)
+                    local destroy2217 = instFrame1685:Destroy()
+        end)
+        local instFrame1695 = Instance.new("Frame", instFrame31)
+        local res1696 = UDim2.new(0, 5, 0, 5)
+        instFrame1695.Size = res1696
+        local res1697 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1695.Position = res1697
+        local res1698 = Color3.fromRGB(255, 255, 255)
+        instFrame1695.BackgroundColor3 = res1698
+        local res1699 = rng29:NextNumber(0, 6.283185307179586)
+        local res1700 = rng29:NextInteger(200, 500)
+        local res1701 = TweenInfo.new(0.5)
+        local res1702 = UDim2.new(0.5821627690450769, 0, 0.6778320063068668, 0)
+        local tween1703 = service27:Create(instFrame1695, res1701, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1702
+})
+        local play1704 = tween1703:Play()
+        task.delay(0.5, function(...)
+                    local destroy2218 = instFrame1695:Destroy()
+        end)
+        local instFrame1705 = Instance.new("Frame", instFrame31)
+        local res1706 = UDim2.new(0, 5, 0, 5)
+        instFrame1705.Size = res1706
+        local res1707 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1705.Position = res1707
+        local res1708 = Color3.fromRGB(255, 255, 255)
+        instFrame1705.BackgroundColor3 = res1708
+        local res1709 = rng29:NextNumber(0, 6.283185307179586)
+        local res1710 = rng29:NextInteger(200, 500)
+        local res1711 = TweenInfo.new(0.5)
+        local res1712 = UDim2.new(0.5109726902246005, 0, 0.6185757099029017, 0)
+        local tween1713 = service27:Create(instFrame1705, res1711, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1712
+})
+        local play1714 = tween1713:Play()
+        task.delay(0.5, function(...)
+                    local destroy2219 = instFrame1705:Destroy()
+        end)
+        local instFrame1715 = Instance.new("Frame", instFrame31)
+        local res1716 = UDim2.new(0, 5, 0, 5)
+        instFrame1715.Size = res1716
+        local res1717 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1715.Position = res1717
+        local res1718 = Color3.fromRGB(255, 255, 255)
+        instFrame1715.BackgroundColor3 = res1718
+        local res1719 = rng29:NextNumber(0, 6.283185307179586)
+        local res1720 = rng29:NextInteger(200, 500)
+        local res1721 = TweenInfo.new(0.5)
+        local res1722 = UDim2.new(0.3045336968278777, 0, 0.44894669202126375, 0)
+        local tween1723 = service27:Create(instFrame1715, res1721, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1722
+})
+        local play1724 = tween1723:Play()
+        task.delay(0.5, function(...)
+                    local destroy2220 = instFrame1715:Destroy()
+        end)
+        local instFrame1725 = Instance.new("Frame", instFrame31)
+        local res1726 = UDim2.new(0, 5, 0, 5)
+        instFrame1725.Size = res1726
+        local res1727 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1725.Position = res1727
+        local res1728 = Color3.fromRGB(255, 255, 255)
+        instFrame1725.BackgroundColor3 = res1728
+        local res1729 = rng29:NextNumber(0, 6.283185307179586)
+        local res1730 = rng29:NextInteger(200, 500)
+        local res1731 = TweenInfo.new(0.5)
+        local res1732 = UDim2.new(0.3179338847454276, 0, 0.43825490229672415, 0)
+        local tween1733 = service27:Create(instFrame1725, res1731, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1732
+})
+        local play1734 = tween1733:Play()
+        task.delay(0.5, function(...)
+                    local destroy2221 = instFrame1725:Destroy()
+        end)
+        local instFrame1735 = Instance.new("Frame", instFrame31)
+        local res1736 = UDim2.new(0, 5, 0, 5)
+        instFrame1735.Size = res1736
+        local res1737 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1735.Position = res1737
+        local res1738 = Color3.fromRGB(255, 255, 255)
+        instFrame1735.BackgroundColor3 = res1738
+        local res1739 = rng29:NextNumber(0, 6.283185307179586)
+        local res1740 = rng29:NextInteger(200, 500)
+        local res1741 = TweenInfo.new(0.5)
+        local res1742 = UDim2.new(0.4150048397532006, 0, 0.8268205107487676, 0)
+        local tween1743 = service27:Create(instFrame1735, res1741, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1742
+})
+        local play1744 = tween1743:Play()
+        task.delay(0.5, function(...)
+                    local destroy2222 = instFrame1735:Destroy()
+        end)
+        task.spawn(function(...)
+        end)
+        local instFrame1750 = Instance.new("Frame", instFrame31)
+        local res1751 = UDim2.new(0, 5, 0, 5)
+        instFrame1750.Size = res1751
+        local res1752 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1750.Position = res1752
+        local res1753 = Color3.fromRGB(255, 255, 255)
+        instFrame1750.BackgroundColor3 = res1753
+        local res1754 = rng29:NextNumber(0, 6.283185307179586)
+        local res1755 = rng29:NextInteger(200, 500)
+        local res1756 = TweenInfo.new(0.5)
+        local res1757 = UDim2.new(0.5097256965629252, 0, 0.7041385584711326, 0)
+        local tween1758 = service27:Create(instFrame1750, res1756, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1757
+})
+        local play1759 = tween1758:Play()
+        task.delay(0.5, function(...)
+                    local destroy2223 = instFrame1750:Destroy()
+        end)
+        local instFrame1760 = Instance.new("Frame", instFrame31)
+        local res1761 = UDim2.new(0, 5, 0, 5)
+        instFrame1760.Size = res1761
+        local res1762 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1760.Position = res1762
+        local res1763 = Color3.fromRGB(255, 255, 255)
+        instFrame1760.BackgroundColor3 = res1763
+        local res1764 = rng29:NextNumber(0, 6.283185307179586)
+        local res1765 = rng29:NextInteger(200, 500)
+        local res1766 = TweenInfo.new(0.5)
+        local res1767 = UDim2.new(0.6498613106516443, 0, 0.11417023839169477, 0)
+        local tween1768 = service27:Create(instFrame1760, res1766, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1767
+})
+        local play1769 = tween1768:Play()
+        task.delay(0.5, function(...)
+                    local destroy2224 = instFrame1760:Destroy()
+        end)
+        local instFrame1770 = Instance.new("Frame", instFrame31)
+        local res1771 = UDim2.new(0, 5, 0, 5)
+        instFrame1770.Size = res1771
+        local res1772 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1770.Position = res1772
+        local res1773 = Color3.fromRGB(255, 255, 255)
+        instFrame1770.BackgroundColor3 = res1773
+        local res1774 = rng29:NextNumber(0, 6.283185307179586)
+        local res1775 = rng29:NextInteger(200, 500)
+        local res1776 = TweenInfo.new(0.5)
+        local res1777 = UDim2.new(0.3126750822519142, 0, 0.4763702036793664, 0)
+        local tween1778 = service27:Create(instFrame1770, res1776, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1777
+})
+        local play1779 = tween1778:Play()
+        task.delay(0.5, function(...)
+                    local destroy2225 = instFrame1770:Destroy()
+        end)
+        local instFrame1780 = Instance.new("Frame", instFrame31)
+        local res1781 = UDim2.new(0, 5, 0, 5)
+        instFrame1780.Size = res1781
+        local res1782 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1780.Position = res1782
+        local res1783 = Color3.fromRGB(255, 255, 255)
+        instFrame1780.BackgroundColor3 = res1783
+        local res1784 = rng29:NextNumber(0, 6.283185307179586)
+        local res1785 = rng29:NextInteger(200, 500)
+        local res1786 = TweenInfo.new(0.5)
+        local res1787 = UDim2.new(0.5117384344781797, 0, 0.6035627623374739, 0)
+        local tween1788 = service27:Create(instFrame1780, res1786, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1787
+})
+        local play1789 = tween1788:Play()
+        task.delay(0.5, function(...)
+                    local destroy2226 = instFrame1780:Destroy()
+        end)
+        local instFrame1790 = Instance.new("Frame", instFrame31)
+        local res1791 = UDim2.new(0, 5, 0, 5)
+        instFrame1790.Size = res1791
+        local res1792 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1790.Position = res1792
+        local res1793 = Color3.fromRGB(255, 255, 255)
+        instFrame1790.BackgroundColor3 = res1793
+        local res1794 = rng29:NextNumber(0, 6.283185307179586)
+        local res1795 = rng29:NextInteger(200, 500)
+        local res1796 = TweenInfo.new(0.5)
+        local res1797 = UDim2.new(0.5049355844215434, 0, 0.8239832905816421, 0)
+        local tween1798 = service27:Create(instFrame1790, res1796, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1797
+})
+        local play1799 = tween1798:Play()
+        task.delay(0.5, function(...)
+                    local destroy2227 = instFrame1790:Destroy()
+        end)
+        local instFrame1800 = Instance.new("Frame", instFrame31)
+        local res1801 = UDim2.new(0, 5, 0, 5)
+        instFrame1800.Size = res1801
+        local res1802 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1800.Position = res1802
+        local res1803 = Color3.fromRGB(255, 255, 255)
+        instFrame1800.BackgroundColor3 = res1803
+        local res1804 = rng29:NextNumber(0, 6.283185307179586)
+        local res1805 = rng29:NextInteger(200, 500)
+        local res1806 = TweenInfo.new(0.5)
+        local res1807 = UDim2.new(0.29686216014034006, 0, 0.49753815694226045, 0)
+        local tween1808 = service27:Create(instFrame1800, res1806, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1807
+})
+        local play1809 = tween1808:Play()
+        task.delay(0.5, function(...)
+                    local destroy2228 = instFrame1800:Destroy()
+        end)
+        local instFrame1810 = Instance.new("Frame", instFrame31)
+        local res1811 = UDim2.new(0, 5, 0, 5)
+        instFrame1810.Size = res1811
+        local res1812 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1810.Position = res1812
+        local res1813 = Color3.fromRGB(255, 255, 255)
+        instFrame1810.BackgroundColor3 = res1813
+        local res1814 = rng29:NextNumber(0, 6.283185307179586)
+        local res1815 = rng29:NextInteger(200, 500)
+        local res1816 = TweenInfo.new(0.5)
+        local res1817 = UDim2.new(0.7464678069740485, 0, 0.49838173300708466, 0)
+        local tween1818 = service27:Create(instFrame1810, res1816, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1817
+})
+        local play1819 = tween1818:Play()
+        task.delay(0.5, function(...)
+                    local destroy2229 = instFrame1810:Destroy()
+        end)
+        local instFrame1820 = Instance.new("Frame", instFrame31)
+        local res1821 = UDim2.new(0, 5, 0, 5)
+        instFrame1820.Size = res1821
+        local res1822 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1820.Position = res1822
+        local res1823 = Color3.fromRGB(255, 255, 255)
+        instFrame1820.BackgroundColor3 = res1823
+        local res1824 = rng29:NextNumber(0, 6.283185307179586)
+        local res1825 = rng29:NextInteger(200, 500)
+        local res1826 = TweenInfo.new(0.5)
+        local res1827 = UDim2.new(0.6536397555264593, 0, 0.13901716310220102, 0)
+        local tween1828 = service27:Create(instFrame1820, res1826, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1827
+})
+        local play1829 = tween1828:Play()
+        task.delay(0.5, function(...)
+                    local destroy2230 = instFrame1820:Destroy()
+        end)
+        local instFrame1830 = Instance.new("Frame", instFrame31)
+        local res1831 = UDim2.new(0, 5, 0, 5)
+        instFrame1830.Size = res1831
+        local res1832 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1830.Position = res1832
+        local res1833 = Color3.fromRGB(255, 255, 255)
+        instFrame1830.BackgroundColor3 = res1833
+        local res1834 = rng29:NextNumber(0, 6.283185307179586)
+        local res1835 = rng29:NextInteger(200, 500)
+        local res1836 = TweenInfo.new(0.5)
+        local res1837 = UDim2.new(0.5930840274692717, 0, 0.5910813329676939, 0)
+        local tween1838 = service27:Create(instFrame1830, res1836, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1837
+})
+        local play1839 = tween1838:Play()
+        task.delay(0.5, function(...)
+                    local destroy2231 = instFrame1830:Destroy()
+        end)
+        local instFrame1840 = Instance.new("Frame", instFrame31)
+        local res1841 = UDim2.new(0, 5, 0, 5)
+        instFrame1840.Size = res1841
+        local res1842 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1840.Position = res1842
+        local res1843 = Color3.fromRGB(255, 255, 255)
+        instFrame1840.BackgroundColor3 = res1843
+        local res1844 = rng29:NextNumber(0, 6.283185307179586)
+        local res1845 = rng29:NextInteger(200, 500)
+        local res1846 = TweenInfo.new(0.5)
+        local res1847 = UDim2.new(0.28189969775441404, 0, 0.35977518933496067, 0)
+        local tween1848 = service27:Create(instFrame1840, res1846, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1847
+})
+        local play1849 = tween1848:Play()
+        task.delay(0.5, function(...)
+                    local destroy2232 = instFrame1840:Destroy()
+        end)
+        task.spawn(function(...)
+        end)
+        local instFrame1850 = Instance.new("Frame", instFrame31)
+        local res1851 = UDim2.new(0, 5, 0, 5)
+        instFrame1850.Size = res1851
+        local res1852 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1850.Position = res1852
+        local res1853 = Color3.fromRGB(255, 255, 255)
+        instFrame1850.BackgroundColor3 = res1853
+        local res1854 = rng29:NextNumber(0, 6.283185307179586)
+        local res1855 = rng29:NextInteger(200, 500)
+        local res1856 = TweenInfo.new(0.5)
+        local res1857 = UDim2.new(0.4021733602537635, 0, 0.5984723083065135, 0)
+        local tween1858 = service27:Create(instFrame1850, res1856, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1857
+})
+        local play1859 = tween1858:Play()
+        task.delay(0.5, function(...)
+                    local destroy2233 = instFrame1850:Destroy()
+        end)
+        local instFrame1860 = Instance.new("Frame", instFrame31)
+        local res1861 = UDim2.new(0, 5, 0, 5)
+        instFrame1860.Size = res1861
+        local res1862 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1860.Position = res1862
+        local res1863 = Color3.fromRGB(255, 255, 255)
+        instFrame1860.BackgroundColor3 = res1863
+        local res1864 = rng29:NextNumber(0, 6.283185307179586)
+        local res1865 = rng29:NextInteger(200, 500)
+        local res1866 = TweenInfo.new(0.5)
+        local res1867 = UDim2.new(0.5414657604057908, 0, 0.20020249961748104, 0)
+        local tween1868 = service27:Create(instFrame1860, res1866, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1867
+})
+        local play1869 = tween1868:Play()
+        task.delay(0.5, function(...)
+                    local destroy2234 = instFrame1860:Destroy()
+        end)
+        local instFrame1870 = Instance.new("Frame", instFrame31)
+        local res1871 = UDim2.new(0, 5, 0, 5)
+        instFrame1870.Size = res1871
+        local res1872 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1870.Position = res1872
+        local res1873 = Color3.fromRGB(255, 255, 255)
+        instFrame1870.BackgroundColor3 = res1873
+        local res1874 = rng29:NextNumber(0, 6.283185307179586)
+        local res1875 = rng29:NextInteger(200, 500)
+        local res1876 = TweenInfo.new(0.5)
+        local res1877 = UDim2.new(0.4136287521334411, 0, 0.7431370595971936, 0)
+        local tween1878 = service27:Create(instFrame1870, res1876, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1877
+})
+        local play1879 = tween1878:Play()
+        task.delay(0.5, function(...)
+                    local destroy2235 = instFrame1870:Destroy()
+        end)
+        local instFrame1880 = Instance.new("Frame", instFrame31)
+        local res1881 = UDim2.new(0, 5, 0, 5)
+        instFrame1880.Size = res1881
+        local res1882 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1880.Position = res1882
+        local res1883 = Color3.fromRGB(255, 255, 255)
+        instFrame1880.BackgroundColor3 = res1883
+        local res1884 = rng29:NextNumber(0, 6.283185307179586)
+        local res1885 = rng29:NextInteger(200, 500)
+        local res1886 = TweenInfo.new(0.5)
+        local res1887 = UDim2.new(0.6420138125103122, 0, 0.6529811433673025, 0)
+        local tween1888 = service27:Create(instFrame1880, res1886, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1887
+})
+        local play1889 = tween1888:Play()
+        task.delay(0.5, function(...)
+                    local destroy2236 = instFrame1880:Destroy()
+        end)
+        local instFrame1890 = Instance.new("Frame", instFrame31)
+        local res1891 = UDim2.new(0, 5, 0, 5)
+        instFrame1890.Size = res1891
+        local res1892 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1890.Position = res1892
+        local res1893 = Color3.fromRGB(255, 255, 255)
+        instFrame1890.BackgroundColor3 = res1893
+        local res1894 = rng29:NextNumber(0, 6.283185307179586)
+        local res1895 = rng29:NextInteger(200, 500)
+        local res1896 = TweenInfo.new(0.5)
+        local res1897 = UDim2.new(0.44513397468001786, 0, 0.8298120832056315, 0)
+        local tween1898 = service27:Create(instFrame1890, res1896, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1897
+})
+        local play1899 = tween1898:Play()
+        task.delay(0.5, function(...)
+                    local destroy2237 = instFrame1890:Destroy()
+        end)
+        local instFrame1900 = Instance.new("Frame", instFrame31)
+        local res1901 = UDim2.new(0, 5, 0, 5)
+        instFrame1900.Size = res1901
+        local res1902 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1900.Position = res1902
+        local res1903 = Color3.fromRGB(255, 255, 255)
+        instFrame1900.BackgroundColor3 = res1903
+        local res1904 = rng29:NextNumber(0, 6.283185307179586)
+        local res1905 = rng29:NextInteger(200, 500)
+        local res1906 = TweenInfo.new(0.5)
+        local res1907 = UDim2.new(0.6338867367272765, 0, 0.5262789623301419, 0)
+        local tween1908 = service27:Create(instFrame1900, res1906, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1907
+})
+        local play1909 = tween1908:Play()
+        task.delay(0.5, function(...)
+                    local destroy2238 = instFrame1900:Destroy()
+        end)
+        local instFrame1910 = Instance.new("Frame", instFrame31)
+        local res1911 = UDim2.new(0, 5, 0, 5)
+        instFrame1910.Size = res1911
+        local res1912 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1910.Position = res1912
+        local res1913 = Color3.fromRGB(255, 255, 255)
+        instFrame1910.BackgroundColor3 = res1913
+        local res1914 = rng29:NextNumber(0, 6.283185307179586)
+        local res1915 = rng29:NextInteger(200, 500)
+        local res1916 = TweenInfo.new(0.5)
+        local res1917 = UDim2.new(0.3874505203266385, 0, 0.25638011180156794, 0)
+        local tween1918 = service27:Create(instFrame1910, res1916, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1917
+})
+        local play1919 = tween1918:Play()
+        task.delay(0.5, function(...)
+                    local destroy2239 = instFrame1910:Destroy()
+        end)
+        local instFrame1920 = Instance.new("Frame", instFrame31)
+        local res1921 = UDim2.new(0, 5, 0, 5)
+        instFrame1920.Size = res1921
+        local res1922 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1920.Position = res1922
+        local res1923 = Color3.fromRGB(255, 255, 255)
+        instFrame1920.BackgroundColor3 = res1923
+        local res1924 = rng29:NextNumber(0, 6.283185307179586)
+        local res1925 = rng29:NextInteger(200, 500)
+        local res1926 = TweenInfo.new(0.5)
+        local res1927 = UDim2.new(0.5082067987077675, 0, 0.6755399289681319, 0)
+        local tween1928 = service27:Create(instFrame1920, res1926, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1927
+})
+        local play1929 = tween1928:Play()
+        task.delay(0.5, function(...)
+                    local destroy2240 = instFrame1920:Destroy()
+        end)
+        local instFrame1930 = Instance.new("Frame", instFrame31)
+        local res1931 = UDim2.new(0, 5, 0, 5)
+        instFrame1930.Size = res1931
+        local res1932 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1930.Position = res1932
+        local res1933 = Color3.fromRGB(255, 255, 255)
+        instFrame1930.BackgroundColor3 = res1933
+        local res1934 = rng29:NextNumber(0, 6.283185307179586)
+        local res1935 = rng29:NextInteger(200, 500)
+        local res1936 = TweenInfo.new(0.5)
+        local res1937 = UDim2.new(0.5568277069132985, 0, 0.5726080481831712, 0)
+        local tween1938 = service27:Create(instFrame1930, res1936, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1937
+})
+        local play1939 = tween1938:Play()
+        task.delay(0.5, function(...)
+                    local destroy2241 = instFrame1930:Destroy()
+        end)
+        local instFrame1940 = Instance.new("Frame", instFrame31)
+        local res1941 = UDim2.new(0, 5, 0, 5)
+        instFrame1940.Size = res1941
+        local res1942 = UDim2.new(0.5, 0, 0.4, 0)
+        instFrame1940.Position = res1942
+        local res1943 = Color3.fromRGB(255, 255, 255)
+        instFrame1940.BackgroundColor3 = res1943
+        local res1944 = rng29:NextNumber(0, 6.283185307179586)
+        local res1945 = rng29:NextInteger(200, 500)
+        local res1946 = TweenInfo.new(0.5)
+        local res1947 = UDim2.new(0.3652938792753527, 0, 0.7886204407400916, 0)
+        local tween1948 = service27:Create(instFrame1940, res1946, {
+  ["BackgroundTransparency"] = 1,
+  ["Position"] = res1947
+})
+        local play1949 = tween1948:Play()
+        task.delay(0.5, function(...)
+                    local destroy2242 = instFrame1940:Destroy()
+        end)
+        local res1950 = TweenInfo.new(0.5)
+        local tween1951 = service27:Create(instFrame31, res1950, {
+  ["BackgroundTransparency"] = 1
+})
+        local play1952 = tween1951:Play()
+        local destroy1954 = instScreenGui30:Destroy()
+end)
+print("Loading OrionLib...")
+local httpGet200 = game:HttpGet("https://raw.githubusercontent.com/jadpy/suki/refs/heads/main/orion")
+-- Skipped loadstring execution for URL/Proxy: https://raw.githubusercontent.com/jadpy/suki/refs/heads/main/orion
+local OrionLib = loadstring(game:HttpGet("https://raw.githubusercontent.com/jadpy/suki/refs/heads/main/orion"))()
+print("OrionLib loaded!")
+task.wait(2)
+local params541 = RaycastParams.new()
+params541.FilterType = Enum.RaycastFilterType.Exclude
+local res542 = Vector3.new(0, 0, 0)
+local instScreenGui544 = Instance.new("ScreenGui", service28)
+local instFrame545 = Instance.new("Frame", instScreenGui544)
+local res546 = UDim2.new(0, 180, 0, 180)
+instFrame545.Size = res546
+local res547 = UDim2.new(0.01, 0, 0.02, 0)
+instFrame545.Position = res547
+local res548 = Color3.fromRGB(15, 15, 15)
+instFrame545.BackgroundColor3 = res548
+local res549 = Color3.fromRGB(255, 105, 180)
+instFrame545.BorderColor3 = res549
+instFrame545.BorderSizePixel = 2
+instFrame545.ClipsDescendants = true
+instFrame545.Visible = false
+instFrame545.Active = true
+local instFrame550 = Instance.new("Frame", instFrame545)
+local res551 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame550.Size = res551
+local res552 = UDim2.new(0, 0, 0, 0)
+instFrame550.Position = res552
+instFrame550.BorderSizePixel = 0
+local res553 = Color3.fromRGB(25, 25, 25)
+instFrame550.BackgroundColor3 = res553
+local instFrame554 = Instance.new("Frame", instFrame545)
+local res555 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame554.Size = res555
+local res556 = UDim2.new(0, 0, 0.08333333333333333, 0)
+instFrame554.Position = res556
+instFrame554.BorderSizePixel = 0
+local res557 = Color3.fromRGB(25, 25, 25)
+instFrame554.BackgroundColor3 = res557
+local instFrame558 = Instance.new("Frame", instFrame545)
+local res559 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame558.Size = res559
+local res560 = UDim2.new(0, 0, 0.16666666666666666, 0)
+instFrame558.Position = res560
+instFrame558.BorderSizePixel = 0
+local res561 = Color3.fromRGB(25, 25, 25)
+instFrame558.BackgroundColor3 = res561
+local instFrame562 = Instance.new("Frame", instFrame545)
+local res563 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame562.Size = res563
+local res564 = UDim2.new(0, 0, 0.25, 0)
+instFrame562.Position = res564
+instFrame562.BorderSizePixel = 0
+local res565 = Color3.fromRGB(25, 25, 25)
+instFrame562.BackgroundColor3 = res565
+local instFrame566 = Instance.new("Frame", instFrame545)
+local res567 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame566.Size = res567
+local res568 = UDim2.new(0, 0, 0.3333333333333333, 0)
+instFrame566.Position = res568
+instFrame566.BorderSizePixel = 0
+local res569 = Color3.fromRGB(25, 25, 25)
+instFrame566.BackgroundColor3 = res569
+local instFrame570 = Instance.new("Frame", instFrame545)
+local res571 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame570.Size = res571
+local res572 = UDim2.new(0, 0, 0.4166666666666667, 0)
+instFrame570.Position = res572
+instFrame570.BorderSizePixel = 0
+local res573 = Color3.fromRGB(25, 25, 25)
+instFrame570.BackgroundColor3 = res573
+local instFrame574 = Instance.new("Frame", instFrame545)
+local res575 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame574.Size = res575
+local res576 = UDim2.new(0, 0, 0.5, 0)
+instFrame574.Position = res576
+instFrame574.BorderSizePixel = 0
+local res577 = Color3.fromRGB(25, 25, 25)
+instFrame574.BackgroundColor3 = res577
+local instFrame578 = Instance.new("Frame", instFrame545)
+local res579 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame578.Size = res579
+local res580 = UDim2.new(0, 0, 0.5833333333333334, 0)
+instFrame578.Position = res580
+instFrame578.BorderSizePixel = 0
+local res581 = Color3.fromRGB(25, 25, 25)
+instFrame578.BackgroundColor3 = res581
+local instFrame582 = Instance.new("Frame", instFrame545)
+local res583 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame582.Size = res583
+local res584 = UDim2.new(0, 0, 0.6666666666666666, 0)
+instFrame582.Position = res584
+instFrame582.BorderSizePixel = 0
+local res585 = Color3.fromRGB(25, 25, 25)
+instFrame582.BackgroundColor3 = res585
+local instFrame586 = Instance.new("Frame", instFrame545)
+local res587 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame586.Size = res587
+local res588 = UDim2.new(0, 0, 0.75, 0)
+instFrame586.Position = res588
+instFrame586.BorderSizePixel = 0
+local res589 = Color3.fromRGB(25, 25, 25)
+instFrame586.BackgroundColor3 = res589
+local instFrame590 = Instance.new("Frame", instFrame545)
+local res591 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame590.Size = res591
+local res592 = UDim2.new(0, 0, 0.8333333333333334, 0)
+instFrame590.Position = res592
+instFrame590.BorderSizePixel = 0
+local res593 = Color3.fromRGB(25, 25, 25)
+instFrame590.BackgroundColor3 = res593
+local instFrame594 = Instance.new("Frame", instFrame545)
+local res595 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame594.Size = res595
+local res596 = UDim2.new(0, 0, 0.9166666666666666, 0)
+instFrame594.Position = res596
+instFrame594.BorderSizePixel = 0
+local res597 = Color3.fromRGB(25, 25, 25)
+instFrame594.BackgroundColor3 = res597
+local instFrame598 = Instance.new("Frame", instFrame545)
+local res599 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame598.Size = res599
+local res600 = UDim2.new(0.08333333333333333, 0, 0, 0)
+instFrame598.Position = res600
+instFrame598.BorderSizePixel = 0
+local res601 = Color3.fromRGB(25, 25, 25)
+instFrame598.BackgroundColor3 = res601
+local instFrame602 = Instance.new("Frame", instFrame545)
+local res603 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame602.Size = res603
+local res604 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame602.Position = res604
+instFrame602.BorderSizePixel = 0
+local res605 = Color3.fromRGB(25, 25, 25)
+instFrame602.BackgroundColor3 = res605
+local instFrame606 = Instance.new("Frame", instFrame545)
+local res607 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame606.Size = res607
+local res608 = UDim2.new(0.08333333333333333, 0, 0.16666666666666666, 0)
+instFrame606.Position = res608
+instFrame606.BorderSizePixel = 0
+local res609 = Color3.fromRGB(25, 25, 25)
+instFrame606.BackgroundColor3 = res609
+local instFrame610 = Instance.new("Frame", instFrame545)
+local res611 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame610.Size = res611
+local res612 = UDim2.new(0.08333333333333333, 0, 0.25, 0)
+instFrame610.Position = res612
+instFrame610.BorderSizePixel = 0
+local res613 = Color3.fromRGB(25, 25, 25)
+instFrame610.BackgroundColor3 = res613
+local instFrame614 = Instance.new("Frame", instFrame545)
+local res615 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame614.Size = res615
+local res616 = UDim2.new(0.08333333333333333, 0, 0.3333333333333333, 0)
+instFrame614.Position = res616
+instFrame614.BorderSizePixel = 0
+local res617 = Color3.fromRGB(25, 25, 25)
+instFrame614.BackgroundColor3 = res617
+local instFrame618 = Instance.new("Frame", instFrame545)
+local res619 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame618.Size = res619
+local res620 = UDim2.new(0.08333333333333333, 0, 0.4166666666666667, 0)
+instFrame618.Position = res620
+instFrame618.BorderSizePixel = 0
+local res621 = Color3.fromRGB(25, 25, 25)
+instFrame618.BackgroundColor3 = res621
+local instFrame622 = Instance.new("Frame", instFrame545)
+local res623 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame622.Size = res623
+local res624 = UDim2.new(0.08333333333333333, 0, 0.5, 0)
+instFrame622.Position = res624
+instFrame622.BorderSizePixel = 0
+local res625 = Color3.fromRGB(25, 25, 25)
+instFrame622.BackgroundColor3 = res625
+local instFrame626 = Instance.new("Frame", instFrame545)
+local res627 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame626.Size = res627
+local res628 = UDim2.new(0.08333333333333333, 0, 0.5833333333333334, 0)
+instFrame626.Position = res628
+instFrame626.BorderSizePixel = 0
+local res629 = Color3.fromRGB(25, 25, 25)
+instFrame626.BackgroundColor3 = res629
+local instFrame630 = Instance.new("Frame", instFrame545)
+local res631 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame630.Size = res631
+local res632 = UDim2.new(0.08333333333333333, 0, 0.6666666666666666, 0)
+instFrame630.Position = res632
+instFrame630.BorderSizePixel = 0
+local res633 = Color3.fromRGB(25, 25, 25)
+instFrame630.BackgroundColor3 = res633
+local instFrame634 = Instance.new("Frame", instFrame545)
+local res635 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame634.Size = res635
+local res636 = UDim2.new(0.08333333333333333, 0, 0.75, 0)
+instFrame634.Position = res636
+instFrame634.BorderSizePixel = 0
+local res637 = Color3.fromRGB(25, 25, 25)
+instFrame634.BackgroundColor3 = res637
+local instFrame638 = Instance.new("Frame", instFrame545)
+local res639 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame638.Size = res639
+local res640 = UDim2.new(0.08333333333333333, 0, 0.8333333333333334, 0)
+instFrame638.Position = res640
+instFrame638.BorderSizePixel = 0
+local res641 = Color3.fromRGB(25, 25, 25)
+instFrame638.BackgroundColor3 = res641
+local instFrame642 = Instance.new("Frame", instFrame545)
+local res643 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame642.Size = res643
+local res644 = UDim2.new(0.08333333333333333, 0, 0.9166666666666666, 0)
+instFrame642.Position = res644
+instFrame642.BorderSizePixel = 0
+local res645 = Color3.fromRGB(25, 25, 25)
+instFrame642.BackgroundColor3 = res645
+local instFrame646 = Instance.new("Frame", instFrame545)
+local res647 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame646.Size = res647
+local res648 = UDim2.new(0.16666666666666666, 0, 0, 0)
+instFrame646.Position = res648
+instFrame646.BorderSizePixel = 0
+local res649 = Color3.fromRGB(25, 25, 25)
+instFrame646.BackgroundColor3 = res649
+local instFrame650 = Instance.new("Frame", instFrame545)
+local res651 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame650.Size = res651
+local res652 = UDim2.new(0.16666666666666666, 0, 0.08333333333333333, 0)
+instFrame650.Position = res652
+instFrame650.BorderSizePixel = 0
+local res653 = Color3.fromRGB(25, 25, 25)
+instFrame650.BackgroundColor3 = res653
+local instFrame654 = Instance.new("Frame", instFrame545)
+local res655 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame654.Size = res655
+local res656 = UDim2.new(0.16666666666666666, 0, 0.16666666666666666, 0)
+instFrame654.Position = res656
+instFrame654.BorderSizePixel = 0
+local res657 = Color3.fromRGB(25, 25, 25)
+instFrame654.BackgroundColor3 = res657
+local instFrame658 = Instance.new("Frame", instFrame545)
+local res659 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame658.Size = res659
+local res660 = UDim2.new(0.16666666666666666, 0, 0.25, 0)
+instFrame658.Position = res660
+instFrame658.BorderSizePixel = 0
+local res661 = Color3.fromRGB(25, 25, 25)
+instFrame658.BackgroundColor3 = res661
+local instFrame662 = Instance.new("Frame", instFrame545)
+local res663 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame662.Size = res663
+local res664 = UDim2.new(0.16666666666666666, 0, 0.3333333333333333, 0)
+instFrame662.Position = res664
+instFrame662.BorderSizePixel = 0
+local res665 = Color3.fromRGB(25, 25, 25)
+instFrame662.BackgroundColor3 = res665
+local instFrame666 = Instance.new("Frame", instFrame545)
+local res667 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame666.Size = res667
+local res668 = UDim2.new(0.16666666666666666, 0, 0.4166666666666667, 0)
+instFrame666.Position = res668
+instFrame666.BorderSizePixel = 0
+local res669 = Color3.fromRGB(25, 25, 25)
+instFrame666.BackgroundColor3 = res669
+local instFrame670 = Instance.new("Frame", instFrame545)
+local res671 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame670.Size = res671
+local res672 = UDim2.new(0.16666666666666666, 0, 0.5, 0)
+instFrame670.Position = res672
+instFrame670.BorderSizePixel = 0
+local res673 = Color3.fromRGB(25, 25, 25)
+instFrame670.BackgroundColor3 = res673
+local instFrame674 = Instance.new("Frame", instFrame545)
+local res675 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame674.Size = res675
+local res676 = UDim2.new(0.16666666666666666, 0, 0.5833333333333334, 0)
+instFrame674.Position = res676
+instFrame674.BorderSizePixel = 0
+local res677 = Color3.fromRGB(25, 25, 25)
+instFrame674.BackgroundColor3 = res677
+local instFrame678 = Instance.new("Frame", instFrame545)
+local res679 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame678.Size = res679
+local res680 = UDim2.new(0.16666666666666666, 0, 0.6666666666666666, 0)
+instFrame678.Position = res680
+instFrame678.BorderSizePixel = 0
+local res681 = Color3.fromRGB(25, 25, 25)
+instFrame678.BackgroundColor3 = res681
+local instFrame682 = Instance.new("Frame", instFrame545)
+local res683 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame682.Size = res683
+local res684 = UDim2.new(0.16666666666666666, 0, 0.75, 0)
+instFrame682.Position = res684
+instFrame682.BorderSizePixel = 0
+local res685 = Color3.fromRGB(25, 25, 25)
+instFrame682.BackgroundColor3 = res685
+local instFrame686 = Instance.new("Frame", instFrame545)
+local res687 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame686.Size = res687
+local res688 = UDim2.new(0.16666666666666666, 0, 0.8333333333333334, 0)
+instFrame686.Position = res688
+instFrame686.BorderSizePixel = 0
+local res689 = Color3.fromRGB(25, 25, 25)
+instFrame686.BackgroundColor3 = res689
+local instFrame690 = Instance.new("Frame", instFrame545)
+local res691 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame690.Size = res691
+local res692 = UDim2.new(0.16666666666666666, 0, 0.9166666666666666, 0)
+instFrame690.Position = res692
+instFrame690.BorderSizePixel = 0
+local res693 = Color3.fromRGB(25, 25, 25)
+instFrame690.BackgroundColor3 = res693
+local instFrame694 = Instance.new("Frame", instFrame545)
+local res695 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame694.Size = res695
+local res696 = UDim2.new(0.25, 0, 0, 0)
+instFrame694.Position = res696
+instFrame694.BorderSizePixel = 0
+local res697 = Color3.fromRGB(25, 25, 25)
+instFrame694.BackgroundColor3 = res697
+local instFrame698 = Instance.new("Frame", instFrame545)
+local res699 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame698.Size = res699
+local res700 = UDim2.new(0.25, 0, 0.08333333333333333, 0)
+instFrame698.Position = res700
+instFrame698.BorderSizePixel = 0
+local res701 = Color3.fromRGB(25, 25, 25)
+instFrame698.BackgroundColor3 = res701
+local instFrame702 = Instance.new("Frame", instFrame545)
+local res703 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame702.Size = res703
+local res704 = UDim2.new(0.25, 0, 0.16666666666666666, 0)
+instFrame702.Position = res704
+instFrame702.BorderSizePixel = 0
+local res705 = Color3.fromRGB(25, 25, 25)
+instFrame702.BackgroundColor3 = res705
+local instFrame706 = Instance.new("Frame", instFrame545)
+local res707 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame706.Size = res707
+local res708 = UDim2.new(0.25, 0, 0.25, 0)
+instFrame706.Position = res708
+instFrame706.BorderSizePixel = 0
+local res709 = Color3.fromRGB(25, 25, 25)
+instFrame706.BackgroundColor3 = res709
+local instFrame710 = Instance.new("Frame", instFrame545)
+local res711 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame710.Size = res711
+local res712 = UDim2.new(0.25, 0, 0.3333333333333333, 0)
+instFrame710.Position = res712
+instFrame710.BorderSizePixel = 0
+local res713 = Color3.fromRGB(25, 25, 25)
+instFrame710.BackgroundColor3 = res713
+local instFrame714 = Instance.new("Frame", instFrame545)
+local res715 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame714.Size = res715
+local res716 = UDim2.new(0.25, 0, 0.4166666666666667, 0)
+instFrame714.Position = res716
+instFrame714.BorderSizePixel = 0
+local res717 = Color3.fromRGB(25, 25, 25)
+instFrame714.BackgroundColor3 = res717
+local instFrame718 = Instance.new("Frame", instFrame545)
+local res719 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame718.Size = res719
+local res720 = UDim2.new(0.25, 0, 0.5, 0)
+instFrame718.Position = res720
+instFrame718.BorderSizePixel = 0
+local res721 = Color3.fromRGB(25, 25, 25)
+instFrame718.BackgroundColor3 = res721
+local instFrame722 = Instance.new("Frame", instFrame545)
+local res723 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame722.Size = res723
+local res724 = UDim2.new(0.25, 0, 0.5833333333333334, 0)
+instFrame722.Position = res724
+instFrame722.BorderSizePixel = 0
+local res725 = Color3.fromRGB(25, 25, 25)
+instFrame722.BackgroundColor3 = res725
+local instFrame726 = Instance.new("Frame", instFrame545)
+local res727 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame726.Size = res727
+local res728 = UDim2.new(0.25, 0, 0.6666666666666666, 0)
+instFrame726.Position = res728
+instFrame726.BorderSizePixel = 0
+local res729 = Color3.fromRGB(25, 25, 25)
+instFrame726.BackgroundColor3 = res729
+local instFrame730 = Instance.new("Frame", instFrame545)
+local res731 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame730.Size = res731
+local res732 = UDim2.new(0.25, 0, 0.75, 0)
+instFrame730.Position = res732
+instFrame730.BorderSizePixel = 0
+local res733 = Color3.fromRGB(25, 25, 25)
+instFrame730.BackgroundColor3 = res733
+local instFrame734 = Instance.new("Frame", instFrame545)
+local res735 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame734.Size = res735
+local res736 = UDim2.new(0.25, 0, 0.8333333333333334, 0)
+instFrame734.Position = res736
+instFrame734.BorderSizePixel = 0
+local res737 = Color3.fromRGB(25, 25, 25)
+instFrame734.BackgroundColor3 = res737
+local instFrame738 = Instance.new("Frame", instFrame545)
+local res739 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame738.Size = res739
+local res740 = UDim2.new(0.25, 0, 0.9166666666666666, 0)
+instFrame738.Position = res740
+instFrame738.BorderSizePixel = 0
+local res741 = Color3.fromRGB(25, 25, 25)
+instFrame738.BackgroundColor3 = res741
+local instFrame742 = Instance.new("Frame", instFrame545)
+local res743 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame742.Size = res743
+local res744 = UDim2.new(0.3333333333333333, 0, 0, 0)
+instFrame742.Position = res744
+instFrame742.BorderSizePixel = 0
+local res745 = Color3.fromRGB(25, 25, 25)
+instFrame742.BackgroundColor3 = res745
+local instFrame746 = Instance.new("Frame", instFrame545)
+local res747 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame746.Size = res747
+local res748 = UDim2.new(0.3333333333333333, 0, 0.08333333333333333, 0)
+instFrame746.Position = res748
+instFrame746.BorderSizePixel = 0
+local res749 = Color3.fromRGB(25, 25, 25)
+instFrame746.BackgroundColor3 = res749
+local instFrame750 = Instance.new("Frame", instFrame545)
+local res751 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame750.Size = res751
+local res752 = UDim2.new(0.3333333333333333, 0, 0.16666666666666666, 0)
+instFrame750.Position = res752
+instFrame750.BorderSizePixel = 0
+local res753 = Color3.fromRGB(25, 25, 25)
+instFrame750.BackgroundColor3 = res753
+local instFrame754 = Instance.new("Frame", instFrame545)
+local res755 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame754.Size = res755
+local res756 = UDim2.new(0.3333333333333333, 0, 0.25, 0)
+instFrame754.Position = res756
+instFrame754.BorderSizePixel = 0
+local res757 = Color3.fromRGB(25, 25, 25)
+instFrame754.BackgroundColor3 = res757
+local instFrame758 = Instance.new("Frame", instFrame545)
+local res759 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame758.Size = res759
+local res760 = UDim2.new(0.3333333333333333, 0, 0.3333333333333333, 0)
+instFrame758.Position = res760
+instFrame758.BorderSizePixel = 0
+local res761 = Color3.fromRGB(25, 25, 25)
+instFrame758.BackgroundColor3 = res761
+local instFrame762 = Instance.new("Frame", instFrame545)
+local res763 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame762.Size = res763
+local res764 = UDim2.new(0.3333333333333333, 0, 0.4166666666666667, 0)
+instFrame762.Position = res764
+instFrame762.BorderSizePixel = 0
+local res765 = Color3.fromRGB(25, 25, 25)
+instFrame762.BackgroundColor3 = res765
+local instFrame766 = Instance.new("Frame", instFrame545)
+local res767 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame766.Size = res767
+local res768 = UDim2.new(0.3333333333333333, 0, 0.5, 0)
+instFrame766.Position = res768
+instFrame766.BorderSizePixel = 0
+local res769 = Color3.fromRGB(25, 25, 25)
+instFrame766.BackgroundColor3 = res769
+local instFrame770 = Instance.new("Frame", instFrame545)
+local res771 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame770.Size = res771
+local res772 = UDim2.new(0.3333333333333333, 0, 0.5833333333333334, 0)
+instFrame770.Position = res772
+instFrame770.BorderSizePixel = 0
+local res773 = Color3.fromRGB(25, 25, 25)
+instFrame770.BackgroundColor3 = res773
+local instFrame774 = Instance.new("Frame", instFrame545)
+local res775 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame774.Size = res775
+local res776 = UDim2.new(0.3333333333333333, 0, 0.6666666666666666, 0)
+instFrame774.Position = res776
+instFrame774.BorderSizePixel = 0
+local res777 = Color3.fromRGB(25, 25, 25)
+instFrame774.BackgroundColor3 = res777
+local instFrame778 = Instance.new("Frame", instFrame545)
+local res779 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame778.Size = res779
+local res780 = UDim2.new(0.3333333333333333, 0, 0.75, 0)
+instFrame778.Position = res780
+instFrame778.BorderSizePixel = 0
+local res781 = Color3.fromRGB(25, 25, 25)
+instFrame778.BackgroundColor3 = res781
+local instFrame782 = Instance.new("Frame", instFrame545)
+local res783 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame782.Size = res783
+local res784 = UDim2.new(0.3333333333333333, 0, 0.8333333333333334, 0)
+instFrame782.Position = res784
+instFrame782.BorderSizePixel = 0
+local res785 = Color3.fromRGB(25, 25, 25)
+instFrame782.BackgroundColor3 = res785
+local instFrame786 = Instance.new("Frame", instFrame545)
+local res787 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame786.Size = res787
+local res788 = UDim2.new(0.3333333333333333, 0, 0.9166666666666666, 0)
+instFrame786.Position = res788
+instFrame786.BorderSizePixel = 0
+local res789 = Color3.fromRGB(25, 25, 25)
+instFrame786.BackgroundColor3 = res789
+local instFrame790 = Instance.new("Frame", instFrame545)
+local res791 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame790.Size = res791
+local res792 = UDim2.new(0.4166666666666667, 0, 0, 0)
+instFrame790.Position = res792
+instFrame790.BorderSizePixel = 0
+local res793 = Color3.fromRGB(25, 25, 25)
+instFrame790.BackgroundColor3 = res793
+local instFrame794 = Instance.new("Frame", instFrame545)
+local res795 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame794.Size = res795
+local res796 = UDim2.new(0.4166666666666667, 0, 0.08333333333333333, 0)
+instFrame794.Position = res796
+instFrame794.BorderSizePixel = 0
+local res797 = Color3.fromRGB(25, 25, 25)
+instFrame794.BackgroundColor3 = res797
+local instFrame798 = Instance.new("Frame", instFrame545)
+local res799 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame798.Size = res799
+local res800 = UDim2.new(0.4166666666666667, 0, 0.16666666666666666, 0)
+instFrame798.Position = res800
+instFrame798.BorderSizePixel = 0
+local res801 = Color3.fromRGB(25, 25, 25)
+instFrame798.BackgroundColor3 = res801
+local instFrame802 = Instance.new("Frame", instFrame545)
+local res803 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame802.Size = res803
+local res804 = UDim2.new(0.4166666666666667, 0, 0.25, 0)
+instFrame802.Position = res804
+instFrame802.BorderSizePixel = 0
+local res805 = Color3.fromRGB(25, 25, 25)
+instFrame802.BackgroundColor3 = res805
+local instFrame806 = Instance.new("Frame", instFrame545)
+local res807 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame806.Size = res807
+local res808 = UDim2.new(0.4166666666666667, 0, 0.3333333333333333, 0)
+instFrame806.Position = res808
+instFrame806.BorderSizePixel = 0
+local res809 = Color3.fromRGB(25, 25, 25)
+instFrame806.BackgroundColor3 = res809
+local instFrame810 = Instance.new("Frame", instFrame545)
+local res811 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame810.Size = res811
+local res812 = UDim2.new(0.4166666666666667, 0, 0.4166666666666667, 0)
+instFrame810.Position = res812
+instFrame810.BorderSizePixel = 0
+local res813 = Color3.fromRGB(25, 25, 25)
+instFrame810.BackgroundColor3 = res813
+local instFrame814 = Instance.new("Frame", instFrame545)
+local res815 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame814.Size = res815
+local res816 = UDim2.new(0.4166666666666667, 0, 0.5, 0)
+instFrame814.Position = res816
+instFrame814.BorderSizePixel = 0
+local res817 = Color3.fromRGB(25, 25, 25)
+instFrame814.BackgroundColor3 = res817
+local instFrame818 = Instance.new("Frame", instFrame545)
+local res819 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame818.Size = res819
+local res820 = UDim2.new(0.4166666666666667, 0, 0.5833333333333334, 0)
+instFrame818.Position = res820
+instFrame818.BorderSizePixel = 0
+local res821 = Color3.fromRGB(25, 25, 25)
+instFrame818.BackgroundColor3 = res821
+local instFrame822 = Instance.new("Frame", instFrame545)
+local res823 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame822.Size = res823
+local res824 = UDim2.new(0.4166666666666667, 0, 0.6666666666666666, 0)
+instFrame822.Position = res824
+instFrame822.BorderSizePixel = 0
+local res825 = Color3.fromRGB(25, 25, 25)
+instFrame822.BackgroundColor3 = res825
+local instFrame826 = Instance.new("Frame", instFrame545)
+local res827 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame826.Size = res827
+local res828 = UDim2.new(0.4166666666666667, 0, 0.75, 0)
+instFrame826.Position = res828
+instFrame826.BorderSizePixel = 0
+local res829 = Color3.fromRGB(25, 25, 25)
+instFrame826.BackgroundColor3 = res829
+local instFrame830 = Instance.new("Frame", instFrame545)
+local res831 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame830.Size = res831
+local res832 = UDim2.new(0.4166666666666667, 0, 0.8333333333333334, 0)
+instFrame830.Position = res832
+instFrame830.BorderSizePixel = 0
+local res833 = Color3.fromRGB(25, 25, 25)
+instFrame830.BackgroundColor3 = res833
+local instFrame834 = Instance.new("Frame", instFrame545)
+local res835 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame834.Size = res835
+local res836 = UDim2.new(0.4166666666666667, 0, 0.9166666666666666, 0)
+instFrame834.Position = res836
+instFrame834.BorderSizePixel = 0
+local res837 = Color3.fromRGB(25, 25, 25)
+instFrame834.BackgroundColor3 = res837
+local instFrame838 = Instance.new("Frame", instFrame545)
+local res839 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame838.Size = res839
+local res840 = UDim2.new(0.5, 0, 0, 0)
+instFrame838.Position = res840
+instFrame838.BorderSizePixel = 0
+local res841 = Color3.fromRGB(25, 25, 25)
+instFrame838.BackgroundColor3 = res841
+local instFrame842 = Instance.new("Frame", instFrame545)
+local res843 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame842.Size = res843
+local res844 = UDim2.new(0.5, 0, 0.08333333333333333, 0)
+instFrame842.Position = res844
+instFrame842.BorderSizePixel = 0
+local res845 = Color3.fromRGB(25, 25, 25)
+instFrame842.BackgroundColor3 = res845
+local instFrame846 = Instance.new("Frame", instFrame545)
+local res847 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame846.Size = res847
+local res848 = UDim2.new(0.5, 0, 0.16666666666666666, 0)
+instFrame846.Position = res848
+instFrame846.BorderSizePixel = 0
+local res849 = Color3.fromRGB(25, 25, 25)
+instFrame846.BackgroundColor3 = res849
+local instFrame850 = Instance.new("Frame", instFrame545)
+local res851 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame850.Size = res851
+local res852 = UDim2.new(0.5, 0, 0.25, 0)
+instFrame850.Position = res852
+instFrame850.BorderSizePixel = 0
+local res853 = Color3.fromRGB(25, 25, 25)
+instFrame850.BackgroundColor3 = res853
+local instFrame854 = Instance.new("Frame", instFrame545)
+local res855 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame854.Size = res855
+local res856 = UDim2.new(0.5, 0, 0.3333333333333333, 0)
+instFrame854.Position = res856
+instFrame854.BorderSizePixel = 0
+local res857 = Color3.fromRGB(25, 25, 25)
+instFrame854.BackgroundColor3 = res857
+local instFrame858 = Instance.new("Frame", instFrame545)
+local res859 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame858.Size = res859
+local res860 = UDim2.new(0.5, 0, 0.4166666666666667, 0)
+instFrame858.Position = res860
+instFrame858.BorderSizePixel = 0
+local res861 = Color3.fromRGB(25, 25, 25)
+instFrame858.BackgroundColor3 = res861
+local instFrame862 = Instance.new("Frame", instFrame545)
+local res863 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame862.Size = res863
+local res864 = UDim2.new(0.5, 0, 0.5, 0)
+instFrame862.Position = res864
+instFrame862.BorderSizePixel = 0
+local res865 = Color3.fromRGB(25, 25, 25)
+instFrame862.BackgroundColor3 = res865
+local instFrame866 = Instance.new("Frame", instFrame545)
+local res867 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame866.Size = res867
+local res868 = UDim2.new(0.5, 0, 0.5833333333333334, 0)
+instFrame866.Position = res868
+instFrame866.BorderSizePixel = 0
+local res869 = Color3.fromRGB(25, 25, 25)
+instFrame866.BackgroundColor3 = res869
+local instFrame870 = Instance.new("Frame", instFrame545)
+local res871 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame870.Size = res871
+local res872 = UDim2.new(0.5, 0, 0.6666666666666666, 0)
+instFrame870.Position = res872
+instFrame870.BorderSizePixel = 0
+local res873 = Color3.fromRGB(25, 25, 25)
+instFrame870.BackgroundColor3 = res873
+local instFrame874 = Instance.new("Frame", instFrame545)
+local res875 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame874.Size = res875
+local res876 = UDim2.new(0.5, 0, 0.75, 0)
+instFrame874.Position = res876
+instFrame874.BorderSizePixel = 0
+local res877 = Color3.fromRGB(25, 25, 25)
+instFrame874.BackgroundColor3 = res877
+local instFrame878 = Instance.new("Frame", instFrame545)
+local res879 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame878.Size = res879
+local res880 = UDim2.new(0.5, 0, 0.8333333333333334, 0)
+instFrame878.Position = res880
+instFrame878.BorderSizePixel = 0
+local res881 = Color3.fromRGB(25, 25, 25)
+instFrame878.BackgroundColor3 = res881
+local instFrame882 = Instance.new("Frame", instFrame545)
+local res883 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame882.Size = res883
+local res884 = UDim2.new(0.5, 0, 0.9166666666666666, 0)
+instFrame882.Position = res884
+instFrame882.BorderSizePixel = 0
+local res885 = Color3.fromRGB(25, 25, 25)
+instFrame882.BackgroundColor3 = res885
+local instFrame886 = Instance.new("Frame", instFrame545)
+local res887 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame886.Size = res887
+local res888 = UDim2.new(0.5833333333333334, 0, 0, 0)
+instFrame886.Position = res888
+instFrame886.BorderSizePixel = 0
+local res889 = Color3.fromRGB(25, 25, 25)
+instFrame886.BackgroundColor3 = res889
+local instFrame890 = Instance.new("Frame", instFrame545)
+local res891 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame890.Size = res891
+local res892 = UDim2.new(0.5833333333333334, 0, 0.08333333333333333, 0)
+instFrame890.Position = res892
+instFrame890.BorderSizePixel = 0
+local res893 = Color3.fromRGB(25, 25, 25)
+instFrame890.BackgroundColor3 = res893
+local instFrame894 = Instance.new("Frame", instFrame545)
+local res895 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame894.Size = res895
+local res896 = UDim2.new(0.5833333333333334, 0, 0.16666666666666666, 0)
+instFrame894.Position = res896
+instFrame894.BorderSizePixel = 0
+local res897 = Color3.fromRGB(25, 25, 25)
+instFrame894.BackgroundColor3 = res897
+local instFrame898 = Instance.new("Frame", instFrame545)
+local res899 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame898.Size = res899
+local res900 = UDim2.new(0.5833333333333334, 0, 0.25, 0)
+instFrame898.Position = res900
+instFrame898.BorderSizePixel = 0
+local res901 = Color3.fromRGB(25, 25, 25)
+instFrame898.BackgroundColor3 = res901
+local instFrame902 = Instance.new("Frame", instFrame545)
+local res903 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame902.Size = res903
+local res904 = UDim2.new(0.5833333333333334, 0, 0.3333333333333333, 0)
+instFrame902.Position = res904
+instFrame902.BorderSizePixel = 0
+local res905 = Color3.fromRGB(25, 25, 25)
+instFrame902.BackgroundColor3 = res905
+local instFrame906 = Instance.new("Frame", instFrame545)
+local res907 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame906.Size = res907
+local res908 = UDim2.new(0.5833333333333334, 0, 0.4166666666666667, 0)
+instFrame906.Position = res908
+instFrame906.BorderSizePixel = 0
+local res909 = Color3.fromRGB(25, 25, 25)
+instFrame906.BackgroundColor3 = res909
+local instFrame910 = Instance.new("Frame", instFrame545)
+local res911 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame910.Size = res911
+local res912 = UDim2.new(0.5833333333333334, 0, 0.5, 0)
+instFrame910.Position = res912
+instFrame910.BorderSizePixel = 0
+local res913 = Color3.fromRGB(25, 25, 25)
+instFrame910.BackgroundColor3 = res913
+local instFrame914 = Instance.new("Frame", instFrame545)
+local res915 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame914.Size = res915
+local res916 = UDim2.new(0.5833333333333334, 0, 0.5833333333333334, 0)
+instFrame914.Position = res916
+instFrame914.BorderSizePixel = 0
+local res917 = Color3.fromRGB(25, 25, 25)
+instFrame914.BackgroundColor3 = res917
+local instFrame918 = Instance.new("Frame", instFrame545)
+local res919 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame918.Size = res919
+local res920 = UDim2.new(0.5833333333333334, 0, 0.6666666666666666, 0)
+instFrame918.Position = res920
+instFrame918.BorderSizePixel = 0
+local res921 = Color3.fromRGB(25, 25, 25)
+instFrame918.BackgroundColor3 = res921
+local instFrame922 = Instance.new("Frame", instFrame545)
+local res923 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame922.Size = res923
+local res924 = UDim2.new(0.5833333333333334, 0, 0.75, 0)
+instFrame922.Position = res924
+instFrame922.BorderSizePixel = 0
+local res925 = Color3.fromRGB(25, 25, 25)
+instFrame922.BackgroundColor3 = res925
+local instFrame926 = Instance.new("Frame", instFrame545)
+local res927 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame926.Size = res927
+local res928 = UDim2.new(0.5833333333333334, 0, 0.8333333333333334, 0)
+instFrame926.Position = res928
+instFrame926.BorderSizePixel = 0
+local res929 = Color3.fromRGB(25, 25, 25)
+instFrame926.BackgroundColor3 = res929
+local instFrame930 = Instance.new("Frame", instFrame545)
+local res931 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame930.Size = res931
+local res932 = UDim2.new(0.5833333333333334, 0, 0.9166666666666666, 0)
+instFrame930.Position = res932
+instFrame930.BorderSizePixel = 0
+local res933 = Color3.fromRGB(25, 25, 25)
+instFrame930.BackgroundColor3 = res933
+local instFrame934 = Instance.new("Frame", instFrame545)
+local res935 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame934.Size = res935
+local res936 = UDim2.new(0.6666666666666666, 0, 0, 0)
+instFrame934.Position = res936
+instFrame934.BorderSizePixel = 0
+local res937 = Color3.fromRGB(25, 25, 25)
+instFrame934.BackgroundColor3 = res937
+local instFrame938 = Instance.new("Frame", instFrame545)
+local res939 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame938.Size = res939
+local res940 = UDim2.new(0.6666666666666666, 0, 0.08333333333333333, 0)
+instFrame938.Position = res940
+instFrame938.BorderSizePixel = 0
+local res941 = Color3.fromRGB(25, 25, 25)
+instFrame938.BackgroundColor3 = res941
+local instFrame942 = Instance.new("Frame", instFrame545)
+local res943 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame942.Size = res943
+local res944 = UDim2.new(0.6666666666666666, 0, 0.16666666666666666, 0)
+instFrame942.Position = res944
+instFrame942.BorderSizePixel = 0
+local res945 = Color3.fromRGB(25, 25, 25)
+instFrame942.BackgroundColor3 = res945
+local instFrame946 = Instance.new("Frame", instFrame545)
+local res947 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame946.Size = res947
+local res948 = UDim2.new(0.6666666666666666, 0, 0.25, 0)
+instFrame946.Position = res948
+instFrame946.BorderSizePixel = 0
+local res949 = Color3.fromRGB(25, 25, 25)
+instFrame946.BackgroundColor3 = res949
+local instFrame950 = Instance.new("Frame", instFrame545)
+local res951 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame950.Size = res951
+local res952 = UDim2.new(0.6666666666666666, 0, 0.3333333333333333, 0)
+instFrame950.Position = res952
+instFrame950.BorderSizePixel = 0
+local res953 = Color3.fromRGB(25, 25, 25)
+instFrame950.BackgroundColor3 = res953
+local instFrame954 = Instance.new("Frame", instFrame545)
+local res955 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame954.Size = res955
+local res956 = UDim2.new(0.6666666666666666, 0, 0.4166666666666667, 0)
+instFrame954.Position = res956
+instFrame954.BorderSizePixel = 0
+local res957 = Color3.fromRGB(25, 25, 25)
+instFrame954.BackgroundColor3 = res957
+local instFrame958 = Instance.new("Frame", instFrame545)
+local res959 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame958.Size = res959
+local res960 = UDim2.new(0.6666666666666666, 0, 0.5, 0)
+instFrame958.Position = res960
+instFrame958.BorderSizePixel = 0
+local res961 = Color3.fromRGB(25, 25, 25)
+instFrame958.BackgroundColor3 = res961
+local instFrame962 = Instance.new("Frame", instFrame545)
+local res963 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame962.Size = res963
+local res964 = UDim2.new(0.6666666666666666, 0, 0.5833333333333334, 0)
+instFrame962.Position = res964
+instFrame962.BorderSizePixel = 0
+local res965 = Color3.fromRGB(25, 25, 25)
+instFrame962.BackgroundColor3 = res965
+local instFrame966 = Instance.new("Frame", instFrame545)
+local res967 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame966.Size = res967
+local res968 = UDim2.new(0.6666666666666666, 0, 0.6666666666666666, 0)
+instFrame966.Position = res968
+instFrame966.BorderSizePixel = 0
+local res969 = Color3.fromRGB(25, 25, 25)
+instFrame966.BackgroundColor3 = res969
+local instFrame970 = Instance.new("Frame", instFrame545)
+local res971 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame970.Size = res971
+local res972 = UDim2.new(0.6666666666666666, 0, 0.75, 0)
+instFrame970.Position = res972
+instFrame970.BorderSizePixel = 0
+local res973 = Color3.fromRGB(25, 25, 25)
+instFrame970.BackgroundColor3 = res973
+local instFrame974 = Instance.new("Frame", instFrame545)
+local res975 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame974.Size = res975
+local res976 = UDim2.new(0.6666666666666666, 0, 0.8333333333333334, 0)
+instFrame974.Position = res976
+instFrame974.BorderSizePixel = 0
+local res977 = Color3.fromRGB(25, 25, 25)
+instFrame974.BackgroundColor3 = res977
+local instFrame978 = Instance.new("Frame", instFrame545)
+local res979 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame978.Size = res979
+local res980 = UDim2.new(0.6666666666666666, 0, 0.9166666666666666, 0)
+instFrame978.Position = res980
+instFrame978.BorderSizePixel = 0
+local res981 = Color3.fromRGB(25, 25, 25)
+instFrame978.BackgroundColor3 = res981
+local instFrame982 = Instance.new("Frame", instFrame545)
+local res983 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame982.Size = res983
+local res984 = UDim2.new(0.75, 0, 0, 0)
+instFrame982.Position = res984
+instFrame982.BorderSizePixel = 0
+local res985 = Color3.fromRGB(25, 25, 25)
+instFrame982.BackgroundColor3 = res985
+local instFrame986 = Instance.new("Frame", instFrame545)
+local res987 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame986.Size = res987
+local res988 = UDim2.new(0.75, 0, 0.08333333333333333, 0)
+instFrame986.Position = res988
+instFrame986.BorderSizePixel = 0
+local res989 = Color3.fromRGB(25, 25, 25)
+instFrame986.BackgroundColor3 = res989
+local instFrame990 = Instance.new("Frame", instFrame545)
+local res991 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame990.Size = res991
+local res992 = UDim2.new(0.75, 0, 0.16666666666666666, 0)
+instFrame990.Position = res992
+instFrame990.BorderSizePixel = 0
+local res993 = Color3.fromRGB(25, 25, 25)
+instFrame990.BackgroundColor3 = res993
+local instFrame994 = Instance.new("Frame", instFrame545)
+local res995 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame994.Size = res995
+local res996 = UDim2.new(0.75, 0, 0.25, 0)
+instFrame994.Position = res996
+instFrame994.BorderSizePixel = 0
+local res997 = Color3.fromRGB(25, 25, 25)
+instFrame994.BackgroundColor3 = res997
+local instFrame998 = Instance.new("Frame", instFrame545)
+local res999 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame998.Size = res999
+local res1000 = UDim2.new(0.75, 0, 0.3333333333333333, 0)
+instFrame998.Position = res1000
+instFrame998.BorderSizePixel = 0
+local res1001 = Color3.fromRGB(25, 25, 25)
+instFrame998.BackgroundColor3 = res1001
+local instFrame1002 = Instance.new("Frame", instFrame545)
+local res1003 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1002.Size = res1003
+local res1004 = UDim2.new(0.75, 0, 0.4166666666666667, 0)
+instFrame1002.Position = res1004
+instFrame1002.BorderSizePixel = 0
+local res1005 = Color3.fromRGB(25, 25, 25)
+instFrame1002.BackgroundColor3 = res1005
+local instFrame1006 = Instance.new("Frame", instFrame545)
+local res1007 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1006.Size = res1007
+local res1008 = UDim2.new(0.75, 0, 0.5, 0)
+instFrame1006.Position = res1008
+instFrame1006.BorderSizePixel = 0
+local res1009 = Color3.fromRGB(25, 25, 25)
+instFrame1006.BackgroundColor3 = res1009
+local instFrame1010 = Instance.new("Frame", instFrame545)
+local res1011 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1010.Size = res1011
+local res1012 = UDim2.new(0.75, 0, 0.5833333333333334, 0)
+instFrame1010.Position = res1012
+instFrame1010.BorderSizePixel = 0
+local res1013 = Color3.fromRGB(25, 25, 25)
+instFrame1010.BackgroundColor3 = res1013
+local instFrame1014 = Instance.new("Frame", instFrame545)
+local res1015 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1014.Size = res1015
+local res1016 = UDim2.new(0.75, 0, 0.6666666666666666, 0)
+instFrame1014.Position = res1016
+instFrame1014.BorderSizePixel = 0
+local res1017 = Color3.fromRGB(25, 25, 25)
+instFrame1014.BackgroundColor3 = res1017
+local instFrame1018 = Instance.new("Frame", instFrame545)
+local res1019 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1018.Size = res1019
+local res1020 = UDim2.new(0.75, 0, 0.75, 0)
+instFrame1018.Position = res1020
+instFrame1018.BorderSizePixel = 0
+local res1021 = Color3.fromRGB(25, 25, 25)
+instFrame1018.BackgroundColor3 = res1021
+local instFrame1022 = Instance.new("Frame", instFrame545)
+local res1023 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1022.Size = res1023
+local res1024 = UDim2.new(0.75, 0, 0.8333333333333334, 0)
+instFrame1022.Position = res1024
+instFrame1022.BorderSizePixel = 0
+local res1025 = Color3.fromRGB(25, 25, 25)
+instFrame1022.BackgroundColor3 = res1025
+local instFrame1026 = Instance.new("Frame", instFrame545)
+local res1027 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1026.Size = res1027
+local res1028 = UDim2.new(0.75, 0, 0.9166666666666666, 0)
+instFrame1026.Position = res1028
+instFrame1026.BorderSizePixel = 0
+local res1029 = Color3.fromRGB(25, 25, 25)
+instFrame1026.BackgroundColor3 = res1029
+local instFrame1030 = Instance.new("Frame", instFrame545)
+local res1031 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1030.Size = res1031
+local res1032 = UDim2.new(0.8333333333333334, 0, 0, 0)
+instFrame1030.Position = res1032
+instFrame1030.BorderSizePixel = 0
+local res1033 = Color3.fromRGB(25, 25, 25)
+instFrame1030.BackgroundColor3 = res1033
+local instFrame1034 = Instance.new("Frame", instFrame545)
+local res1035 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1034.Size = res1035
+local res1036 = UDim2.new(0.8333333333333334, 0, 0.08333333333333333, 0)
+instFrame1034.Position = res1036
+instFrame1034.BorderSizePixel = 0
+local res1037 = Color3.fromRGB(25, 25, 25)
+instFrame1034.BackgroundColor3 = res1037
+local instFrame1038 = Instance.new("Frame", instFrame545)
+local res1039 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1038.Size = res1039
+local res1040 = UDim2.new(0.8333333333333334, 0, 0.16666666666666666, 0)
+instFrame1038.Position = res1040
+instFrame1038.BorderSizePixel = 0
+local res1041 = Color3.fromRGB(25, 25, 25)
+instFrame1038.BackgroundColor3 = res1041
+local instFrame1042 = Instance.new("Frame", instFrame545)
+local res1043 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1042.Size = res1043
+local res1044 = UDim2.new(0.8333333333333334, 0, 0.25, 0)
+instFrame1042.Position = res1044
+instFrame1042.BorderSizePixel = 0
+local res1045 = Color3.fromRGB(25, 25, 25)
+instFrame1042.BackgroundColor3 = res1045
+local instFrame1046 = Instance.new("Frame", instFrame545)
+local res1047 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1046.Size = res1047
+local res1048 = UDim2.new(0.8333333333333334, 0, 0.3333333333333333, 0)
+instFrame1046.Position = res1048
+instFrame1046.BorderSizePixel = 0
+local res1049 = Color3.fromRGB(25, 25, 25)
+instFrame1046.BackgroundColor3 = res1049
+local instFrame1050 = Instance.new("Frame", instFrame545)
+local res1051 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1050.Size = res1051
+local res1052 = UDim2.new(0.8333333333333334, 0, 0.4166666666666667, 0)
+instFrame1050.Position = res1052
+instFrame1050.BorderSizePixel = 0
+local res1053 = Color3.fromRGB(25, 25, 25)
+instFrame1050.BackgroundColor3 = res1053
+local instFrame1054 = Instance.new("Frame", instFrame545)
+local res1055 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1054.Size = res1055
+local res1056 = UDim2.new(0.8333333333333334, 0, 0.5, 0)
+instFrame1054.Position = res1056
+instFrame1054.BorderSizePixel = 0
+local res1057 = Color3.fromRGB(25, 25, 25)
+instFrame1054.BackgroundColor3 = res1057
+local instFrame1058 = Instance.new("Frame", instFrame545)
+local res1059 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1058.Size = res1059
+local res1060 = UDim2.new(0.8333333333333334, 0, 0.5833333333333334, 0)
+instFrame1058.Position = res1060
+instFrame1058.BorderSizePixel = 0
+local res1061 = Color3.fromRGB(25, 25, 25)
+instFrame1058.BackgroundColor3 = res1061
+local instFrame1062 = Instance.new("Frame", instFrame545)
+local res1063 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1062.Size = res1063
+local res1064 = UDim2.new(0.8333333333333334, 0, 0.6666666666666666, 0)
+instFrame1062.Position = res1064
+instFrame1062.BorderSizePixel = 0
+local res1065 = Color3.fromRGB(25, 25, 25)
+instFrame1062.BackgroundColor3 = res1065
+local instFrame1066 = Instance.new("Frame", instFrame545)
+local res1067 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1066.Size = res1067
+local res1068 = UDim2.new(0.8333333333333334, 0, 0.75, 0)
+instFrame1066.Position = res1068
+instFrame1066.BorderSizePixel = 0
+local res1069 = Color3.fromRGB(25, 25, 25)
+instFrame1066.BackgroundColor3 = res1069
+local instFrame1070 = Instance.new("Frame", instFrame545)
+local res1071 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1070.Size = res1071
+local res1072 = UDim2.new(0.8333333333333334, 0, 0.8333333333333334, 0)
+instFrame1070.Position = res1072
+instFrame1070.BorderSizePixel = 0
+local res1073 = Color3.fromRGB(25, 25, 25)
+instFrame1070.BackgroundColor3 = res1073
+local instFrame1074 = Instance.new("Frame", instFrame545)
+local res1075 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1074.Size = res1075
+local res1076 = UDim2.new(0.8333333333333334, 0, 0.9166666666666666, 0)
+instFrame1074.Position = res1076
+instFrame1074.BorderSizePixel = 0
+local res1077 = Color3.fromRGB(25, 25, 25)
+instFrame1074.BackgroundColor3 = res1077
+local instFrame1078 = Instance.new("Frame", instFrame545)
+local res1079 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1078.Size = res1079
+local res1080 = UDim2.new(0.9166666666666666, 0, 0, 0)
+instFrame1078.Position = res1080
+instFrame1078.BorderSizePixel = 0
+local res1081 = Color3.fromRGB(25, 25, 25)
+instFrame1078.BackgroundColor3 = res1081
+local instFrame1082 = Instance.new("Frame", instFrame545)
+local res1083 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1082.Size = res1083
+local res1084 = UDim2.new(0.9166666666666666, 0, 0.08333333333333333, 0)
+instFrame1082.Position = res1084
+instFrame1082.BorderSizePixel = 0
+local res1085 = Color3.fromRGB(25, 25, 25)
+instFrame1082.BackgroundColor3 = res1085
+local instFrame1086 = Instance.new("Frame", instFrame545)
+local res1087 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1086.Size = res1087
+local res1088 = UDim2.new(0.9166666666666666, 0, 0.16666666666666666, 0)
+instFrame1086.Position = res1088
+instFrame1086.BorderSizePixel = 0
+local res1089 = Color3.fromRGB(25, 25, 25)
+instFrame1086.BackgroundColor3 = res1089
+local instFrame1090 = Instance.new("Frame", instFrame545)
+local res1091 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1090.Size = res1091
+local res1092 = UDim2.new(0.9166666666666666, 0, 0.25, 0)
+instFrame1090.Position = res1092
+instFrame1090.BorderSizePixel = 0
+local res1093 = Color3.fromRGB(25, 25, 25)
+instFrame1090.BackgroundColor3 = res1093
+local instFrame1094 = Instance.new("Frame", instFrame545)
+local res1095 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1094.Size = res1095
+local res1096 = UDim2.new(0.9166666666666666, 0, 0.3333333333333333, 0)
+instFrame1094.Position = res1096
+instFrame1094.BorderSizePixel = 0
+local res1097 = Color3.fromRGB(25, 25, 25)
+instFrame1094.BackgroundColor3 = res1097
+local instFrame1098 = Instance.new("Frame", instFrame545)
+local res1099 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1098.Size = res1099
+local res1100 = UDim2.new(0.9166666666666666, 0, 0.4166666666666667, 0)
+instFrame1098.Position = res1100
+instFrame1098.BorderSizePixel = 0
+local res1101 = Color3.fromRGB(25, 25, 25)
+instFrame1098.BackgroundColor3 = res1101
+local instFrame1102 = Instance.new("Frame", instFrame545)
+local res1103 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1102.Size = res1103
+local res1104 = UDim2.new(0.9166666666666666, 0, 0.5, 0)
+instFrame1102.Position = res1104
+instFrame1102.BorderSizePixel = 0
+local res1105 = Color3.fromRGB(25, 25, 25)
+instFrame1102.BackgroundColor3 = res1105
+local instFrame1106 = Instance.new("Frame", instFrame545)
+local res1107 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1106.Size = res1107
+local res1108 = UDim2.new(0.9166666666666666, 0, 0.5833333333333334, 0)
+instFrame1106.Position = res1108
+instFrame1106.BorderSizePixel = 0
+local res1109 = Color3.fromRGB(25, 25, 25)
+instFrame1106.BackgroundColor3 = res1109
+local instFrame1110 = Instance.new("Frame", instFrame545)
+local res1111 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1110.Size = res1111
+local res1112 = UDim2.new(0.9166666666666666, 0, 0.6666666666666666, 0)
+instFrame1110.Position = res1112
+instFrame1110.BorderSizePixel = 0
+local res1113 = Color3.fromRGB(25, 25, 25)
+instFrame1110.BackgroundColor3 = res1113
+local instFrame1114 = Instance.new("Frame", instFrame545)
+local res1115 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1114.Size = res1115
+local res1116 = UDim2.new(0.9166666666666666, 0, 0.75, 0)
+instFrame1114.Position = res1116
+instFrame1114.BorderSizePixel = 0
+local res1117 = Color3.fromRGB(25, 25, 25)
+instFrame1114.BackgroundColor3 = res1117
+local instFrame1118 = Instance.new("Frame", instFrame545)
+local res1119 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1118.Size = res1119
+local res1120 = UDim2.new(0.9166666666666666, 0, 0.8333333333333334, 0)
+instFrame1118.Position = res1120
+instFrame1118.BorderSizePixel = 0
+local res1121 = Color3.fromRGB(25, 25, 25)
+instFrame1118.BackgroundColor3 = res1121
+local instFrame1122 = Instance.new("Frame", instFrame545)
+local res1123 = UDim2.new(0.08333333333333333, 0, 0.08333333333333333, 0)
+instFrame1122.Size = res1123
+local res1124 = UDim2.new(0.9166666666666666, 0, 0.9166666666666666, 0)
+instFrame1122.Position = res1124
+instFrame1122.BorderSizePixel = 0
+local res1125 = Color3.fromRGB(25, 25, 25)
+instFrame1122.BackgroundColor3 = res1125
+local instScreenGui1127 = Instance.new("ScreenGui", service28)
+local instFrame1128 = Instance.new("Frame", instScreenGui1127)
+local res1129 = UDim2.new(0, 150, 0, 120)
+instFrame1128.Size = res1129
+local res1130 = UDim2.new(0.01, 0, 0.75, 0)
+instFrame1128.Position = res1130
+instFrame1128.BackgroundTransparency = 1
+instFrame1128.Visible = false
+local instImageLabel1131 = Instance.new("ImageLabel", instFrame1128)
+local res1132 = UDim2.new(1, 0, 1, 0)
+instImageLabel1131.Size = res1132
+instImageLabel1131.BackgroundTransparency = 1
+instImageLabel1131.Image = "rbxassetid://13583091924"
+instImageLabel1131.ZIndex = 500
+instImageLabel1131.ResampleMode = Enum.ResamplerMode.Pixelated
+local instImageLabel1133 = Instance.new("ImageLabel", instFrame1128)
+local res1134 = UDim2.new(1, 0, 1, 0)
+instImageLabel1133.Size = res1134
+instImageLabel1133.BackgroundTransparency = 1
+instImageLabel1133.Image = "rbxassetid://13583103443"
+instImageLabel1133.ZIndex = 501
+instImageLabel1133.ResampleMode = Enum.ResamplerMode.Pixelated
+local instImageLabel1135 = Instance.new("ImageLabel", instFrame1128)
+local res1136 = UDim2.new(1, 0, 1, 0)
+instImageLabel1135.Size = res1136
+instImageLabel1135.BackgroundTransparency = 1
+instImageLabel1135.Image = "rbxassetid://13583115456"
+instImageLabel1135.ZIndex = 501
+instImageLabel1135.ResampleMode = Enum.ResamplerMode.Pixelated
+instImageLabel1133.Visible = false
+instImageLabel1135.Visible = false
+local window1 = OrionLib:MakeWindow({Name = "Aloe Hub Ftap", HidePremium = true})
+local tab2 = window1:MakeTab({Name = "Main / Chat / Cat"})
+local cb1137 = function(text)
+    local chatVersion1138 = service1.ChatVersion
+end
+local textbox3 = tab2:AddTextbox({Name = "Spam Chat", Default = "", TextDisappear = true, Callback = cb1137})
+local cb1139 = function(state)
+    instFrame1128.Visible = state
+end
+local toggle4 = tab2:AddToggle({Name = "Bongo Cat表示", Default = false, Callback = cb1139})
+local cb1140 = function()
+    localPlayer25.CameraMaxZoomDistance = 10000
+end
+local button5 = tab2:AddButton({Name = "カメラ制限解除", Callback = cb1140})
+local tab6 = window1:MakeTab({Name = "Minimap TP"})
+local cb1441 = function(state)
+    instFrame545.Visible = state
+end
+local toggle7 = tab6:AddToggle({Name = "ミニマップ表示", Default = false, Callback = cb1441})
+local cb1442 = function(value)
+    upvalState1[119] = value
+end
+local slider8 = tab6:AddSlider({Name = "ズームレベル", Default = 500, Max = 1000, Min = 50, Callback = cb1442})
+local paragraph9 = tab6:AddParagraph("Info", "\xE3\x83\x9E\xE3\x83\x83\xE3\x83\x97\xE4\xB8\x8A\xE3\x82\x92\xE3\x82\xAF\xE3\x83\xAA\xE3\x83\x83\xE3\x82\xAF\xE3\x81\xA7\xE5\x9F\x8B\xE3\x81\xBE\xE3\x82\x8A\xE9\x98\xB2\xE6\xAD\xA2TP\xE3\x80\x81\xE3\x83\x89\xE3\x83\xA9\xE3\x83\x83\xE3\x82\xB0\xE3\x81\xA7UI\xE7\xA7\xBB\xE5\x8B\x95\xE3\x80\x82")
+local tab10 = window1:MakeTab({Name = "Cosmos Control"})
+local cb1443 = function()
+    local getDescendants1444 = service18:GetDescendants()
+end
+local button11 = tab10:AddButton({Name = "Sparkler同期 (FireworkSparkler)", Callback = cb1443})
+local cb1745 = function(value)
+    upvalState2.Radius = value
+end
+local slider12 = tab10:AddSlider({Name = "半径 / 広さ", Default = 22, Max = 300, Min = 2, Callback = cb1745})
+local cb1746 = function(value)
+    upvalState2.Height = value
+end
+local slider13 = tab10:AddSlider({Name = "高さ (Height)", Default = 6, Max = 100, Min = -50, Callback = cb1746})
+local cb1747 = function(value)
+    upvalState2.Speed = value
+end
+local slider14 = tab10:AddSlider({Name = "回転速さ (Speed)", Default = 18, Max = 100, Min = 0, Callback = cb1747})
+local cb1748 = function(value)
+    upvalState2.FlapStrength = value
+end
+local slider15 = tab10:AddSlider({Name = "羽の強さ (Wing Only)", Default = 2.5, Max = 20, Min = 0, Callback = cb1748})
+local cb1749 = function()
+end
+local button16 = tab10:AddButton({Name = "形状: Wing", Callback = cb1749})
+local cb1953 = function()
+end
+local button17 = tab10:AddButton({Name = "形状: VerticalHeart", Callback = cb1953})
+local cb1955 = function()
+end
+local button18 = tab10:AddButton({Name = "形状: DNA", Callback = cb1955})
+local cb1956 = function()
+end
+local button19 = tab10:AddButton({Name = "形状: Circle", Callback = cb1956})
+local cb1957 = function()
+end
+local button20 = tab10:AddButton({Name = "形状: Lotus", Callback = cb1957})
+local cb1958 = function()
+end
+local button21 = tab10:AddButton({Name = "形状: Planet", Callback = cb1958})
+local inputBegan1959 = instFrame545.InputBegan
+local cb1961 = function(input, gameProcessedEvent)
+    local position1962 = instFrame545.Position
+    local inputChanged1963 = service21.InputChanged
+    local cb1965 = function(input, gameProcessedEvent)
+        local res1966 = UDim2.new(res547.X.Scale, res547.Y.Offset, res547.Y.Scale, res547.X.Offset)
+        instFrame545.Position = res1966
+    end
+    local conn1964 = inputChanged1963:Connect(cb1965)
+    local inputEnded1967 = service21.InputEnded
+    local cb1969 = function(input, gameProcessedEvent)
+        conn1964:Disconnect()
+    end
+    local conn1968 = inputEnded1967:Connect(cb1969)
+end
+local conn1960 = inputBegan1959:Connect(cb1961)
+local heartbeat1970 = service20.Heartbeat
+local cb1972 = function() end
+local conn1971 = heartbeat1970:Connect(cb1972)
+local inputBegan1973 = service21.InputBegan
+local cb1975 = function(input, gameProcessedEvent)
+    local visible1976 = instFrame1128.Visible
+end
+local conn1974 = inputBegan1973:Connect(cb1975)
+local inputEnded1977 = service21.InputEnded
+local cb1979 = function(input, gameProcessedEvent)
+    instImageLabel1133.Visible = false
+end
+local conn1978 = inputEnded1977:Connect(cb1979)
+local tab22 = window1:MakeTab({Name = "Television Mirror"})
+local section23 = tab22:AddSection({Name = "Television Control"})
+local cb1980 = function(state)
+    upvalState1[224] = state
+end
+local toggle24 = tab22:AddToggle({Name = "Television 追従", Default = false, Callback = cb1980})
+local cb1981 = function()
+    local getDescendants1982 = service18:GetDescendants()
+    local child1983 = Terrain:FindFirstChild("Screen")
+    local child1984 = workspace.Baseplate:FindFirstChild("Screen")
+    local child1985 = workspace.SpawnLocation:FindFirstChild("Screen")
+    local child1986 = character16:FindFirstChild("Screen")
+    local child1987 = game.Players.LocalPlayer.Character.Head:FindFirstChild("Screen")
+    local child1988 = game.Players.LocalPlayer.Character.Torso:FindFirstChild("Screen")
+    local child1989 = game.Players.LocalPlayer.Character.HumanoidRootPart:FindFirstChild("Screen")
+    local child1990 = game.Players.LocalPlayer.Character["Left Leg"]:FindFirstChild("Screen")
+    local child1991 = game.Players.LocalPlayer.Character["Right Leg"]:FindFirstChild("Screen")
+    local child1992 = game.Players.LocalPlayer.Character["Left Arm"]:FindFirstChild("Screen")
+    local child1993 = game.Players.LocalPlayer.Character["Right Arm"]:FindFirstChild("Screen")
+    local child1994 = game.Players.LocalPlayer.Character.Humanoid:FindFirstChild("Screen")
+    local child1995 = game.Players.LocalPlayer.Character.Animate:FindFirstChild("Screen")
+    local child1996 = workspace.CurrentCamera:FindFirstChild("Screen")
+end
+local button25 = tab22:AddButton({Name = "Television 同期 (ゴースト化)", Callback = cb1981})
+local section26 = tab22:AddSection({Name = "TV Config "})
+local cb1997 = function(value)
+    upvalState3.Radius = value
+end
+local slider27 = tab22:AddSlider({Name = "半径 / Radius", Default = 22, Max = 300, Min = 2, Callback = cb1997})
+local cb1998 = function(value)
+    upvalState3.Height = value
+end
+local slider28 = tab22:AddSlider({Name = "高さ / Height", Default = 6, Max = 100, Min = -50, Callback = cb1998})
+local cb1999 = function(value)
+    upvalState3.Speed = value
+end
+local slider29 = tab22:AddSlider({Name = "回転速度 / Speed", Default = 18, Max = 100, Min = 0, Callback = cb1999})
+local cb2000 = function(value)
+    upvalState3.FlapStrength = value
+end
+local slider30 = tab22:AddSlider({Name = "羽の強さ (Wing)", Default = 2.5, Max = 20, Min = 0, Callback = cb2000})
+local cb2001 = function()
+end
+local button31 = tab22:AddButton({Name = "形状: Wing", Callback = cb2001})
+local cb2002 = function()
+end
+local button32 = tab22:AddButton({Name = "形状: VerticalHeart", Callback = cb2002})
+local cb2003 = function()
+end
+local button33 = tab22:AddButton({Name = "形状: DNA", Callback = cb2003})
+local cb2004 = function()
+end
+local button34 = tab22:AddButton({Name = "形状: Circle", Callback = cb2004})
+local cb2005 = function()
+end
+local button35 = tab22:AddButton({Name = "形状: Lotus", Callback = cb2005})
+local cb2006 = function()
+end
+local button36 = tab22:AddButton({Name = "形状: Planet", Callback = cb2006})
+local tab37 = window1:MakeTab({Name = "Blobman", Icon = "rbxassetid://4483345998", PremiumOnly = false})
+local section38 = tab37:AddSection({Name = "ターゲット設定"})
+local getPlayers2007 = service7:GetPlayers()
+local cb2008 = function(option)
+end
+local dropdown39 = tab37:AddDropdown({Name = "Select Victim", Default = "", Options = {}, Callback = cb2008})
+local cb2009 = function()
+    local getPlayers2010 = service7:GetPlayers()
+    dropdown39:Refresh({}, true)
+end
+local button40 = tab37:AddButton({Name = "リセットプレイヤーリスト", Callback = cb2009})
+local section41 = tab37:AddSection({Name = "Execution Commands"})
+local cb2011 = function()
+end
+local button42 = tab37:AddButton({Name = "テレポート", Callback = cb2011})
+local cb2012 = function()
+end
+local button43 = tab37:AddButton({Name = "高速掴みループ開始", Callback = cb2012})
+local cb2013 = function()
+end
+local button44 = tab37:AddButton({Name = "掴みループ停止", Callback = cb2013})
+local section45 = tab37:AddSection({Name = "早いkill"})
+local cb2014 = function()
+end
+local button46 = tab37:AddButton({Name = "kill", Callback = cb2014})
+task.spawn(function(...)
+    task.wait(0.5)
+        task.wait(0.5)
+        task.wait(0.5)
+        task.wait(0.5)
+end)
+local section47 = tab37:AddSection({Name = "Spawner"})
+local cb2015 = function()
+    local character2016 = localPlayer25.Character
+    local character2017 = localPlayer25.Character
+    local child2018 = character16:FindFirstChild("HumanoidRootPart")
+    local cFrame2019 = game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame
+    local res2020 = CFrame.new(0, 5, -5)
+    local res2021 = Vector3.new(0, 27.4, 0)
+    local child2022 = service3:FindFirstChild("MenuToys")
+    local makenotification49 = OrionLib:MakeNotification({Name = "Blobman", Content = "召喚成功！乗ってくれ！", Time = 3})
+end
+local button48 = tab37:AddButton({Name = "Blobmanを召喚", Callback = cb2015})
+local cb2023 = function(state)
+    if state then
+        local makenotification51 = OrionLib:MakeNotification({Name = "Error", Content = "ターゲットをDropdownで選べ！", Time = 3})
+    end
+end
+local toggle50 = tab37:AddToggle({Name = "Blobman kill player", Default = false, Callback = cb2023})
+local section52 = tab37:AddSection({Name = "all kill roop"})
+local cb2024 = function(state)
+    if state then
+        task.spawn(function(...)
+                                    
+                                    
+                                    
+                                    
+                                                local makenotification55 = OrionLib:MakeNotification({Name = "System", Content = "バラバラ死体消去モードで開始", Time = 3})
+        end)
+    end
+end
+local toggle53 = tab37:AddToggle({Name = "オールキルループ", Default = false, Callback = cb2024})
+local cb2028 = function(state)
+    local instPart2029
+    if state then
+        instPart2029 = Instance.new("Part")
+        instPart2029.Shape = Enum.PartType.Ball
+        local res2030 = Vector3.new(6, 6, 6)
+        instPart2029.Size = res2030
+        instPart2029.Material = Enum.Material.Neon
+        local res2031 = BrickColor.new("Deep orange")
+        instPart2029.BrickColor = res2031
+        instPart2029.CanCollide = false
+        instPart2029.Anchored = true
+        instPart2029.Parent = service18
+        task.spawn(function(...)
+                                            local character2032 = localPlayer25.Character
+                                            local character2033 = localPlayer25.Character
+                                            local child2034 = character16:FindFirstChild("HumanoidRootPart")
+                                            local res2035 = Vector3.new(5.732018934753636, 6, 1.7731212399680372)
+                                            local character2036 = localPlayer25.Character
+                                            local cFrame2037 = game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame
+                                            local res2038 = CFrame.new(Vector3.new(5.732018947601318, 6, 1.7731212377548218))
+                                            instPart2029.CFrame = (cFrame2037 * res2038)
+                                            local getPlayers2039 = service7:GetPlayers()
+                                            task.wait()
+                                            local character2040 = localPlayer25.Character
+                                            local character2041 = localPlayer25.Character
+                                            local child2042 = character16:FindFirstChild("HumanoidRootPart")
+                                            local res2043 = Vector3.new(4.95201368945807, 6, 3.3878548403702125)
+                                            local character2044 = localPlayer25.Character
+                                            local cFrame2045 = game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame
+                                            local res2046 = CFrame.new(Vector3.new(4.9520134925842285, 6, 3.387854814529419))
+                                            instPart2029.CFrame = (cFrame2045 * res2046)
+                                            local getPlayers2047 = service7:GetPlayers()
+                                            task.wait()
+                                                local destroy2054 = instPart2029:Destroy()
+        end)
+    else
+        local destroy2048 = instPart2029:Destroy()
+    end
+end
+local toggle56 = tab37:AddToggle({Name = "🌪️ 殺人竜巻 (Kill Tornado)", Default = false, Callback = cb2028})
+local getChildren2049 = service18:GetChildren()
+local childAdded2050 = service18.ChildAdded
+local cb2052 = function() end
+local conn2051 = childAdded2050:Connect(cb2052)
+local tab57 = window1:MakeTab({Name = "Omni / Kick All"})
+local section58 = tab57:AddSection({Name = "BlackHole検知"})
+local cb2053 = function()
+    local makenotification60 = OrionLib:MakeNotification({Name = "リセット", Content = "BlackHoleカウンタをリセット", Time = 2})
+end
+local button59 = tab57:AddButton({Name = "BlackHoleカウントリセット", Callback = cb2053})
+local section61 = tab57:AddSection({Name = "配置モード選択"})
+local cb2055 = function(option)
+    upvalState1[52] = 151
+    upvalState1[56] = 33676436388180
+    upvalState4[8910152306741] = "渦巻き状"
+    upvalState4[23530654460621] = "二重円"
+end
+local dropdown62 = tab57:AddDropdown({Name = "プレイヤー配置形状", Default = "円形 (シングル)", Options = {
+  [1] = "\xE5\x86\x86\xE5\xBD\xA2 (\xE3\x82\xB7\xE3\x83\xB3\xE3\x82\xB0\xE3\x83\xAB)",
+  [2] = "\xE4\xBA\x8C\xE9\x87\x8D\xE5\x86\x86",
+  [3] = "\xE6\xB8\xA6\xE5\xB7\xBB\xE3\x81\x8D\xE7\x8A\xB6"
+}, Callback = cb2055})
+local section63 = tab57:AddSection({Name = "ターゲット指定"})
+local getPlayers2056 = service7:GetPlayers()
+local cb2057 = function(option)
+    local child2058 = service7:FindFirstChild("option")
+end
+local dropdown64 = tab57:AddDropdown({Name = "ターゲット選択", Default = "", Options = {}, Callback = cb2057})
+local cb2059 = function()
+    local getPlayers2060 = service7:GetPlayers()
+    dropdown64:Refresh({}, true)
+end
+local button65 = tab57:AddButton({Name = " プレイヤーリスト更新", Callback = cb2059})
+local cb2061 = function()
+    local getDescendants2062 = service18:GetDescendants()
+    local makenotification67 = OrionLib:MakeNotification({Name = "Error", Content = "先にKICK ALLを実行してください", Time = 3})
+end
+local button66 = tab57:AddButton({Name = " 単体キック", Callback = cb2061})
+local cb2063 = function()
+    local makenotification69 = OrionLib:MakeNotification({Name = "Error", Content = "先にターゲットを選択してください", Time = 2})
+end
+local button68 = tab57:AddButton({Name = " 連打 (100回)", Callback = cb2063})
+local cb2064 = function()
+    local getPlayers2065 = service7:GetPlayers()
+    local makenotification71 = OrionLib:MakeNotification({Name = "エラー", Content = "他のプレイヤーがいません", Time = 2})
+end
+local button70 = tab57:AddButton({Name = " KICK ALL", Callback = cb2064})
+local section72 = tab57:AddSection({Name = "Destroy Server "})
+local child2066 = service3:FindFirstChild("GrabEvents")
+local cb2067 = function(option)
+    local makenotification74 = OrionLib:MakeNotification({Name = "Height Mode", Content = "Spawn (地上)", Time = 2})
+end
+local dropdown73 = tab57:AddDropdown({Name = "高さモード", Default = "Spawn (地上)", Options = {
+  [1] = "Spawn (\xE5\x9C\xB0\xE4\xB8\x8A)",
+  [2] = "Heaven (\xE5\xA4\xA9\xE5\x9B\xBD)"
+}, Callback = cb2067})
+local cb2068 = function()
+    task.spawn(function(...)
+                        task.wait(1)
+                    end
+                            local getPlayers2069 = service7:GetPlayers()
+                            local makenotification76 = OrionLib:MakeNotification({Name = "Destroy", Content = "対象プレイヤーがいません", Time = 3})
+    end)
+local button75 = tab57:AddButton({Name = "Destroy Server", Callback = cb2068})
+local section77 = tab57:AddSection({Name = "Single "})
+local cb2070 = function(option)
+    local makenotification79 = OrionLib:MakeNotification({Name = "Height Mode (Single)", Content = "Spawn (地上)", Time = 2})
+end
+local dropdown78 = tab57:AddDropdown({Name = "一人の高さモード", Default = "Spawn (地上)", Options = {
+  [1] = "Spawn (\xE5\x9C\xB0\xE4\xB8\x8A)",
+  [2] = "Heaven (\xE5\xA4\xA9\xE5\x9B\xBD)"
+}, Callback = cb2070})
+local cb2071 = function()
+    local makenotification81 = OrionLib:MakeNotification({Name = "Error", Content = "先にターゲットを選択してください", Time = 3})
+end
+local button80 = tab57:AddButton({Name = "Single", Callback = cb2071})
+local section82 = tab57:AddSection({Name = "Blobman Spam"})
+local getPlayers2072 = service7:GetPlayers()
+local cb2073 = function(option)
+end
+local dropdown83 = tab57:AddDropdown({Name = "回転ターゲット選択", Default = "", Options = {}, Callback = cb2073})
+task.spawn(function(...)
+    local getPlayers2074 = service7:GetPlayers()
+    dropdown83:Refresh({}, true)
+    task.wait(5)
+        local getPlayers2127 = service7:GetPlayers()
+        dropdown83:Refresh({}, true)
+        task.wait(5)
+        local getPlayers2128 = service7:GetPlayers()
+        dropdown83:Refresh({}, true)
+        task.wait(5)
+        local getPlayers2129 = service7:GetPlayers()
+        dropdown83:Refresh({}, true)
+    local getPlayers2243 = service7:GetPlayers()
+    dropdown83:Refresh({}, true)
+    task.wait(5)
+    local getPlayers2244 = service7:GetPlayers()
+    dropdown83:Refresh({}, true)
+    local getPlayers2245 = service7:GetPlayers()
+    dropdown83:Refresh({}, true)
+    local getPlayers2251 = service7:GetPlayers()
+    dropdown83:Refresh({}, true)
+end)
+local cb2075 = function(value)
+    local makenotification85 = OrionLib:MakeNotification({Name = "Speed changed", Content = "Now 0.5 sec/circle", Time = 1})
+end
+local slider84 = tab57:AddSlider({Name = "回転速度", Default = 0.5, Max = 5, Min = 0.001, Increment = 0.05, Callback = cb2075})
+local cb2076 = function(state)
+    if state then
+        local child2077 = service7:FindFirstChild("")
+        local makenotification87 = OrionLib:MakeNotification({Name = "Error", Content = "ターゲットが見つかりません", Time = 2})
+    else
+        local child2078 = service18:FindFirstChild("LocalPlayerSpawnedInToys")
+        local makenotification88 = OrionLib:MakeNotification({Name = "GUCCI", Content = "停止しました", Time = 1})
+    end
+end
+local toggle86 = tab57:AddToggle({Name = "回転スパム", Default = false, Callback = cb2076})
+local tab89 = window1:MakeTab({Name = "掴む", Icon = "rbxassetid://73570431850302", PremiumOnly = false})
+local cb2079 = function(value)
+    upvalState1[320] = value
+end
+local slider90 = tab89:AddSlider({Name = "投げる強さ", Default = 400, Max = 5000, Min = 100, Callback = cb2079})
+local cb2080 = function(state)
+    local conn2082
+    if state then
+        local childAdded2081 = service18.ChildAdded
+        local cb2083 = function() end
+        conn2082 = childAdded2081:Connect(cb2083)
+    else
+        conn2082:Disconnect()
+    end
+end
+local toggle91 = tab89:AddToggle({Name = "投げる（左クリックで発動）", Default = false, Callback = cb2080})
+local cb2084 = function(state)
+    if state then
+        local child2085 = service18:FindFirstChild("GrabParts")
+        task.wait(0.5)
+    end
+end
+local toggle92 = tab89:AddToggle({Name = "毒掴む", Default = false, Callback = cb2084})
+local cb2086 = function(state)
+    if state then
+        local child2087 = service18:FindFirstChild("GrabParts")
+        task.wait(0.1)
+    else
+        local child2088 = service18:FindFirstChild("GrabParts")
+    end
+end
+local toggle93 = tab89:AddToggle({Name = "Radioactive掴む", Default = false, Callback = cb2086})
+local cb2089 = function(state)
+    if state then
+        local child2090 = service18:FindFirstChild("GrabParts")
+        task.wait(0.3)
+    else
+        local child2091 = service18:FindFirstChild("GrabParts")
+    end
+end
+local toggle94 = tab89:AddToggle({Name = "燃やす掴む", Default = false, Callback = cb2089})
+local cb2092 = function(state)
+    if state then
+        local child2093 = service18:FindFirstChild("GrabParts")
+        task.wait()
+    else
+        local child2094 = service18:FindFirstChild("GrabParts")
+    end
+end
+local toggle95 = tab89:AddToggle({Name = "ノクリップ掴む", Default = false, Callback = cb2092})
+local cb2095 = function(state)
+    if state then
+        local child2096 = service18:FindFirstChild("GrabParts")
+        task.wait(0.1)
+        local makenotification97 = OrionLib:MakeNotification({Name = "グラブキル", Content = "ON", Time = 1})
+    else
+        local makenotification98 = OrionLib:MakeNotification({Name = "グラブキル", Content = "OFF", Time = 1})
+    end
+end
+local toggle96 = tab89:AddToggle({Name = "グラブkill", Default = false, Callback = cb2095})
+local tab99 = window1:MakeTab({Name = "Defence"})
+local section100 = tab99:AddSection({Name = "Auto Defense System"})
+local cb2097 = function(state)
+    if state then
+        task.spawn(function(...)
+                                            local child2098 = service3:FindFirstChild("CharacterEvents")
+                                            task.wait(0.03)
+                                            local child2099 = service3:FindFirstChild("CharacterEvents")
+                                            task.wait(0.03)
+        end)
+        local makenotification102 = OrionLib:MakeNotification({Name = "Anti Grab", Content = "ON", Time = 1})
+    else
+        local makenotification103 = OrionLib:MakeNotification({Name = "Anti Grab", Content = "OFF", Time = 1})
+    end
+end
+local toggle101 = tab99:AddToggle({Name = "Anti Grab", Default = false, Callback = cb2097})
+local cb2100 = function(state)
+    if state then
+        local character2101 = localPlayer25.Character
+        local character2102 = localPlayer25.Character
+        local child2103 = character16:WaitForChild("Humanoid", 5)
+        local child2104 = game.Players.LocalPlayer.Character.Humanoid:FindFirstChild("Ragdolled")
+        local characterAdded2105 = localPlayer25.CharacterAdded
+        local cb2107 = function() end
+        local conn2106 = characterAdded2105:Connect(cb2107)
+        task.spawn(function(...)
+                                            task.wait()
+                                                conn2106:Disconnect()
+                                                local character2130 = localPlayer25.Character
+                                                local character2131 = localPlayer25.Character
+                                                local getChildren2132 = character16:GetChildren()
+                                                local isA2133 = game.Players.LocalPlayer.Character.Head:IsA("BasePart")
+                                                game.Players.LocalPlayer.Character.Head.Anchored = false
+                                                local isA2134 = game.Players.LocalPlayer.Character.Torso:IsA("BasePart")
+                                                game.Players.LocalPlayer.Character.Torso.Anchored = false
+                                                local isA2135 = game.Players.LocalPlayer.Character.HumanoidRootPart:IsA("BasePart")
+                                                game.Players.LocalPlayer.Character.HumanoidRootPart.Anchored = false
+                                                local isA2136 = game.Players.LocalPlayer.Character["Left Leg"]:IsA("BasePart")
+                                                game.Players.LocalPlayer.Character["Left Leg"].Anchored = false
+                                                local isA2137 = game.Players.LocalPlayer.Character["Right Leg"]:IsA("BasePart")
+                                                game.Players.LocalPlayer.Character["Right Leg"].Anchored = false
+                                                local isA2138 = game.Players.LocalPlayer.Character["Left Arm"]:IsA("BasePart")
+                                                game.Players.LocalPlayer.Character["Left Arm"].Anchored = false
+                                                local isA2139 = game.Players.LocalPlayer.Character["Right Arm"]:IsA("BasePart")
+                                                game.Players.LocalPlayer.Character["Right Arm"].Anchored = false
+                                                local isA2140 = game.Players.LocalPlayer.Character.Humanoid:IsA("BasePart")
+                                                local isA2141 = game.Players.LocalPlayer.Character.Animate:IsA("BasePart")
+        end)
+    end
+end
+local toggle104 = tab99:AddToggle({Name = "Anti Explosion", Default = false, Callback = cb2100})
+local tab105 = window1:MakeTab({Name = "Player"})
+local cb2108 = function(value)
+    upvalState1[333] = value
+end
+local slider106 = tab105:AddSlider({Name = " 歩く速度", Default = 16, Max = 300, Min = 16, Callback = cb2108})
+local cb2109 = function(state)
+    if state then
+        local character2110 = localPlayer25.Character
+        local findFirstChildOfClass2111 = character16:FindFirstChildOfClass("Humanoid")
+        game.Players.LocalPlayer.Character.Humanoid.WalkSpeed = 16
+        local makenotification108 = OrionLib:MakeNotification({Name = "速度変更", Content = "ON - 16", Time = 1})
+    else
+        local character2112 = localPlayer25.Character
+        local findFirstChildOfClass2113 = character16:FindFirstChildOfClass("Humanoid")
+        game.Players.LocalPlayer.Character.Humanoid.WalkSpeed = 16
+        local makenotification109 = OrionLib:MakeNotification({Name = "速度変更", Content = "OFF", Time = 1})
+    end
+end
+local toggle107 = tab105:AddToggle({Name = "速度変更を有効化", Default = false, Callback = cb2109})
+local section110 = tab105:AddSection({Name = "ジャンプ設定"})
+local cb2114 = function(value)
+    local character2115 = localPlayer25.Character
+    local findFirstChildOfClass2116 = character16:FindFirstChildOfClass("Humanoid")
+    game.Players.LocalPlayer.Character.Humanoid.JumpPower = 50
+end
+local slider111 = tab105:AddSlider({Name = "ジャンプ力", Default = 50, Max = 300, Min = 1, Callback = cb2114})
+local cb2117 = function(state)
+    if state then
+        local makenotification113 = OrionLib:MakeNotification({Name = "無限ジャンプ", Content = "ON - 空中でもジャンプ可能", Time = 1.5})
+    else
+        local makenotification114 = OrionLib:MakeNotification({Name = "無限ジャンプ", Content = "OFF", Time = 1})
+    end
+end
+local toggle112 = tab105:AddToggle({Name = "無限ジャンプ", Default = false, Callback = cb2117})
+local jumpRequest2118 = service21.JumpRequest
+local cb2120 = function() end
+local conn2119 = jumpRequest2118:Connect(cb2120)
+local characterAdded2121 = localPlayer25.CharacterAdded
+local cb2123 = function() end
+local conn2122 = characterAdded2121:Connect(cb2123)
+local cb2124 = function()
+    local character2125 = localPlayer25.Character
+    local findFirstChildOfClass2126 = character16:FindFirstChildOfClass("Humanoid")
+    game.Players.LocalPlayer.Character.Humanoid.WalkSpeed = 16
+    game.Players.LocalPlayer.Character.Humanoid.JumpPower = 50
+    local makenotification116 = OrionLib:MakeNotification({Name = "リセット", Content = "速度16 / ジャンプ50 に戻しました", Time = 2})
+end
+local button115 = tab105:AddButton({Name = "デフォルトにリセット", Callback = cb2124})
+local section117 = tab105:AddSection({Name = "飛行機能"})
+local cb2142 = function(state)
+    local instBodyVelocity2146
+    local instBodyGyro2148
+    local conn2151
+    if state then
+        local character2143 = localPlayer25.Character
+        local child2144 = character16:FindFirstChild("HumanoidRootPart")
+        local findFirstChildOfClass2145 = character16:FindFirstChildOfClass("Humanoid")
+        game.Players.LocalPlayer.Character.Humanoid.PlatformStand = true
+        instBodyVelocity2146 = Instance.new("BodyVelocity")
+        local res2147 = Vector3.new(1, 1, 1)
+        instBodyVelocity2146.MaxForce = (vector.one * 1000000)
+        instBodyVelocity2146.Parent = game.Players.LocalPlayer.Character.HumanoidRootPart
+        instBodyGyro2148 = Instance.new("BodyGyro")
+        local res2149 = Vector3.new(1, 1, 1)
+        instBodyGyro2148.MaxTorque = (vector.one * 100000000)
+        instBodyGyro2148.P = 20000
+        instBodyGyro2148.D = 1000
+        instBodyGyro2148.Parent = game.Players.LocalPlayer.Character.HumanoidRootPart
+        local renderStepped2150 = service20.RenderStepped
+        local cb2152 = function() end
+        conn2151 = renderStepped2150:Connect(cb2152)
+        local makenotification119 = OrionLib:MakeNotification({Name = "飛行", Content = "ON - 体がカメラと同じ方向を向く", Time = 1.5})
+    else
+        conn2151:Disconnect()
+        local destroy2153 = instBodyVelocity2146:Destroy()
+        local destroy2154 = instBodyGyro2148:Destroy()
+        local character2155 = localPlayer25.Character
+        local findFirstChildOfClass2156 = character16:FindFirstChildOfClass("Humanoid")
+        game.Players.LocalPlayer.Character.Humanoid.PlatformStand = false
+        local makenotification120 = OrionLib:MakeNotification({Name = "飛行", Content = "OFF", Time = 1})
+    end
+end
+local toggle118 = tab105:AddToggle({Name = "飛行モード", Default = false, Callback = cb2142})
+local cb2157 = function(value)
+    upvalState1[336] = value
+end
+local slider121 = tab105:AddSlider({Name = "飛行速度", Default = 50, Max = 200, Min = 20, Callback = cb2157})

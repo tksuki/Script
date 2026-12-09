@@ -1,0 +1,1203 @@
+local httpGet1 = game:HttpGet("https://raw.nebulasoftworks.xyz/luna", true)
+local UILibrary = loadstring(game:HttpGet("https://raw.nebulasoftworks.xyz/luna"))()
+local window1 = UILibrary:CreateWindow({
+    Name = "Test Subject",
+    ConfigSettings = { ConfigFolder = "OatLOL" },
+    KeySettings = {
+        Key = { "FreeScriptYk" },
+        Note = "Best Key System Ever! Also, Please Use A HWID Keysystem like Pelican, Luarmor etc. that provide key strings based on your HWID since putting a simple string is very easy to bypass",
+        SaveInRoot = false,
+        SaveKey = true,
+        SecondAction = { Enabled = true, Parameter = "", Type = "Link" },
+        Subtitle = "Key System",
+        Title = "Join Discord https://discord.gg/thw8mcmp4"
+    },
+    KeySystem = true,
+    LoadingEnabled = true,
+    LoadingSubtitle = "by Oat",
+    LoadingTitle = "Testing Loads",
+    LogoID = "13426960579",
+    Subtitle = "The Big Oats New Ui"
+})
+local tab2 = window1:CreateTab({
+    Name = "Main",
+    Icon = "house",
+    ImageSource = "Material",
+    ShowTitle = true
+})
+tab2:CreateSection("Flight System")
+local Players = game:GetService("Players")
+local LocalPlayer = Players.LocalPlayer
+local UserInputService = game:GetService("UserInputService")
+local RunService = game:GetService("RunService")
+local character6 = LocalPlayer.Character
+local child7 = character6:WaitForChild("Humanoid")
+local child8 = character6:WaitForChild("HumanoidRootPart")
+tab2:CreateLabel({
+    Text = "Double-tap SPACE to toggle | WASD to walk | Hold SPACE to ascend | Hold CTRL to descend",
+    Style = 2
+})
+tab2:CreateSlider({
+    Name = "Walk Speed",
+    CurrentValue = 200,
+    Range = { 16, 500 },
+    Increment = 1,
+    Callback = function(value) upvalState1[69] = value end
+}, "FlyWalkSpeed")
+tab2:CreateSlider({
+    Name = "Ascend Speed",
+    CurrentValue = 50,
+    Range = { 5, 200 },
+    Increment = 1,
+    Callback = function(value) upvalState1[66] = value end
+}, "FlyAscendSpeed")
+tab2:CreateSlider({
+    Name = "Descend Speed",
+    CurrentValue = 50,
+    Range = { 5, 200 },
+    Increment = 1,
+    Callback = function(value) upvalState1[70] = value end
+}, "FlyDescendSpeed")
+UserInputService.InputBegan:Connect(function(input, gameProcessedEvent) end)
+UserInputService.InputEnded:Connect(function(input, gameProcessedEvent) end)
+RunService.Heartbeat:Connect(function() end)
+LocalPlayer.CharacterAdded:Connect(function() end)
+tab2:CreateSection("Credits")
+tab2:CreateLabel({
+    Text = "Warning! This script is made by oat(Thailand) Niggas",
+    Style = 3
+})
+local tab10 = window1:CreateTab({
+    Name = "Defense",
+    Icon = "shield",
+    ImageSource = "Material",
+    ShowTitle = true
+})
+tab10:CreateSection("AntiDef")
+tab10:CreateToggle({
+    Name = "Anti Grab v1",
+    CurrentValue = false,
+    Callback = function(state)
+        local co31
+        if state then
+            co31 = task.spawn(function(...)
+                while true do
+                    task.wait(0.05) 
+                end 
+            end)
+        else
+            task.cancel(co31)
+        end 
+    end
+}, "AntiGrabV1")
+tab10:CreateToggle({
+    Name = "Anti Grab Best(seatless gucci)",
+    CurrentValue = false,
+    Callback = function(state)
+        local co101
+        if state then
+            co101 = task.spawn(function(...)
+                local v37 = workspace.Plots:GetChildren()
+                for _, child in pairs(workspace.Plots:GetChildren()) do
+                    local PlotSign38 = child.PlotSign
+                    local ThisPlotsOwners39 = PlotSign38.ThisPlotsOwners
+                    local v41 = ThisPlotsOwners39:GetChildren()
+                    for _, child in pairs(ThisPlotsOwners39:GetChildren()) do
+                        local Value42 = child.Value 
+                    end
+                    local PlotSign43 = child.PlotSign
+                    local v45 = PlotSign43:GetChildren()
+                    for _, child in pairs(PlotSign43:GetChildren()) do
+                        local Name46 = child.Name 
+                    end 
+                end
+                local getChildren52 = character6:GetChildren()
+                local items1 = {
+                    game.Players.LocalPlayer.Character.Head,
+                    game.Players.LocalPlayer.Character.Torso,
+                    child8,
+                    game.Players.LocalPlayer.Character["Left Leg"],
+                    game.Players.LocalPlayer.Character["Right Leg"],
+                    game.Players.LocalPlayer.Character["Left Arm"],
+                    game.Players.LocalPlayer.Character["Right Arm"],
+                    child7,
+                    game.Players.LocalPlayer.Character.Animate
+                }
+                for _, item1 in ipairs(items1) do
+                    local child_1 = item1:FindFirstChild("PartOwner") 
+                end
+                local getPlayingAnimationTracks66 = child7:GetPlayingAnimationTracks()
+                task.wait()
+                local v71 = workspace.Plots:GetChildren()
+                for _, child in pairs(workspace.Plots:GetChildren()) do
+                    local PlotSign72 = child.PlotSign
+                    local ThisPlotsOwners73 = PlotSign72.ThisPlotsOwners
+                    local v75 = ThisPlotsOwners73:GetChildren()
+                    for _, child in pairs(ThisPlotsOwners73:GetChildren()) do
+                        local Value76 = child.Value 
+                    end
+                    local PlotSign77 = child.PlotSign
+                    local v79 = PlotSign77:GetChildren()
+                    for _, child in pairs(PlotSign77:GetChildren()) do
+                        local Name80 = child.Name 
+                    end 
+                end
+                local getChildren86 = character6:GetChildren()
+                local items2 = {
+                    game.Players.LocalPlayer.Character.Head,
+                    game.Players.LocalPlayer.Character.Torso,
+                    child8,
+                    game.Players.LocalPlayer.Character["Left Leg"],
+                    game.Players.LocalPlayer.Character["Right Leg"],
+                    game.Players.LocalPlayer.Character["Left Arm"],
+                    game.Players.LocalPlayer.Character["Right Arm"],
+                    child7,
+                    game.Players.LocalPlayer.Character.Animate
+                }
+                for _, item2 in ipairs(items2) do
+                    local child_2 = item2:FindFirstChild("PartOwner") 
+                end
+                local getPlayingAnimationTracks100 = child7:GetPlayingAnimationTracks()
+                task.wait() 
+            end)
+        else
+            task.cancel(co101)
+        end 
+    end
+}, "AntiGrabV2")
+tab10:CreateToggle({
+    Name = "Auto Gucci (Train)",
+    CurrentValue = false,
+    Callback = function(state)
+        local co111
+        if state then
+            local child105 = character6:WaitForChild("Humanoid")
+            local child106 = character6:WaitForChild("HumanoidRootPart")
+            co111 = task.spawn(function(...)
+                while true do
+                    task.wait(0.2) 
+                end 
+            end)
+        else
+            task.cancel(co111)
+        end 
+    end
+}, "AutoGucci")
+tab10:CreateToggle({
+    Name = "Auto Gucci (Blobman)",
+    CurrentValue = false,
+    Callback = function(state)
+        local co139
+        if state then
+            local child115 = character6:WaitForChild("Humanoid")
+            local child116 = character6:WaitForChild("HumanoidRootPart")
+            local ReplicatedStorage = game:GetService("ReplicatedStorage")
+            local SpawnToyRemoteFunction122 = game.ReplicatedStorage.MenuToys.SpawnToyRemoteFunction
+            local v124 = SpawnToyRemoteFunction122:InvokeServer("CreatureBlobman", CFrame.new(0, 5000000, 0), Vector3.new(0, 60, 0))
+            task.wait(1)
+            co139 = task.spawn(function(...)
+                local SpawnToyRemoteFunction133 = game.ReplicatedStorage.MenuToys.SpawnToyRemoteFunction
+                local v135 = SpawnToyRemoteFunction133:InvokeServer("CreatureBlobman", CFrame.new(0, 5000000, 0), Vector3.new(0, 60, 0))
+                while true do
+                    task.wait(0.2) 
+                end 
+            end)
+        else
+            task.cancel(co139)
+        end 
+    end
+}, "AutoGucciBlob")
+local bind16 = tab10:CreateBind({
+    Name = "Gucci Keybind",
+    Default = "J",
+    Mode = "Press",
+    ChangedCallback = function(newKey, newModifiers) end,
+    Callback = function(value)
+        child7.Sit = true
+        task.wait(0.02)
+        child7.Sit = false
+        task.wait(0.02)
+        task.spawn(function(...)
+            local getChildren144 = character6:GetChildren()
+            game.Players.LocalPlayer.Character.Head.Velocity = vector.zero
+            game.Players.LocalPlayer.Character.Torso.Velocity = vector.zero
+            child8.Velocity = vector.zero
+            game.Players.LocalPlayer.Character["Left Leg"].Velocity = vector.zero
+            game.Players.LocalPlayer.Character["Right Leg"].Velocity = vector.zero
+            game.Players.LocalPlayer.Character["Left Arm"].Velocity = vector.zero
+            game.Players.LocalPlayer.Character["Right Arm"].Velocity = vector.zero
+            while true do
+                task.wait(0.01)
+                local getChildren = character6:GetChildren()
+                game.Players.LocalPlayer.Character.Head.Velocity = vector.zero
+                game.Players.LocalPlayer.Character.Torso.Velocity = vector.zero
+                child8.Velocity = vector.zero
+                game.Players.LocalPlayer.Character["Left Leg"].Velocity = vector.zero
+                game.Players.LocalPlayer.Character["Right Leg"].Velocity = vector.zero
+                game.Players.LocalPlayer.Character["Left Arm"].Velocity = vector.zero
+                game.Players.LocalPlayer.Character["Right Arm"].Velocity = vector.zero
+                instPart296.Velocity = vector.zero 
+            end 
+        end)
+        task.spawn(function(...)
+            while true do
+                task.wait(0.01) 
+            end 
+        end)
+        local SpawnToyRemoteFunction167 = game.ReplicatedStorage.MenuToys.SpawnToyRemoteFunction
+        task.spawn(function(...)
+            local v174 = SpawnToyRemoteFunction167:InvokeServer("CreatureBlobman", CFrame.new(100, 3.3, 95), Vector3.new(0, -15.715999603271484, 0)) 
+        end) 
+    end
+}, "GucciKeybind")
+tab10:CreateToggle({
+    Name = "Anti Ownership",
+    CurrentValue = false,
+    Callback = function(state)
+        local co186
+        if state then
+            co186 = task.spawn(function(...)
+                while true do
+                    task.wait(0.1) 
+                end 
+            end)
+        else
+            task.cancel(co186)
+            local getChildren188 = character6:GetChildren()
+            game.Players.LocalPlayer.Character.Head.Anchored = false
+            game.Players.LocalPlayer.Character.Torso.Anchored = false
+            child8.Anchored = false
+            game.Players.LocalPlayer.Character["Left Leg"].Anchored = false
+            game.Players.LocalPlayer.Character["Right Leg"].Anchored = false
+            game.Players.LocalPlayer.Character["Left Arm"].Anchored = false
+            game.Players.LocalPlayer.Character["Right Arm"].Anchored = false
+        end 
+    end
+}, "AntiOwnership")
+tab10:CreateToggle({
+    Name = "Anti Paint",
+    CurrentValue = false,
+    Callback = function(state)
+        local conn215
+        if state then
+            local items5 = {
+                Terrain,
+                workspace.Baseplate,
+                workspace.SpawnLocation,
+                character6,
+                game.Players.LocalPlayer.Character.Head,
+                game.Players.LocalPlayer.Character.Torso,
+                child8,
+                game.Players.LocalPlayer.Character["Left Leg"],
+                game.Players.LocalPlayer.Character["Right Leg"],
+                game.Players.LocalPlayer.Character["Left Arm"],
+                game.Players.LocalPlayer.Character["Right Arm"],
+                child7,
+                game.Players.LocalPlayer.Character.Animate,
+                workspace.CurrentCamera
+            }
+            conn215 = workspace.DescendantAdded:Connect(function() end)
+            local getChildren218 = character6:GetChildren()
+            game.Players.LocalPlayer.Character.Head.CanTouch = false
+            game.Players.LocalPlayer.Character.Head.CanQuery = false
+            game.Players.LocalPlayer.Character.Torso.CanTouch = false
+            game.Players.LocalPlayer.Character.Torso.CanQuery = false
+            child8.CanTouch = false
+            child8.CanQuery = false
+            game.Players.LocalPlayer.Character["Left Leg"].CanTouch = false
+            game.Players.LocalPlayer.Character["Left Leg"].CanQuery = false
+            game.Players.LocalPlayer.Character["Right Leg"].CanTouch = false
+            game.Players.LocalPlayer.Character["Right Leg"].CanQuery = false
+            game.Players.LocalPlayer.Character["Left Arm"].CanTouch = false
+            game.Players.LocalPlayer.Character["Left Arm"].CanQuery = false
+            game.Players.LocalPlayer.Character["Right Arm"].CanTouch = false
+            game.Players.LocalPlayer.Character["Right Arm"].CanQuery = false
+        else
+            conn215:Disconnect()
+            local getChildren231 = character6:GetChildren()
+            local isA232 = game.Players.LocalPlayer.Character.Head:IsA("Part")
+            game.Players.LocalPlayer.Character.Head.CanTouch = isA232
+            game.Players.LocalPlayer.Character.Head.CanQuery = true
+            local isA233 = game.Players.LocalPlayer.Character.Torso:IsA("Part")
+            game.Players.LocalPlayer.Character.Torso.CanTouch = isA233
+            game.Players.LocalPlayer.Character.Torso.CanQuery = true
+            local isA234 = child8:IsA("Part")
+            child8.CanTouch = isA234
+            child8.CanQuery = true
+            local isA235 = game.Players.LocalPlayer.Character["Left Leg"]:IsA("Part")
+            game.Players.LocalPlayer.Character["Left Leg"].CanTouch = isA235
+            game.Players.LocalPlayer.Character["Left Leg"].CanQuery = true
+            local isA236 = game.Players.LocalPlayer.Character["Right Leg"]:IsA("Part")
+            game.Players.LocalPlayer.Character["Right Leg"].CanTouch = isA236
+            game.Players.LocalPlayer.Character["Right Leg"].CanQuery = true
+            local isA237 = game.Players.LocalPlayer.Character["Left Arm"]:IsA("Part")
+            game.Players.LocalPlayer.Character["Left Arm"].CanTouch = isA237
+            game.Players.LocalPlayer.Character["Left Arm"].CanQuery = true
+            local isA238 = game.Players.LocalPlayer.Character["Right Arm"]:IsA("Part")
+            game.Players.LocalPlayer.Character["Right Arm"].CanTouch = isA238
+            game.Players.LocalPlayer.Character["Right Arm"].CanQuery = true
+        end 
+    end
+}, "AntiPaint")
+tab10:CreateToggle({
+    Name = "Anti Fire",
+    CurrentValue = false,
+    Callback = function(state)
+        local AntiFirePart258
+        local co281
+        if state then
+            local Plot5256 = workspace.Plots.Plot5
+            local Barrier257 = Plot5256.Barrier
+            AntiFirePart258 = Barrier257.AntiFirePart
+            AntiFirePart258.CanCollide = true
+            AntiFirePart258.CanQuery = true
+            AntiFirePart258.Name = "AntiFirePart"
+            local v260 = AntiFirePart258:Clone()
+            v260.Name = "FalseBorder"
+            local Parent261 = AntiFirePart258.Parent
+            v260.Parent = Parent261
+            AntiFirePart258.Size = vector.one
+            local v264 = AntiFirePart258:GetChildren()
+            for _, child in pairs(AntiFirePart258:GetChildren()) do
+                child:Destroy() 
+            end
+            AntiFirePart258.CanQuery = false
+            AntiFirePart258.CanCollide = false
+            co281 = task.spawn(function(...)
+                AntiFirePart258.CFrame = CFrame.new(100, 3.3, 100)
+                AntiFirePart258.CanCollide = false
+                AntiFirePart258.CanCollide = false
+                task.wait()
+                AntiFirePart258.CFrame = CFrame.new(100, 3.3, 100)
+                AntiFirePart258.CanCollide = false
+                AntiFirePart258.CanCollide = false
+                task.wait() 
+            end)
+        else
+            task.cancel(co281)
+            AntiFirePart258.CFrame = CFrame.new(0, -15, 0)
+        end 
+    end
+}, "AntiFire")
+tab10:CreateToggle({
+    Name = "Anti Explosion",
+    CurrentValue = false,
+    Callback = function(state)
+        local conn287
+        if state then
+            local child285 = character6:WaitForChild("HumanoidRootPart")
+            conn287 = workspace.ChildAdded:Connect(function() end)
+        else
+            conn287:Disconnect()
+            child8.Anchored = false
+        end 
+    end
+}, "AntiExplosion")
+tab10:CreateToggle({
+    Name = "Disable Void",
+    CurrentValue = false,
+    Callback = function(state)
+        if state then
+            workspace.FallenPartsDestroyHeight = 0 / 0
+        else
+            workspace.FallenPartsDestroyHeight = -100
+        end 
+    end
+}, "DisableVoid")
+tab10:CreateToggle({
+    Name = "Anti Blob",
+    CurrentValue = false,
+    Callback = function(state)
+        local co346
+        local instPart296
+        if state then
+            co346 = task.spawn(function(...)
+                instPart296 = Instance.new("Part")
+                local character297 = LocalPlayer.Character
+                instPart296.Parent = character297
+                instPart296.Name = "TruePositionPart"
+                instPart296.Anchored = true
+                instPart296.CFrame = CFrame.new(0, -100, 0)
+                local getChildren300 = character6:GetChildren()
+                local massless310 = game.Players.LocalPlayer.Character["Left Leg"].Massless
+                local massless312 = game.Players.LocalPlayer.Character["Right Leg"].Massless
+                local massless314 = game.Players.LocalPlayer.Character["Left Arm"].Massless
+                local massless316 = game.Players.LocalPlayer.Character["Right Arm"].Massless
+                task.wait()
+                local getChildren325 = character6:GetChildren()
+                local massless335 = game.Players.LocalPlayer.Character["Left Leg"].Massless
+                local massless337 = game.Players.LocalPlayer.Character["Right Leg"].Massless
+                local massless339 = game.Players.LocalPlayer.Character["Left Arm"].Massless
+                local massless341 = game.Players.LocalPlayer.Character["Right Arm"].Massless
+                task.wait() 
+            end)
+        else
+            task.cancel(co346)
+        end 
+    end
+}, "AntiBlob")
+tab10:CreateToggle({
+    Name = "Anti Snowball",
+    CurrentValue = false,
+    Callback = function(state)
+        local co363
+        if state then
+            co363 = task.spawn(function(...)
+                task.wait(0.05)
+                local RagdollRemote360 = game.ReplicatedStorage.CharacterEvents.RagdollRemote
+                RagdollRemote360:FireServer(child8, 0.5)
+                task.wait(0.05) 
+            end)
+        else
+            task.cancel(co363)
+        end 
+    end
+}, "AntiSnowball")
+tab10:CreateToggle({
+    Name = "Anti Ragdoll on Blob",
+    CurrentValue = false,
+    Callback = function(state)
+        local conn371
+        if state then
+            conn371 = LocalPlayer.CharacterAdded:Connect(function() end)
+        else
+            conn371:Disconnect()
+        end 
+    end
+}, "AntiRagBlob")
+tab10:CreateToggle({
+    Name = "Anti Lag",
+    CurrentValue = false,
+    Callback = function(state)
+        if state then
+            game.Players.LocalPlayer.PlayerScripts.CharacterAndBeamMove.Disabled = true
+            local getPlayers376 = Players:GetPlayers()
+        else
+            game.Players.LocalPlayer.PlayerScripts.CharacterAndBeamMove.Disabled = false
+        end 
+    end
+}, "AntiLag")
+tab10:CreateToggle({
+    Name = "Auto Anti Lag",
+    CurrentValue = false,
+    Callback = function(state) upvalState1[153] = state end
+}, "AutoAntiLag")
+tab10:CreateSlider({
+    Name = "Auto Anti Lag FPS Threshold",
+    CurrentValue = 30,
+    Range = { 10, 120 },
+    Increment = 1,
+    Callback = function(value) upvalState1[152] = value end
+}, "AntiLagFPSThreshold")
+task.spawn(function(...)
+    while true do
+        task.wait() 
+    end 
+end)
+tab10:CreateSection("AntiKicks")
+tab10:CreateToggle({
+    Name = "Oat Anti-Kick",
+    CurrentValue = false,
+    Callback = function(state)
+        if state then
+            LocalPlayer.CharacterAdded:Connect(function() end)
+            child7.Health = 0
+        else
+            LocalPlayer.CharacterAdded:Connect(function() end)
+        end 
+    end
+}, "OatAntiKick")
+tab10:CreateButton({
+    Name = "Delete Legs",
+    Callback = function()
+        workspace.FallenPartsDestroyHeight = -100
+        local RagdollRemote411 = game.ReplicatedStorage.CharacterEvents.RagdollRemote
+        RagdollRemote411:FireServer(child8, 2)
+        task.wait(0.5)
+        game.Players.LocalPlayer.Character["Right Leg"].CFrame = CFrame.new(0, -10000, 0)
+        game.Players.LocalPlayer.Character["Left Leg"].CFrame = CFrame.new(0, -10000, 0)
+        task.wait(0.3)
+        game.Players.LocalPlayer.Character.Torso.CFrame = CFrame.new(0, -9970, 0)
+        task.wait(0.5)
+        game.Players.LocalPlayer.Character.Torso.CFrame = CFrame.new(100, 3.3, 100)
+        task.wait(0.5)
+        workspace.FallenPartsDestroyHeight = -100
+        task.spawn(function(...) local child417 = character6:FindFirstChild("Left Leg") end) 
+    end
+})
+tab10:CreateToggle({
+    Name = "Anti Kick (Pencil)",
+    CurrentValue = false,
+    Callback = function(state)
+        local co477
+        if state then
+            co477 = task.spawn(function(...)
+                task.wait(0.5)
+                task.wait() 
+            end)
+        else
+            task.cancel(co477)
+        end 
+    end
+}, "AntiKickPencil")
+tab10:CreateDropdown({
+    Name = "Select Anti Kick",
+    CurrentOption = { "Shuriken" },
+    Options = { "Cleaver", "Kunai", "Pickaxe", "Shuriken" },
+    MultipleOptions = false,
+    Callback = function(option)
+        -- [VDEOBF_UNRECOVERED] no observable side effects (likely local upvalue write inside VM; not recoverable)
+    end
+}, "ShurikenItemSelect")
+tab10:CreateToggle({
+    Name = "Anti Kick (Normal)",
+    CurrentValue = false,
+    Callback = function(state)
+        local conn497
+        local co501
+        if state then
+            child7.AutoRotate = true
+            child7.Sit = false
+            child8.Velocity = vector.zero
+            child8.AssemblyLinearVelocity = vector.zero
+            child8.AssemblyAngularVelocity = vector.zero
+            child8.CanCollide = true
+            child8.CanTouch = true
+            child8.CanQuery = true
+            local getChildren484 = character6:GetChildren()
+            local isA485 = game.Players.LocalPlayer.Character.Head:IsA("BasePart")
+            game.Players.LocalPlayer.Character.Head.CanCollide = isA485
+            game.Players.LocalPlayer.Character.Head.CanTouch = true
+            game.Players.LocalPlayer.Character.Head.CanQuery = true
+            game.Players.LocalPlayer.Character.Head.Velocity = vector.zero
+            game.Players.LocalPlayer.Character.Head.AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character.Head.AssemblyAngularVelocity = vector.zero
+            local isA486 = game.Players.LocalPlayer.Character.Torso:IsA("BasePart")
+            game.Players.LocalPlayer.Character.Torso.CanCollide = isA486
+            game.Players.LocalPlayer.Character.Torso.CanTouch = true
+            game.Players.LocalPlayer.Character.Torso.CanQuery = true
+            game.Players.LocalPlayer.Character.Torso.Velocity = vector.zero
+            game.Players.LocalPlayer.Character.Torso.AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character.Torso.AssemblyAngularVelocity = vector.zero
+            local isA487 = child8:IsA("BasePart")
+            child8.CanCollide = isA487
+            child8.CanTouch = true
+            child8.CanQuery = true
+            child8.Velocity = vector.zero
+            child8.AssemblyLinearVelocity = vector.zero
+            child8.AssemblyAngularVelocity = vector.zero
+            local isA488 = game.Players.LocalPlayer.Character["Left Leg"]:IsA("BasePart")
+            game.Players.LocalPlayer.Character["Left Leg"].CanCollide = isA488
+            game.Players.LocalPlayer.Character["Left Leg"].CanTouch = true
+            game.Players.LocalPlayer.Character["Left Leg"].CanQuery = true
+            game.Players.LocalPlayer.Character["Left Leg"].Velocity = vector.zero
+            game.Players.LocalPlayer.Character["Left Leg"].AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character["Left Leg"].AssemblyAngularVelocity = vector.zero
+            local isA489 = game.Players.LocalPlayer.Character["Right Leg"]:IsA("BasePart")
+            game.Players.LocalPlayer.Character["Right Leg"].CanCollide = isA489
+            game.Players.LocalPlayer.Character["Right Leg"].CanTouch = true
+            game.Players.LocalPlayer.Character["Right Leg"].CanQuery = true
+            game.Players.LocalPlayer.Character["Right Leg"].Velocity = vector.zero
+            game.Players.LocalPlayer.Character["Right Leg"].AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character["Right Leg"].AssemblyAngularVelocity = vector.zero
+            local isA490 = game.Players.LocalPlayer.Character["Left Arm"]:IsA("BasePart")
+            game.Players.LocalPlayer.Character["Left Arm"].CanCollide = isA490
+            game.Players.LocalPlayer.Character["Left Arm"].CanTouch = true
+            game.Players.LocalPlayer.Character["Left Arm"].CanQuery = true
+            game.Players.LocalPlayer.Character["Left Arm"].Velocity = vector.zero
+            game.Players.LocalPlayer.Character["Left Arm"].AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character["Left Arm"].AssemblyAngularVelocity = vector.zero
+            local isA491 = game.Players.LocalPlayer.Character["Right Arm"]:IsA("BasePart")
+            game.Players.LocalPlayer.Character["Right Arm"].CanCollide = isA491
+            game.Players.LocalPlayer.Character["Right Arm"].CanTouch = true
+            game.Players.LocalPlayer.Character["Right Arm"].CanQuery = true
+            game.Players.LocalPlayer.Character["Right Arm"].Velocity = vector.zero
+            game.Players.LocalPlayer.Character["Right Arm"].AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character["Right Arm"].AssemblyAngularVelocity = vector.zero
+            local isA494 = instPart296:IsA("BasePart")
+            instPart296.CanCollide = isA494
+            instPart296.CanTouch = true
+            instPart296.CanQuery = true
+            instPart296.Velocity = vector.zero
+            instPart296.AssemblyLinearVelocity = vector.zero
+            instPart296.AssemblyAngularVelocity = vector.zero
+            local changeState495 = child7:ChangeState(Enum.HumanoidStateType.Running)
+            conn497 = LocalPlayer.CharacterAdded:Connect(function() end)
+            co501 = task.spawn(function(...)
+                local child500 = game.ReplicatedStorage:WaitForChild("GrabEvents") 
+            end)
+        else
+            task.cancel(co501)
+            conn497:Disconnect()
+            child7.AutoRotate = true
+            child7.Sit = false
+            child8.Velocity = vector.zero
+            child8.AssemblyLinearVelocity = vector.zero
+            child8.AssemblyAngularVelocity = vector.zero
+            child8.CanCollide = true
+            child8.CanTouch = true
+            child8.CanQuery = true
+            local getChildren505 = character6:GetChildren()
+            local isA506 = game.Players.LocalPlayer.Character.Head:IsA("BasePart")
+            game.Players.LocalPlayer.Character.Head.CanCollide = isA506
+            game.Players.LocalPlayer.Character.Head.CanTouch = true
+            game.Players.LocalPlayer.Character.Head.CanQuery = true
+            game.Players.LocalPlayer.Character.Head.Velocity = vector.zero
+            game.Players.LocalPlayer.Character.Head.AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character.Head.AssemblyAngularVelocity = vector.zero
+            local isA507 = game.Players.LocalPlayer.Character.Torso:IsA("BasePart")
+            game.Players.LocalPlayer.Character.Torso.CanCollide = isA507
+            game.Players.LocalPlayer.Character.Torso.CanTouch = true
+            game.Players.LocalPlayer.Character.Torso.CanQuery = true
+            game.Players.LocalPlayer.Character.Torso.Velocity = vector.zero
+            game.Players.LocalPlayer.Character.Torso.AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character.Torso.AssemblyAngularVelocity = vector.zero
+            local isA508 = child8:IsA("BasePart")
+            child8.CanCollide = isA508
+            child8.CanTouch = true
+            child8.CanQuery = true
+            child8.Velocity = vector.zero
+            child8.AssemblyLinearVelocity = vector.zero
+            child8.AssemblyAngularVelocity = vector.zero
+            local isA509 = game.Players.LocalPlayer.Character["Left Leg"]:IsA("BasePart")
+            game.Players.LocalPlayer.Character["Left Leg"].CanCollide = isA509
+            game.Players.LocalPlayer.Character["Left Leg"].CanTouch = true
+            game.Players.LocalPlayer.Character["Left Leg"].CanQuery = true
+            game.Players.LocalPlayer.Character["Left Leg"].Velocity = vector.zero
+            game.Players.LocalPlayer.Character["Left Leg"].AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character["Left Leg"].AssemblyAngularVelocity = vector.zero
+            local isA510 = game.Players.LocalPlayer.Character["Right Leg"]:IsA("BasePart")
+            game.Players.LocalPlayer.Character["Right Leg"].CanCollide = isA510
+            game.Players.LocalPlayer.Character["Right Leg"].CanTouch = true
+            game.Players.LocalPlayer.Character["Right Leg"].CanQuery = true
+            game.Players.LocalPlayer.Character["Right Leg"].Velocity = vector.zero
+            game.Players.LocalPlayer.Character["Right Leg"].AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character["Right Leg"].AssemblyAngularVelocity = vector.zero
+            local isA511 = game.Players.LocalPlayer.Character["Left Arm"]:IsA("BasePart")
+            game.Players.LocalPlayer.Character["Left Arm"].CanCollide = isA511
+            game.Players.LocalPlayer.Character["Left Arm"].CanTouch = true
+            game.Players.LocalPlayer.Character["Left Arm"].CanQuery = true
+            game.Players.LocalPlayer.Character["Left Arm"].Velocity = vector.zero
+            game.Players.LocalPlayer.Character["Left Arm"].AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character["Left Arm"].AssemblyAngularVelocity = vector.zero
+            local isA512 = game.Players.LocalPlayer.Character["Right Arm"]:IsA("BasePart")
+            game.Players.LocalPlayer.Character["Right Arm"].CanCollide = isA512
+            game.Players.LocalPlayer.Character["Right Arm"].CanTouch = true
+            game.Players.LocalPlayer.Character["Right Arm"].CanQuery = true
+            game.Players.LocalPlayer.Character["Right Arm"].Velocity = vector.zero
+            game.Players.LocalPlayer.Character["Right Arm"].AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character["Right Arm"].AssemblyAngularVelocity = vector.zero
+            local isA515 = instPart296:IsA("BasePart")
+            instPart296.CanCollide = isA515
+            instPart296.CanTouch = true
+            instPart296.CanQuery = true
+            instPart296.Velocity = vector.zero
+            instPart296.AssemblyLinearVelocity = vector.zero
+            instPart296.AssemblyAngularVelocity = vector.zero
+            local changeState516 = child7:ChangeState(Enum.HumanoidStateType.Running)
+        end 
+    end
+}, "ShurikenAntiKick")
+LocalPlayer.CharacterAdded:Connect(function() end)
+local localPlayer526 = Players.LocalPlayer
+tab10:CreateDropdown({
+    Name = "Anti Kick Item",
+    CurrentOption = { "Spooky Candle" },
+    Options = { "Japanese Lantern", "Spooky Candle", "Spray Can" },
+    MultipleOptions = false,
+    Callback = function(option)
+        -- [VDEOBF_UNRECOVERED] no observable side effects (likely local upvalue write inside VM; not recoverable)
+    end
+}, "AntiKickItemSelect")
+tab10:CreateToggle({
+    Name = "Anti Kick [ITEM]",
+    CurrentValue = false,
+    Callback = function(state)
+        local conn545
+        if state then
+            child7.AutoRotate = true
+            child7.Sit = false
+            child8.Velocity = vector.zero
+            child8.AssemblyLinearVelocity = vector.zero
+            child8.AssemblyAngularVelocity = vector.zero
+            child8.CanCollide = true
+            child8.CanTouch = true
+            child8.CanQuery = true
+            local getChildren532 = character6:GetChildren()
+            local isA533 = game.Players.LocalPlayer.Character.Head:IsA("BasePart")
+            game.Players.LocalPlayer.Character.Head.CanCollide = isA533
+            game.Players.LocalPlayer.Character.Head.CanTouch = true
+            game.Players.LocalPlayer.Character.Head.CanQuery = true
+            game.Players.LocalPlayer.Character.Head.Velocity = vector.zero
+            game.Players.LocalPlayer.Character.Head.AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character.Head.AssemblyAngularVelocity = vector.zero
+            local isA534 = game.Players.LocalPlayer.Character.Torso:IsA("BasePart")
+            game.Players.LocalPlayer.Character.Torso.CanCollide = isA534
+            game.Players.LocalPlayer.Character.Torso.CanTouch = true
+            game.Players.LocalPlayer.Character.Torso.CanQuery = true
+            game.Players.LocalPlayer.Character.Torso.Velocity = vector.zero
+            game.Players.LocalPlayer.Character.Torso.AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character.Torso.AssemblyAngularVelocity = vector.zero
+            local isA535 = child8:IsA("BasePart")
+            child8.CanCollide = isA535
+            child8.CanTouch = true
+            child8.CanQuery = true
+            child8.Velocity = vector.zero
+            child8.AssemblyLinearVelocity = vector.zero
+            child8.AssemblyAngularVelocity = vector.zero
+            local isA536 = game.Players.LocalPlayer.Character["Left Leg"]:IsA("BasePart")
+            game.Players.LocalPlayer.Character["Left Leg"].CanCollide = isA536
+            game.Players.LocalPlayer.Character["Left Leg"].CanTouch = true
+            game.Players.LocalPlayer.Character["Left Leg"].CanQuery = true
+            game.Players.LocalPlayer.Character["Left Leg"].Velocity = vector.zero
+            game.Players.LocalPlayer.Character["Left Leg"].AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character["Left Leg"].AssemblyAngularVelocity = vector.zero
+            local isA537 = game.Players.LocalPlayer.Character["Right Leg"]:IsA("BasePart")
+            game.Players.LocalPlayer.Character["Right Leg"].CanCollide = isA537
+            game.Players.LocalPlayer.Character["Right Leg"].CanTouch = true
+            game.Players.LocalPlayer.Character["Right Leg"].CanQuery = true
+            game.Players.LocalPlayer.Character["Right Leg"].Velocity = vector.zero
+            game.Players.LocalPlayer.Character["Right Leg"].AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character["Right Leg"].AssemblyAngularVelocity = vector.zero
+            local isA538 = game.Players.LocalPlayer.Character["Left Arm"]:IsA("BasePart")
+            game.Players.LocalPlayer.Character["Left Arm"].CanCollide = isA538
+            game.Players.LocalPlayer.Character["Left Arm"].CanTouch = true
+            game.Players.LocalPlayer.Character["Left Arm"].CanQuery = true
+            game.Players.LocalPlayer.Character["Left Arm"].Velocity = vector.zero
+            game.Players.LocalPlayer.Character["Left Arm"].AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character["Left Arm"].AssemblyAngularVelocity = vector.zero
+            local isA539 = game.Players.LocalPlayer.Character["Right Arm"]:IsA("BasePart")
+            game.Players.LocalPlayer.Character["Right Arm"].CanCollide = isA539
+            game.Players.LocalPlayer.Character["Right Arm"].CanTouch = true
+            game.Players.LocalPlayer.Character["Right Arm"].CanQuery = true
+            game.Players.LocalPlayer.Character["Right Arm"].Velocity = vector.zero
+            game.Players.LocalPlayer.Character["Right Arm"].AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character["Right Arm"].AssemblyAngularVelocity = vector.zero
+            local isA542 = instPart296:IsA("BasePart")
+            instPart296.CanCollide = isA542
+            instPart296.CanTouch = true
+            instPart296.CanQuery = true
+            instPart296.Velocity = vector.zero
+            instPart296.AssemblyLinearVelocity = vector.zero
+            instPart296.AssemblyAngularVelocity = vector.zero
+            local changeState543 = child7:ChangeState(Enum.HumanoidStateType.Running)
+            conn545 = localPlayer526.CharacterAdded:Connect(function() end)
+            task.spawn(function(...)
+                while true do
+                    task.wait() 
+                end 
+            end)
+        else
+            conn545:Disconnect()
+            child7.AutoRotate = true
+            child7.Sit = false
+            child8.Velocity = vector.zero
+            child8.AssemblyLinearVelocity = vector.zero
+            child8.AssemblyAngularVelocity = vector.zero
+            child8.CanCollide = true
+            child8.CanTouch = true
+            child8.CanQuery = true
+            local getChildren557 = character6:GetChildren()
+            local isA558 = game.Players.LocalPlayer.Character.Head:IsA("BasePart")
+            game.Players.LocalPlayer.Character.Head.CanCollide = isA558
+            game.Players.LocalPlayer.Character.Head.CanTouch = true
+            game.Players.LocalPlayer.Character.Head.CanQuery = true
+            game.Players.LocalPlayer.Character.Head.Velocity = vector.zero
+            game.Players.LocalPlayer.Character.Head.AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character.Head.AssemblyAngularVelocity = vector.zero
+            local isA559 = game.Players.LocalPlayer.Character.Torso:IsA("BasePart")
+            game.Players.LocalPlayer.Character.Torso.CanCollide = isA559
+            game.Players.LocalPlayer.Character.Torso.CanTouch = true
+            game.Players.LocalPlayer.Character.Torso.CanQuery = true
+            game.Players.LocalPlayer.Character.Torso.Velocity = vector.zero
+            game.Players.LocalPlayer.Character.Torso.AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character.Torso.AssemblyAngularVelocity = vector.zero
+            local isA560 = child8:IsA("BasePart")
+            child8.CanCollide = isA560
+            child8.CanTouch = true
+            child8.CanQuery = true
+            child8.Velocity = vector.zero
+            child8.AssemblyLinearVelocity = vector.zero
+            child8.AssemblyAngularVelocity = vector.zero
+            local isA561 = game.Players.LocalPlayer.Character["Left Leg"]:IsA("BasePart")
+            game.Players.LocalPlayer.Character["Left Leg"].CanCollide = isA561
+            game.Players.LocalPlayer.Character["Left Leg"].CanTouch = true
+            game.Players.LocalPlayer.Character["Left Leg"].CanQuery = true
+            game.Players.LocalPlayer.Character["Left Leg"].Velocity = vector.zero
+            game.Players.LocalPlayer.Character["Left Leg"].AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character["Left Leg"].AssemblyAngularVelocity = vector.zero
+            local isA562 = game.Players.LocalPlayer.Character["Right Leg"]:IsA("BasePart")
+            game.Players.LocalPlayer.Character["Right Leg"].CanCollide = isA562
+            game.Players.LocalPlayer.Character["Right Leg"].CanTouch = true
+            game.Players.LocalPlayer.Character["Right Leg"].CanQuery = true
+            game.Players.LocalPlayer.Character["Right Leg"].Velocity = vector.zero
+            game.Players.LocalPlayer.Character["Right Leg"].AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character["Right Leg"].AssemblyAngularVelocity = vector.zero
+            local isA563 = game.Players.LocalPlayer.Character["Left Arm"]:IsA("BasePart")
+            game.Players.LocalPlayer.Character["Left Arm"].CanCollide = isA563
+            game.Players.LocalPlayer.Character["Left Arm"].CanTouch = true
+            game.Players.LocalPlayer.Character["Left Arm"].CanQuery = true
+            game.Players.LocalPlayer.Character["Left Arm"].Velocity = vector.zero
+            game.Players.LocalPlayer.Character["Left Arm"].AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character["Left Arm"].AssemblyAngularVelocity = vector.zero
+            local isA564 = game.Players.LocalPlayer.Character["Right Arm"]:IsA("BasePart")
+            game.Players.LocalPlayer.Character["Right Arm"].CanCollide = isA564
+            game.Players.LocalPlayer.Character["Right Arm"].CanTouch = true
+            game.Players.LocalPlayer.Character["Right Arm"].CanQuery = true
+            game.Players.LocalPlayer.Character["Right Arm"].Velocity = vector.zero
+            game.Players.LocalPlayer.Character["Right Arm"].AssemblyLinearVelocity = vector.zero
+            game.Players.LocalPlayer.Character["Right Arm"].AssemblyAngularVelocity = vector.zero
+            local isA567 = instPart296:IsA("BasePart")
+            instPart296.CanCollide = isA567
+            instPart296.CanTouch = true
+            instPart296.CanQuery = true
+            instPart296.Velocity = vector.zero
+            instPart296.AssemblyLinearVelocity = vector.zero
+            instPart296.AssemblyAngularVelocity = vector.zero
+            local changeState568 = child7:ChangeState(Enum.HumanoidStateType.Running)
+        end 
+    end
+}, "AntiKickItem")
+localPlayer526.CharacterAdded:Connect(function() end)
+tab10:CreateSection("Extra Section")
+tab10:CreateDropdown({
+    Name = "Select Input Lag Toy",
+    CurrentOption = { "Burger" },
+    Options = {
+        [1] = "Banana",
+        [10] = "Egg",
+        [11] = "Fries",
+        [12] = "Hotdog",
+        [13] = "Lyre",
+        [14] = "Mayo",
+        [15] = "MeatStick",
+        [16] = "Mic",
+        [17] = "Mushroom",
+        [18] = "Ocarina",
+        [19] = "Pepperoni",
+        [2] = "Banjo",
+        [20] = "Piano",
+        [21] = "Pizza",
+        [22] = "Poop",
+        [23] = "Sax",
+        [24] = "Snare",
+        [25] = "SparklePoop",
+        [26] = "Trumpet",
+        [27] = "Ukulele",
+        [28] = "Violin",
+        [29] = "Vuvuzela",
+        [3] = "Bongos",
+        [30] = "WhiteMug",
+        [4] = "Bread",
+        [5] = "BrownMug",
+        [6] = "Burger",
+        [7] = "Cake",
+        [8] = "Coconut",
+        [9] = "Donut"
+    },
+    MultipleOptions = false,
+    Callback = function(option)
+        -- [VDEOBF_UNRECOVERED] no observable side effects (likely local upvalue write inside VM; not recoverable)
+    end
+}, "InputLagToySelect")
+tab10:CreateToggle({
+    Name = "Anti Input Lag",
+    CurrentValue = false,
+    Callback = function(state)
+        local co591
+        if state then
+            co591 = task.spawn(function(...)
+                local SpawnToyRemoteFunction578 = ReplicatedStorage.MenuToys.SpawnToyRemoteFunction
+                local getChildren582 = workspace:GetChildren()
+                task.spawn(function(...)
+                    local cFrame587 = child8.CFrame
+                    local v590 = SpawnToyRemoteFunction578:InvokeServer(nil, cFrame587 * CFrame.new(0, -12, 0), vector.zero) 
+                end)
+                task.wait(0.1)
+                task.wait(0.02) 
+            end)
+        else
+            task.cancel(co591)
+        end 
+    end
+}, "AntiInputLag")
+tab10:CreateToggle({
+    Name = "Anti blobman kill",
+    CurrentValue = false,
+    Callback = function(state)
+        local conn595
+        if state then
+            conn595 = RunService.RenderStepped:Connect(function() end)
+        else
+            conn595:Disconnect()
+        end 
+    end
+}, "AntiBlobmanKill")
+tab10:CreateToggle({
+    Name = "Pos lock",
+    CurrentValue = false,
+    Callback = function(state)
+        local conn603
+        if state then
+            conn603 = RunService.RenderStepped:Connect(function() end)
+        else
+            conn603:Disconnect()
+            child8.AssemblyLinearVelocity = vector.zero
+            child8.AssemblyAngularVelocity = vector.zero
+        end 
+    end
+}, "PosLock")
+tab10:CreateToggle({
+    Name = "Anti loop kill",
+    CurrentValue = false,
+    Callback = function(state)
+        local conn611
+        if state then
+            conn611 = RunService.RenderStepped:Connect(function() end)
+        else
+            conn611:Disconnect()
+        end 
+    end
+}, "AntiLoopKill")
+tab10:CreateToggle({
+    Name = "Loop Tp(Op)",
+    CurrentValue = false,
+    Callback = function(state)
+        local conn616
+        if state then
+            conn616 = RunService.RenderStepped:Connect(function() end)
+        else
+            conn616:Disconnect()
+        end 
+    end
+}, "LoopTpOp")
+tab10:CreateToggle({
+    Name = "Loop Tp",
+    CurrentValue = false,
+    Callback = function(state)
+        local conn621
+        if state then
+            conn621 = RunService.RenderStepped:Connect(function() end)
+        else
+            conn621:Disconnect()
+        end 
+    end
+}, "LoopTp")
+local child624 = ReplicatedStorage:WaitForChild("GrabEvents")
+local child632 = child624:WaitForChild("SetNetworkOwner")
+local Debris = game:GetService("Debris")
+localPlayer526.CharacterAdded:Connect(function() end)
+tab10:CreateToggle({
+    Name = "Counter Attacks",
+    CurrentValue = false,
+    Callback = function(state)
+        local conn642
+        if state then
+            conn642 = RunService.Heartbeat:Connect(function() end)
+        else
+            conn642:Disconnect()
+            local getPlayers645 = Players:GetPlayers()
+            local items7 = {
+                game.Players.LocalPlayer.Character.Head,
+                game.Players.LocalPlayer.Character.Torso,
+                child626,
+                game.Players.LocalPlayer.Character["Left Leg"],
+                game.Players.LocalPlayer.Character["Right Leg"],
+                game.Players.LocalPlayer.Character["Left Arm"],
+                game.Players.LocalPlayer.Character["Right Arm"],
+                child627,
+                game.Players.LocalPlayer.Character.Animate,
+                instPart296
+            }
+        end 
+    end
+}, "RinneganDefense")
+tab10:CreateDropdown({
+    Name = "Attack Mode",
+    CurrentOption = { "Fling" },
+    Options = {
+        "Fling",
+        "Kill",
+        "Send to Heaven",
+        "Kick",
+        "Ragdoll",
+        "Hell",
+        "China",
+        "GrabLine"
+    },
+    MultipleOptions = false,
+    Callback = function(option) upvalState1[215] = option[1] end
+}, "RinneganMode")
+local tab46 = window1:CreateTab({
+    Name = "Target",
+    Icon = "loop",
+    ImageSource = "Material",
+    ShowTitle = true
+})
+tab46:CreateSection("Choose Target")
+local getPlayers661 = Players:GetPlayers()
+local dropdown48 = tab46:CreateDropdown({
+    Name = "Select Target",
+    Description = "\xe0\xb9\x80\xe0\xb8\xa5\xe0\xb8\xb7\xe0\xb8\xad\xe0\xb8\x81\xe0\xb8\x9c\xe0\xb8\xb9\xe0\xb9\x89\xe0\xb9\x80\xe0\xb8\xa5\xe0\xb9\x88\xe0\xb8\x99\xe0\xb8\x97\xe0\xb8\xb5\xe0\xb9\x88\xe0\xb8\x95\xe0\xb9\x89\xe0\xb8\xad\xe0\xb8\x87\xe0\xb8\x81\xe0\xb8\xb2\xe0\xb8\xa3",
+    CurrentOption = {},
+    Options = {},
+    MultipleOptions = false,
+    Callback = function(option)
+        -- [VDEOBF_UNRECOVERED] no observable side effects (likely local upvalue write inside VM; not recoverable)
+    end
+}, "TargetPlayerDropdown")
+tab46:CreateSection("Target Selection")
+local bind50 = tab46:CreateBind({
+    Name = "Select Target Keybind",
+    Description = "\xe0\xb8\x81\xe0\xb8\x94\xe0\xb8\x9b\xe0\xb8\xb8\xe0\xb9\x88\xe0\xb8\xa1\xe0\xb9\x80\xe0\xb8\x9e\xe0\xb8\xb7\xe0\xb9\x88\xe0\xb8\xad\xe0\xb9\x80\xe0\xb8\xa5\xe0\xb8\xb7\xe0\xb8\xad\xe0\xb8\x81\xe0\xb9\x80\xe0\xb8\x9b\xe0\xb9\x89\xe0\xb8\xb2\xe0\xb8\xab\xe0\xb8\xa1\xe0\xb8\xb2\xe0\xb8\xa2 (\xe0\xb8\x95\xe0\xb9\x89\xe0\xb8\xad\xe0\xb8\x87\xe0\xb8\x9e\xe0\xb8\xb4\xe0\xb8\xa1\xe0\xb8\x9e\xe0\xb9\x8c\xe0\xb8\x8a\xe0\xb8\xb7\xe0\xb9\x88\xe0\xb8\xad\xe0\xb9\x83\xe0\xb8\x99 Chat \xe0\xb8\x81\xe0\xb9\x88\xe0\xb8\xad\xe0\xb8\x99)",
+    Default = "F",
+    Mode = "Press",
+    ChangedCallback = function(newKey, newModifiers) end,
+    Callback = function(value)
+        local StarterGui = game:GetService("StarterGui")
+        local child666 = game.StarterGui:WaitForChild("Chat") 
+    end
+}, "TargetSelectKeybind")
+tab46:CreateButton({
+    Name = "Refresh Player List",
+    Callback = function()
+        local getPlayers668 = Players:GetPlayers()
+        dropdown48:Update()
+        local setoptions52 = dropdown48:SetOptions({})
+        local updateoptions53 = dropdown48:UpdateOptions({})
+        local updatedropdown54 = tab46:UpdateDropdown("TargetPlayerDropdown", {})
+        print("Player list refreshed!") 
+    end
+})
+task.spawn(function(...)
+    while true do
+        task.wait(3)
+        local getPlayers = Players:GetPlayers()
+        dropdown48:Update()
+        local setoptions = dropdown48:SetOptions({})
+        local updateoptions = dropdown48:UpdateOptions({})
+        local updatedropdown = tab46:UpdateDropdown("TargetPlayerDropdown", {}) 
+    end
+    local getPlayers713 = Players:GetPlayers()
+    dropdown48:Update()
+    local setoptions83 = dropdown48:SetOptions({})
+    local updateoptions84 = dropdown48:UpdateOptions({})
+    local updatedropdown85 = tab46:UpdateDropdown("TargetPlayerDropdown", {})
+    task.wait(3)
+    while true do
+        local getPlayers_1 = Players:GetPlayers()
+        dropdown48:Update()
+        local setoptions_1 = dropdown48:SetOptions({})
+        local updateoptions_1 = dropdown48:UpdateOptions({})
+        local updatedropdown_1 = tab46:UpdateDropdown("TargetPlayerDropdown", {}) 
+    end 
+end)
+Players.PlayerAdded:Connect(function() end)
+Players.PlayerRemoving:Connect(function() end)
+tab46:CreateSection("Target Actions")
+tab46:CreateButton({
+    Name = "Teleport to Target",
+    Callback = function() print("Please select a target first!") end
+})
+tab46:CreateToggle({
+    Name = "ESP Target",
+    Description = "\xe0\xb9\x81\xe0\xb8\xaa\xe0\xb8\x94\xe0\xb8\x87 Highlight \xe0\xb8\xaa\xe0\xb8\xb5\xe0\xb9\x81\xe0\xb8\x94\xe0\xb8\x87\xe0\xb9\x83\xe0\xb8\xab\xe0\xb9\x89\xe0\xb9\x80\xe0\xb8\x9b\xe0\xb9\x89\xe0\xb8\xb2\xe0\xb8\xab\xe0\xb8\xa1\xe0\xb8\xb2\xe0\xb8\xa2",
+    CurrentValue = false,
+    Callback = function(state) if state then print("Please select a target first!") end end
+}, "ESPToggle")
+task.spawn(function(...)
+    while true do
+        task.wait(0.5) 
+    end 
+end)
+tab46:CreateToggle({
+    Name = "Remove Anti Kick (Target)",
+    CurrentValue = false,
+    Callback = function(state)
+        if state then
+            print("Please select a target first!")
+        else
+            print("Remove Anti Kick disabled")
+        end 
+    end
+}, "RemoveAntiKick")
+tab46:CreateSection("Loops")
+tab46:CreateToggle({
+    Name = "Fling Target",
+    CurrentValue = false,
+    Callback = function(state)
+        if state then
+            print("Please select a target first!")
+        else
+            child626.RotVelocity = vector.zero
+            child626.Velocity = vector.zero
+        end 
+    end
+}, "FlingTarget")
+tab46:CreateToggle({
+    Name = "Loop Kill",
+    CurrentValue = false,
+    Callback = function(state)
+        if state then
+            print("Please select a target first!")
+        else
+            local child689 = character625:FindFirstChild("Humanoid")
+            workspace.CurrentCamera.CameraSubject = child689
+            getgenv().originalFallenHeight = nil
+            character625:SetAttribute("SavingOriginalPos", false)
+            character625:SetAttribute("OriginalPosition", nil)
+            workspace.FallenPartsDestroyHeight = -100
+        end 
+    end
+}, "LoopKill")
+tab46:CreateToggle({
+    Name = "Loop Ragdoll (Banana)",
+    CurrentValue = false,
+    Callback = function(state) if state then print("Please select a target first!") end end
+}, "BananaLoop")
+tab46:CreateSection("Kick Methods")
+tab46:CreateToggle({
+    Name = "Pallet Ragdoll",
+    CurrentValue = false,
+    Callback = function(state)
+        if state then
+            print("Please select a target first!")
+        end 
+    end
+}, "PalletRagdoll")
+tab46:CreateToggle({
+    Name = "Oats Kick",
+    CurrentValue = false,
+    Callback = function(state) if state then print("Please select a target first!") end end
+}, "OatsKick")
+tab46:CreateToggle({
+    Name = "Ownership Kick",
+    CurrentValue = false,
+    Callback = function(state) if state then print("Please select a target first!") end end
+}, "OwnershipKick")
+tab46:CreateSection("Blobman")
+tab46:CreateToggle({
+    Name = "Auto Sit Blobman",
+    CurrentValue = false,
+    Callback = function(state) if state then print("Please select a target first!") end end
+}, "AutoSitBlobman")
+tab46:CreateToggle({
+    Name = "Loop Kick (Grab + Blob)",
+    CurrentValue = false,
+    Callback = function(state) if state then print("Please select a target first!") end end
+}, "LoopKickBlob")
+tab46:CreateToggle({
+    Name = "Spin Loop Kick",
+    CurrentValue = false,
+    Callback = function(state) if state then print("Please select a target first!") end end
+}, "SpinLoopKick")
+print("Target Tab Loaded! Select a player from dropdown first.")
+local tab80 = window1:CreateTab({
+    Name = "Settings",
+    Icon = "settings_remote",
+    ImageSource = "Material",
+    ShowTitle = true
+})
+local buildconfigsection81 = tab80:BuildConfigSection()
+local buildthemesection82 = tab80:BuildThemeSection()
+UILibrary:LoadAutoloadConfig()
