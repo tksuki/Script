@@ -1,0 +1,6 @@
+-- Do not save this file
+-- Always use the loadstring 
+  _bsdata0={4231397886,"65c7204c59ad963f7da6fbcc10c200baf12c34279c92498e20ea6d8acfabd0c926fd90ce8db024ca88f1ab270e9da314dc673a84e4f12ab8f381593c271569e159584c",1797075117,68092470,6622745,"\168\79\185\152\17\32\90\49\99\254\131\248\156\79\83\144\84\28\27\79\164\176\49\121\0\64\178\3",4178886917,2558400,"\17\87\200\188\0\55\6\205\15\148\120\103\201\70\247\21\48\210\184\65\233\170\181\214\137\126\247",25079000,28131600,"208d8a92b38bff136d6db5213be5f0cf9c3c5e488d359b07f41406aa9b60f599042be92884ba8b63b8953729d7d431d91493cbbca3fc4612a3479ce79bb6baed47650fda88419d3be5d3309eda4e6523b392636a97ce7fef82303f4a2f17b2e9442d5070e3af976aa65b1a886f8d0be1f8b034bc8dd1f3803545399ef6c51ccd67d2618522721ee6bfc89265aaee0fd622b07229d4b0b1ac1f2c21a2ac8fef19f1d6de70dc50dbfca574877337a51cfcca705093412c0e5a0155b0d8cb71cb4cb210b60ea6126d7d8a5457ece5e2c2465cac49fc8b"};
+local f,b,a="static_content_170926","81d0bef710f-novend";pcall(function()a=readfile(f.."/init-"..b..".lua")end) if a and #a>2000 then a=loadstring(a) else a=nil; end;
+if a then return a() else pcall(makefolder,f) a=game:HttpGet("https://cdn.luarmor.net/v4_init_novendgood.lua"..(_ca920af6193 or "")) writefile(f.."/init-"..b..".lua", a); ldrupd8m=a; return loadstring(a)(b) end
+  
