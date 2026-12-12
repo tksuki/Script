@@ -1,0 +1,127 @@
+--[[
+    loadstring hook / dumper (for recovering your own Luarmor bootstrap)
+    Run this FIRST in your executor, before anything else.
+    It wraps loadstring + game:HttpGet (and request/http_request) so every
+    source that gets compiled and every body that gets fetched is written
+    to workspace/luadump, then the call passes through untouched.
+    After the loader runs, grab the files: workspace/luadump/<n>_<name>.lua
+    Biggest file there is almost always the payload you're after.
+]]
+
+local DUMPDIR   = "luadump"
+local AUTO_RUN  = false  -- false if you want to paste the loadstring yourself
+local LOADER_URL = "https://au4-roblox-auth.luarmor.net/status"
+
+local genv = (getgenv and getgenv()) or _G
+local can_file = (writefile ~= nil and makefolder ~= nil)
+
+local function ensure_dir()
+    if not can_file then return end
+    pcall(function()
+        if isfolder then
+            if not isfolder(DUMPDIR) then makefolder(DUMPDIR) end
+        else
+            makefolder(DUMPDIR)
+        end
+    end)
+end
+ensure_dir()
+
+local count = 0
+local function save(name, src)
+    if type(src) ~= "string" or #src == 0 then return end
+    if not can_file then
+        print(("[dump] %s (%d bytes), no writefile, head only:"):format(tostring(name), #src))
+        print(src:sub(1, 300))
+        return
+    end
+    count = count + 1
+    local safe = tostring(name):gsub("[^%w%-_%.]", "_"):sub(1, 80)
+    local path = DUMPDIR .. "/" .. count .. "_" .. safe .. ".lua"
+    pcall(writefile, path, src)
+    print(("[dump] saved %s (%d bytes)"):format(path, #src))
+end
+
+-- 1) hook loadstring --------------------------------------------------------
+local real_loadstring = loadstring
+local real_ls = real_loadstring
+
+if hookfunction then
+    pcall(function()
+        real_ls = hookfunction(real_loadstring, function(src, chunkname)
+            if type(src) == "string" then
+                pcall(save, "loadstring_" .. tostring(chunkname or "anon"), src)
+            end
+            return real_ls(src, chunkname)
+        end)
+    end)
+end
+
+-- global reassignment too, in case the loader reads the env at call time
+genv.loadstring = function(src, chunkname)
+    if type(src) == "string" then
+        pcall(save, "loadstring_" .. tostring(chunkname or "anon"), src)
+    end
+    return real_ls(src, chunkname)
+end
+-- getfenv().loadstring as well, some obfuscated loaders resolve it that way
+pcall(function()
+    local fenv = getfenv and getfenv(real_ls) or getfenv and getfenv()
+    if fenv and rawset then rawset(fenv, "loadstring", genv.loadstring) end
+end)
+
+-- 2) hook game:HttpGet / HttpGetAsync --------------------------------------
+if hookmetamethod then
+    pcall(function()
+        local real_nc
+        real_nc = hookmetamethod(game, "__namecall", function(self, ...)
+            local method = (getnamecallmethod and getnamecallmethod()) or ""
+            if method == "HttpGet" or method == "HttpGetAsync" then
+                local args = {...}
+                local body = real_nc(self, ...)
+                if type(body) == "string" then
+                    pcall(save, "http_" .. tostring(args[1] or ""), body)
+                end
+                return body
+            end
+            return real_nc(self, ...)
+        end)
+    end)
+end
+
+-- 3) hook request / http_request / syn.request -----------------------------
+pcall(function()
+    local names = {"request", "http_request", "syn.request"}
+    for _, fname in ipairs(names) do
+        local f = genv[fname]
+        if type(f) == "function" and hookfunction then
+            local orig
+            orig = hookfunction(f, function(opts, ...)
+                local res = orig(opts, ...)
+                pcall(function()
+                    local body = res
+                    if type(res) == "table" then body = res.Body or res.body or res.bodyString end
+                    if type(body) == "string" then
+                        save("req_" .. tostring(type(opts) == "table" and opts.Url or fname), body)
+                    end
+                end)
+                return res
+            end)
+        end
+    end
+end)
+
+print("[hook] loadstring + http hooks live. dumps -> workspace/" .. DUMPDIR)
+
+-- 4) run the loader ---------------------------------------------------------
+if AUTO_RUN then
+    task.defer(function()
+        local ok, err = pcall(function()
+            loadstring(game:HttpGet(LOADER_URL), "luarmor_loader")()
+        end)
+        if not ok then
+            print("[hook] loader errored: " .. tostring(err))
+            print("[hook] try AUTO_RUN = false and paste the loadstring yourself")
+        end
+    end)
+end
