@@ -10,7 +10,7 @@
 
 local DUMPDIR   = "luadump"
 local AUTO_RUN  = false  -- false if you want to paste the loadstring yourself
-local LOADER_URL = "https://au4-roblox-auth.luarmor.net/status"
+local LOADER_URL = "https://api.luarmor.net/files/v4/loaders/2623c74821b882b1e5e529b9078bd30a.lua"
 
 local genv = (getgenv and getgenv()) or _G
 local can_file = (writefile ~= nil and makefolder ~= nil)
